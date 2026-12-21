@@ -18,7 +18,7 @@ export function membersView(team: string, people: Record<string, string>): Membe
     team,
     kind: "team",
     name: "Acme",
-    person: "p_example",
+    person: "p_luis",
     node: "n_luis",
     actions: [],
     roles: [],
@@ -26,7 +26,7 @@ export function membersView(team: string, people: Record<string, string>): Membe
     members: Object.entries(people).map(([person, name]) => ({
       person,
       name,
-      added_by: "p_example",
+      added_by: "p_luis",
       roles: [],
       keys: [],
       actions: [],
@@ -35,4 +35,4 @@ export function membersView(team: string, people: Record<string, string>): Membe
   };
 }
 
-export const PEOPLE = { p_example: "Luis", p_ana: "Ana", p_dora: "Dora" };
+export const PEOPLE = { p_luis: "Luis", p_ana: "Ana", p_dora: "Dora" };
