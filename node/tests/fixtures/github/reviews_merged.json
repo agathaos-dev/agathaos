@@ -1,0 +1,239 @@
+{
+ "api_version": "2022-11-28",
+ "source": "see README.md",
+ "note": "PR #31 merged with merged_at; its reviews: changes requested, a comment by a deleted account, approved, one not submitted.",
+ "interactions": [
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/pulls"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "etag": "W/\"api-pulls-31\""
+    },
+    "body": [
+     {
+      "url": "https://api.github.com/repos/acme/api/pulls/31",
+      "id": 1031,
+      "node_id": "PR_kwDOAAAC",
+      "html_url": "https://github.com/acme/api/pull/31",
+      "number": 31,
+      "state": "closed",
+      "locked": false,
+      "title": "Retry failed charges",
+      "user": {
+       "login": "ana-dev",
+       "id": 2,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "body": null,
+      "created_at": "2026-10-26T09:00:00Z",
+      "updated_at": "2026-10-26T10:04:00Z",
+      "closed_at": "2026-10-26T10:04:00Z",
+      "merged_at": "2026-10-26T10:04:00Z",
+      "merge_commit_sha": "{{merge}}",
+      "draft": false,
+      "head": {
+       "label": "acme:retry",
+       "ref": "retry",
+       "sha": "{{head}}",
+       "user": {
+        "login": "acme",
+        "id": 9,
+        "node_id": "MDQ6VXNlcjE=",
+        "type": "User",
+        "site_admin": false
+       }
+      },
+      "base": {
+       "label": "acme:main",
+       "ref": "main",
+       "sha": "{{base}}",
+       "user": {
+        "login": "acme",
+        "id": 9,
+        "node_id": "MDQ6VXNlcjE=",
+        "type": "User",
+        "site_admin": false
+       }
+      },
+      "author_association": "MEMBER",
+      "auto_merge": null
+     }
+    ]
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/pulls/31/commits"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+     {
+      "url": "https://api.github.com/repos/acme/api/commits/{{head}}",
+      "sha": "{{head}}",
+      "node_id": "C_kwDOAAAC",
+      "html_url": "https://github.com/acme/api/commit/{{head}}",
+      "commit": {
+       "url": "https://api.github.com/repos/acme/api/git/commits/{{head}}",
+       "author": {
+        "name": "Ana Dev",
+        "email": "ana@example.com",
+        "date": "2026-10-26T09:00:00Z"
+       },
+       "committer": {
+        "name": "Ana Dev",
+        "email": "ana@example.com",
+        "date": "2026-10-26T09:00:00Z"
+       },
+       "message": "Retry failed charges\n\nAgatha-Session: {{session}}",
+       "comment_count": 0
+      },
+      "author": {
+       "login": "ana-dev",
+       "id": 2,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "committer": {
+       "login": "ana-dev",
+       "id": 2,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "parents": [
+       {
+        "url": "https://api.github.com/repos/acme/api/commits/{{base}}",
+        "sha": "{{base}}"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/pulls/31/reviews"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "etag": "\"31d7d3db9b72f32eef33754583a6a86a40f8c004b3e9cedfa8b8b983cc841ce2\""
+    },
+    "body": [
+     {
+      "id": 5001,
+      "node_id": "PRR_kwDOAAAC",
+      "user": {
+       "login": "lu-dev",
+       "id": 5001,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "body": "",
+      "state": "CHANGES_REQUESTED",
+      "html_url": "https://github.com/acme/api/pull/31#pullrequestreview-5001",
+      "pull_request_url": "https://api.github.com/repos/acme/api/pulls/31",
+      "_links": {
+       "html": {
+        "href": "https://github.com/acme/api/pull/31#pullrequestreview-5001"
+       },
+       "pull_request": {
+        "href": "https://api.github.com/repos/acme/api/pulls/31"
+       }
+      },
+      "commit_id": "{{head}}",
+      "author_association": "MEMBER",
+      "submitted_at": "2026-10-26T09:20:00Z"
+     },
+     {
+      "id": 5002,
+      "node_id": "PRR_kwDOAAAC",
+      "user": null,
+      "body": "",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/acme/api/pull/31#pullrequestreview-5002",
+      "pull_request_url": "https://api.github.com/repos/acme/api/pulls/31",
+      "_links": {
+       "html": {
+        "href": "https://github.com/acme/api/pull/31#pullrequestreview-5002"
+       },
+       "pull_request": {
+        "href": "https://api.github.com/repos/acme/api/pulls/31"
+       }
+      },
+      "commit_id": null,
+      "author_association": "MEMBER",
+      "submitted_at": "2026-10-26T09:30:00Z"
+     },
+     {
+      "id": 5003,
+      "node_id": "PRR_kwDOAAAC",
+      "user": {
+       "login": "lu-dev",
+       "id": 5003,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "body": "",
+      "state": "APPROVED",
+      "html_url": "https://github.com/acme/api/pull/31#pullrequestreview-5003",
+      "pull_request_url": "https://api.github.com/repos/acme/api/pulls/31",
+      "_links": {
+       "html": {
+        "href": "https://github.com/acme/api/pull/31#pullrequestreview-5003"
+       },
+       "pull_request": {
+        "href": "https://api.github.com/repos/acme/api/pulls/31"
+       }
+      },
+      "commit_id": "{{head}}",
+      "author_association": "MEMBER",
+      "submitted_at": "2026-10-26T09:50:00Z"
+     },
+     {
+      "id": 5004,
+      "node_id": "PRR_kwDOAAAC",
+      "user": {
+       "login": "bo-dev",
+       "id": 5004,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "body": "",
+      "state": "PENDING",
+      "html_url": "https://github.com/acme/api/pull/31#pullrequestreview-5004",
+      "pull_request_url": "https://api.github.com/repos/acme/api/pulls/31",
+      "_links": {
+       "html": {
+        "href": "https://github.com/acme/api/pull/31#pullrequestreview-5004"
+       },
+       "pull_request": {
+        "href": "https://api.github.com/repos/acme/api/pulls/31"
+       }
+      },
+      "commit_id": "{{head}}",
+      "author_association": "MEMBER"
+     }
+    ]
+   }
+  }
+ ]
+}

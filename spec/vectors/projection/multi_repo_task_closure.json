@@ -1,0 +1,599 @@
+{
+  "checkpoints": [
+    {
+      "expect": {
+        "initiatives": {
+          "sha256:a6eab2cb32b728c41f356408b147d8d8e18822cfddf287d342087671adf7da0f": {
+            "state": "in_progress"
+          }
+        },
+        "tasks": {
+          "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+            "state": "in_progress"
+          }
+        }
+      },
+      "until": "sha256:e3fce664d6e543e5f10f88428b1f1cdbef47bb879c34fc940fe5d70fa3f02e06"
+    },
+    {
+      "expect": {
+        "tasks": {
+          "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+            "state": "in_review"
+          }
+        }
+      },
+      "until": "sha256:d01410d4cddd791b4d0bbcd080e7e4034bab34de7e839c0aac29e2bd0405fe48"
+    },
+    {
+      "expect": {
+        "tasks": {
+          "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+            "state": "in_review"
+          }
+        }
+      },
+      "until": "sha256:98403570d7abc51a626aaa4b625e26403ae6fe778d76c46756b516e856f8abd4"
+    },
+    {
+      "expect": {
+        "tasks": {
+          "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+            "state": "in_review"
+          }
+        }
+      },
+      "until": "sha256:018153fb14679c105b64cc44d4b37f5d7b6ec80a925c73c97f5658db0b8fa455"
+    },
+    {
+      "expect": {
+        "initiatives": {
+          "sha256:a6eab2cb32b728c41f356408b147d8d8e18822cfddf287d342087671adf7da0f": {
+            "state": "done"
+          }
+        },
+        "tasks": {
+          "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+            "state": "done"
+          }
+        }
+      },
+      "until": "sha256:3164495b8d4d193edf378d3d707d33a1ee337f781820326ce3b50f31fa2577b8"
+    },
+    {
+      "expect": {
+        "tasks": {
+          "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+            "state": "done"
+          }
+        }
+      },
+      "until": "sha256:7ea0e4d49a756ce1ff0a327f74305e2c56814ab20f8b0a07cd41fb5d55826677"
+    }
+  ],
+  "description": "A task with one PR in each of two repos: linked by commit trailer (session) in api and by data.task in web. in_progress -> in_review -> done when both merge -> deployed when both merge commits are deployed. No close gate is configured.",
+  "events": [
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569601000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "initial_key": {
+          "key": "k_luis_passkey",
+          "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8"
+        },
+        "name": "Test team",
+        "webauthn_origins": [
+          "http://localhost:7340"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:161c01954717ccdeb37343e8b36c59f5d1cc9d532bd7ed466041143f674a79bf",
+      "parents": [],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid1h0ejBIYlloajVfbWNLbzQtUlFnZ1ZCNHJfVU9nT21BZXU4elFFTHNSWSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCvPeDE8CHCMKNMS6OSY94CEsU-QDrpgusJrBq3LNZ7HQIhAOJGXl1w-1NqT4BTGezVAFDZ7OOA2WDc0jf_kVZTVE2i"
+      },
+      "team": "tm_test",
+      "type": "team.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569602000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_luis",
+        "role": "decider",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:825a109cb28f91b2062fbb538f60ab94d79d9311051c1981310d412e844bab54",
+      "parents": [
+        "sha256:161c01954717ccdeb37343e8b36c59f5d1cc9d532bd7ed466041143f674a79bf"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQ2NrWmRZd0EwRTY1blAwdzVaV0o1ZzZnZ1luTG52aHRLdmk1OFByZmw1byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIActqx1PWR7hmIS6aT1Om7zPj1wPEQ9GeEqaMoW_hKF5AiEAg1PSZX1U_5wPUJi5zLBlWZ9qWt_wmJwod7OBvOzVgBE"
+      },
+      "team": "tm_test",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569603000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_luis",
+        "role": "dev",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:ab29f9eb35176ec8e2d119002507cd07d11d58ef8e476fae7a0b82bc43d49713",
+      "parents": [
+        "sha256:825a109cb28f91b2062fbb538f60ab94d79d9311051c1981310d412e844bab54"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiM1dzUXk5ajVhazBCVW9ETWpuX0txZkM5Q1dmNEFYTXEzNE9BcVp3dkFObyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIFJtC1nP6vdAHRqSPz6h64vf4ItvXdOdqKgw-B7oug8dAiB3gMznAHJ5wqXQHO_Syl4whRmElpKAtaG2WD4trtCn0Q"
+      },
+      "team": "tm_test",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569604000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_luis_mac",
+        "key_class": "node",
+        "person": "p_luis",
+        "public_key": "EzgrwuV2lUEbveGfOIve-Cjus18x8_5jSLlS6RF3kow"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:5b3ea0ecfbe6ea1ff3ba5e78a432956163feec2fd2e260449251ba39583733e4",
+      "parents": [
+        "sha256:ab29f9eb35176ec8e2d119002507cd07d11d58ef8e476fae7a0b82bc43d49713"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoia2V1dVNMSTZDRHdZV0lNU2JtTzQ0ZGpqOTdXNHlLZUlyUG83X2I0VjdpVSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQC28N4Jgom0EY8WG85B3bKXoRSyz8vAl7Ggqc7k3vpyNQIgauATERqZFp3BNdryTTZkWKduXpzoJvKGKMsRuj3A95c"
+      },
+      "team": "tm_test",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569605000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ci",
+        "key_class": "node",
+        "node": "n_ci",
+        "person": "p_luis",
+        "public_key": "stkYB4ux6CbglZEmXMct9AbpwduQR2A-ReNekKsk-Q8"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:9f32e71fe367168ac60eaac36706423a8edb3a1f525d2e5776e31d1c47c6ac64",
+      "parents": [
+        "sha256:5b3ea0ecfbe6ea1ff3ba5e78a432956163feec2fd2e260449251ba39583733e4"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVDZBMlZLUTBpOS1jSTIzTUVmNmwya21XYnZRZzFNTVNBREVyQmxHMkdTYyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQC0anIzK6d1z_Wg6y2ZOUqZtIzcj4S3iyiPnTG1wcXKlwIgfZdGJVzZWOeWBFUmI27BWEFWx8_en5fPM8WzhNlxtiA"
+      },
+      "team": "tm_test",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569606000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "priority": 1,
+        "repos": [
+          "github.com/org/api",
+          "github.com/org/web"
+        ],
+        "title": "Payment retries"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:a6eab2cb32b728c41f356408b147d8d8e18822cfddf287d342087671adf7da0f",
+      "parents": [
+        "sha256:9f32e71fe367168ac60eaac36706423a8edb3a1f525d2e5776e31d1c47c6ac64"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSU1VZ1VnZmxmNzBnMTBlWlh4ZHBxME5nOGtnQ2lvS3hDajFKMTNkSjFsUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQCw3z4YRMOYrZNR6DOz-Od8OPMIA4qsrAM50sBne2GSIgIgavcL4vykxfOSoBXHrJ0kc3BOkAJO5pAex3yGTaqRWsw"
+      },
+      "team": "tm_test",
+      "type": "initiative.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569607000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "initiative": "sha256:a6eab2cb32b728c41f356408b147d8d8e18822cfddf287d342087671adf7da0f",
+        "title": "Retry failed charges"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962",
+      "parents": [
+        "sha256:a6eab2cb32b728c41f356408b147d8d8e18822cfddf287d342087671adf7da0f"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZmFHYzVBNW9EOUpxMFlsSXJ6SV8yd1BkeU1FcVR4bFZLY0dqZjFyY1hqNCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIEamkrKpBzWGM70nfvoFSf55DupVgBKZoFtLU4SeQkytAiA4iObe3czQknjtlGvAMpTClR6pJ1_zKAQWqJgrcC7nQQ"
+      },
+      "team": "tm_test",
+      "type": "task.created"
+    },
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569608000,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "task": "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962",
+        "trace_level": 2
+      },
+      "format": "agatha/v0",
+      "id": "sha256:e3fce664d6e543e5f10f88428b1f1cdbef47bb879c34fc940fe5d70fa3f02e06",
+      "parents": [
+        "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962"
+      ],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "idVQxTUP5Fp6VYniNuHxhO-SBDx2nnxWac8lYpeNCtOkl8eblofC0YL4MrFm-eTPXFlMMTOyjglH2FG6YiX8CA"
+      },
+      "team": "tm_test",
+      "type": "session.started"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569609000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+          }
+        ],
+        "kind": "commit",
+        "ref": "2f22765d04931a078909145ca628d2264c852d7d",
+        "repo": "github.com/org/api",
+        "session": "sha256:e3fce664d6e543e5f10f88428b1f1cdbef47bb879c34fc940fe5d70fa3f02e06"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:f2fef67f71bf3db4b556af94ddcc3470e743645dd3245fd3795ed753cedcfbb9",
+      "parents": [
+        "sha256:e3fce664d6e543e5f10f88428b1f1cdbef47bb879c34fc940fe5d70fa3f02e06"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "hMxV9rhTovZ-QiclH52VEQTT_AdBMmdyQC8Q1z4Bobii_BFGWeMRLVctRgjfo_b24IAG_1UauuN1urlWV7EUDg"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569610000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 482,
+            "repo": "github.com/org/api"
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+          }
+        ],
+        "kind": "pr_opened",
+        "ref": 482,
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:d01410d4cddd791b4d0bbcd080e7e4034bab34de7e839c0aac29e2bd0405fe48",
+      "parents": [
+        "sha256:f2fef67f71bf3db4b556af94ddcc3470e743645dd3245fd3795ed753cedcfbb9"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "ePRFozdh_X4x_WEN5VRjvFHP1jxgoBRhECm1Hfl8TuTh0u1ziSw8ysAzZsY7nUgd_ptfiYBf4ox-ngqULNcVCw"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569611000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 77,
+            "repo": "github.com/org/web"
+          }
+        ],
+        "kind": "pr_opened",
+        "ref": 77,
+        "repo": "github.com/org/web",
+        "task": "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:98403570d7abc51a626aaa4b625e26403ae6fe778d76c46756b516e856f8abd4",
+      "parents": [
+        "sha256:d01410d4cddd791b4d0bbcd080e7e4034bab34de7e839c0aac29e2bd0405fe48"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "r0Bno71bTdQoun7JT8BmAsHr_N-pJR7qVQmchQw0wDiEXqMLx3J_CHiqrrJRXr1DSAceAYE97LK6NNBh4hPzBg"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569612000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 482,
+            "repo": "github.com/org/api"
+          }
+        ],
+        "kind": "pr_merged",
+        "merge_commit": "ae23b94ccaf714337e4ce5ba99ef3dc257e300df",
+        "ref": 482,
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:018153fb14679c105b64cc44d4b37f5d7b6ec80a925c73c97f5658db0b8fa455",
+      "parents": [
+        "sha256:98403570d7abc51a626aaa4b625e26403ae6fe778d76c46756b516e856f8abd4"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "ANFP6dS250q76CTUCbTb6lGvTjWbrvrVgvvcPjUHpnwlOZO7iaoyRznGGxv9V4YNUr2lCG_Kr1Jsv2VrlfMpAw"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569613000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 77,
+            "repo": "github.com/org/web"
+          }
+        ],
+        "kind": "pr_merged",
+        "merge_commit": "32d332da761f44df7959e5887b6b94cb4667d781",
+        "ref": 77,
+        "repo": "github.com/org/web"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:3164495b8d4d193edf378d3d707d33a1ee337f781820326ce3b50f31fa2577b8",
+      "parents": [
+        "sha256:018153fb14679c105b64cc44d4b37f5d7b6ec80a925c73c97f5658db0b8fa455"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "tyrchaR5YwAAU5B4YtV5YPCtYg8JFRvQXEDLY8c7zZz0yNja54GbkHw8QK55l4DZ57pHWsfs52763J1LQRnDDw"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "deploy"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569614000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "ae23b94ccaf714337e4ce5ba99ef3dc257e300df"
+          }
+        ],
+        "kind": "deployment",
+        "ref": "prod-1",
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:7ea0e4d49a756ce1ff0a327f74305e2c56814ab20f8b0a07cd41fb5d55826677",
+      "parents": [
+        "sha256:3164495b8d4d193edf378d3d707d33a1ee337f781820326ce3b50f31fa2577b8"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "dPD4dm8t4qEph6FlADP4LtNgrkg4ulFzJOb_rBa1WBVC-_MAAE7M2jw_S-IZkImKB9LI6rp6bhxzWtqjuodKAA"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "deploy"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569615000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "commit",
+            "repo": "github.com/org/web",
+            "sha": "32d332da761f44df7959e5887b6b94cb4667d781"
+          }
+        ],
+        "kind": "deployment",
+        "ref": "prod-7",
+        "repo": "github.com/org/web"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:65c79779ce358a9a8c80aed9421d0fa926890a7c81fd1c1de9631be0c5c82bce",
+      "parents": [
+        "sha256:7ea0e4d49a756ce1ff0a327f74305e2c56814ab20f8b0a07cd41fb5d55826677"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "Rvf7sNmFAO0YqW5qJEDpVSPqXOu6h9HmT_R1o5UitSQ6nA1pfgK2bKLhKuSP3UvvA8asuPd-bKpKUJQbctmyDQ"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    }
+  ],
+  "expect": {
+    "conflicts": [],
+    "initiatives": {
+      "sha256:a6eab2cb32b728c41f356408b147d8d8e18822cfddf287d342087671adf7da0f": {
+        "state": "done"
+      }
+    },
+    "invalid_by_authority": [],
+    "tasks": {
+      "sha256:fd53381b976b13e37aebd033a881c77d7f409851c1851f159059e8aaf11cf962": {
+        "state": "deployed"
+      }
+    }
+  },
+  "name": "multi_repo_task_closure"
+}

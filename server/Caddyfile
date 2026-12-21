@@ -1,0 +1,9 @@
+# Caddy in front of the Agatha server: automatic TLS for AGATHA_DOMAIN
+# (app.<domain>, whose DNS points to this machine). People sign in at
+# https://{$AGATHA_DOMAIN}, which must equal AGATHA_ORIGIN and be one of the
+# team's WebAuthn origins (`agatha team origin --add`).
+{$AGATHA_DOMAIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy server:7340
+}

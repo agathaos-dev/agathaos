@@ -1,0 +1,40 @@
+name: CLA
+
+# Every commit author signs CLA.md once, by comment (decision 0025).
+# pull_request_target and issue_comment run in the context of the default
+# branch, with a write token: this file only takes effect once it is on the
+# default branch, and it must never check out or run code from the pull request.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write # record signatures on the cla-signatures branch
+  pull-requests: read # list the pull request's commits
+  issues: write # the explanatory comment on the pull request
+  statuses: write # the `cla` status on the pull request head
+
+concurrency:
+  group: cla-${{ github.event.pull_request.number || github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  cla:
+    if: github.event_name == 'pull_request_target' || github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Checks out the default branch (GITHUB_SHA for both events). Only the
+      # check and the CLA text are needed.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github/cla
+            CLA.md
+          sparse-checkout-cone-mode: false
+      - run: python3 -I .github/cla/cla_check.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

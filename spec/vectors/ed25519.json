@@ -1,0 +1,59 @@
+{
+  "canonical_body": "{\"actor\":{\"kind\":\"agent\",\"person\":\"p_luis\",\"tool\":\"claude-code\"},\"clock\":{\"c\":0,\"ms\":1792569600000,\"node\":\"n_luis_mac\"},\"data\":{\"kind\":\"tests\",\"refs\":[],\"result\":\"passed\",\"task\":\"sha256:0000000000000000000000000000000000000000000000000000000000000000\"},\"format\":\"agatha/v0\",\"parents\":[],\"team\":\"tm_test\",\"type\":\"evidence.recorded\"}",
+  "event_without_id": {
+    "actor": {
+      "kind": "agent",
+      "person": "p_luis",
+      "tool": "claude-code"
+    },
+    "clock": {
+      "c": 0,
+      "ms": 1792569600000,
+      "node": "n_luis_mac"
+    },
+    "data": {
+      "kind": "tests",
+      "refs": [],
+      "result": "passed",
+      "task": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "format": "agatha/v0",
+    "parents": [],
+    "team": "tm_test",
+    "type": "evidence.recorded"
+  },
+  "id": "sha256:88b8a5e0963db7ce190337b9edcda3cd3458091d6cc3c1a0fab46838891a679d",
+  "key_id": "k_luis_mac",
+  "message": "agatha/v0:sha256:88b8a5e0963db7ce190337b9edcda3cd3458091d6cc3c1a0fab46838891a679d",
+  "public_key_hex": "1dea8b7d65215d794e42ec978d52eb7bf439694d378753ef7127b7941c816f07",
+  "seed_hex": "9782424bd62b190e2ff343b8e9da5243c4cb11dc30642c238979948044e7a206",
+  "signature_b64url": "ab54-VN5bA39sONLWinE7VCbV_yxUiwD2QRuGRTkcHbWOKYu92MTkGCDjPplGu8sTCtBvzJ7otBA5U-M2OL9Dg",
+  "signed_event": {
+    "actor": {
+      "kind": "agent",
+      "person": "p_luis",
+      "tool": "claude-code"
+    },
+    "clock": {
+      "c": 0,
+      "ms": 1792569600000,
+      "node": "n_luis_mac"
+    },
+    "data": {
+      "kind": "tests",
+      "refs": [],
+      "result": "passed",
+      "task": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "format": "agatha/v0",
+    "id": "sha256:88b8a5e0963db7ce190337b9edcda3cd3458091d6cc3c1a0fab46838891a679d",
+    "parents": [],
+    "signature": {
+      "key": "k_luis_mac",
+      "scheme": "ed25519",
+      "value": "ab54-VN5bA39sONLWinE7VCbV_yxUiwD2QRuGRTkcHbWOKYu92MTkGCDjPplGu8sTCtBvzJ7otBA5U-M2OL9Dg"
+    },
+    "team": "tm_test",
+    "type": "evidence.recorded"
+  }
+}

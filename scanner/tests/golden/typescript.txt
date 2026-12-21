@@ -1,0 +1,94 @@
+project_root file:///repo
+tool agatha-scan scip-typescript 0.5.2
+document src/api/orders.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/
+  1:9-1:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().
+  1:22-1:44 roles=0 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/
+  3:16-3:25 roles=1 scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().
+  3:26-3:33 roles=1 scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().(orderId)
+  3:43-3:49 roles=1 scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().(amount)
+  4:9-4:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().
+  4:15-4:22 roles=0 scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().(orderId)
+  4:24-4:30 roles=0 scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder().(orderId)
+document src/db/connection.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/
+  1:16-1:23 roles=1 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().
+  1:24-1:27 roles=1 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().(url)
+  1:40-1:43 roles=1 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().typeLiteral0:url.
+  2:11-2:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().(url)
+  2:11-2:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().typeLiteral0:url.
+  symbol scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().(url)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().typeLiteral0:url.
+document src/domain/order.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/
+  1:13-1:18 roles=1 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  2:2-2:13 roles=1 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().
+  3:13-3:20 roles=1 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(orderId)
+  4:13-4:19 roles=1 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  symbol scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(orderId)
+document src/inventory/stock.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/
+  1:16-1:23 roles=1 scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/reserve().
+  1:24-1:31 roles=1 scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/reserve().(orderId)
+  2:9-2:16 roles=0 scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/reserve().(orderId)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/reserve().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/inventory/`stock.ts`/reserve().(orderId)
+document src/payments/charge.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/
+  1:9-1:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  1:22-1:39 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/
+  3:16-3:22 roles=1 scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge().
+  3:23-3:28 roles=1 scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge().(order)
+  3:30-3:35 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  4:9-4:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge().(order)
+  4:15-4:21 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge().(order)
+document src/repo/orders.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/
+  1:9-1:16 roles=0 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().
+  1:24-1:42 roles=0 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/
+  2:9-2:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  2:22-2:39 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/
+  4:16-4:20 roles=1 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().
+  4:21-4:26 roles=1 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().(order)
+  4:28-4:33 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  5:8-5:18 roles=1 local 2
+  5:21-5:28 roles=0 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().
+  6:12-6:22 roles=0 local 2
+  6:23-6:26 roles=0 scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().typeLiteral0:url.
+  6:30-6:35 roles=0 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().(order)
+  6:36-6:43 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(orderId)
+  symbol local 2
+  symbol scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().(order)
+document src/services/ordering.ts TypeScript
+  0:0-0:0 roles=1 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/
+  1:9-1:14 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#
+  1:22-1:39 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/
+  2:9-2:13 roles=0 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().
+  2:21-2:37 roles=0 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/
+  4:16-4:21 roles=1 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().
+  4:22-4:29 roles=1 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().(orderId)
+  4:39-4:45 roles=1 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().(amount)
+  5:9-5:13 roles=0 scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save().
+  5:18-5:23 roles=0 scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().
+  5:24-5:31 roles=0 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().(orderId)
+  5:33-5:39 roles=0 scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/
+  symbol scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().
+  symbol scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().(amount)
+  symbol scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place().(orderId)

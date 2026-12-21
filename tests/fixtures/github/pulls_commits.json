@@ -1,0 +1,42 @@
+[
+  {
+    "sha": "aaaa000000000000000000000000000000000001",
+    "commit": {
+      "author": {"name": "Ana Dev", "email": "ana@example.com", "date": "2026-10-21T19:00:00Z"},
+      "committer": {"name": "Ana Dev", "email": "ana@example.com", "date": "2026-10-21T19:00:00Z"},
+      "message": "Fix typo in the inbox view\n\nCo-authored-by: Bruno <bruno@example.com>"
+    },
+    "author": {"login": "ana-dev", "id": 5001, "type": "User"},
+    "committer": {"login": "ana-dev", "id": 5001, "type": "User"}
+  },
+  {
+    "sha": "aaaa000000000000000000000000000000000002",
+    "commit": {
+      "author": {"name": "Ana Dev", "email": "ana@example.com", "date": "2026-10-21T19:05:00Z"},
+      "committer": {"name": "Ana Dev", "email": "ana@example.com", "date": "2026-10-21T19:05:00Z"},
+      "message": "Adjust spacing"
+    },
+    "author": {"login": "ana-dev", "id": 5001, "type": "User"},
+    "committer": {"login": "ana-dev", "id": 5001, "type": "User"}
+  },
+  {
+    "sha": "aaaa000000000000000000000000000000000003",
+    "commit": {
+      "author": {"name": "Carla", "email": "carla@laptop.local", "date": "2026-10-21T19:10:00Z"},
+      "committer": {"name": "Carla", "email": "carla@laptop.local", "date": "2026-10-21T19:10:00Z"},
+      "message": "Update lockfile"
+    },
+    "author": null,
+    "committer": null
+  },
+  {
+    "sha": "aaaa000000000000000000000000000000000004",
+    "commit": {
+      "author": {"name": "dependabot[bot]", "email": "49699333+dependabot[bot]@users.noreply.github.com", "date": "2026-10-21T19:15:00Z"},
+      "committer": {"name": "GitHub", "email": "noreply@github.com", "date": "2026-10-21T19:15:00Z"},
+      "message": "Bump vite"
+    },
+    "author": {"login": "dependabot[bot]", "id": 49699333, "type": "Bot"},
+    "committer": {"login": "web-flow", "id": 19864447, "type": "User"}
+  }
+]

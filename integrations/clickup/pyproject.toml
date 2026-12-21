@@ -1,0 +1,19 @@
+[project]
+name = "agathaos-clickup"
+version = "0.0.0"
+description = "Agatha's ClickUp connector: API v2 client for browsing and importing tasks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Luis Fuentes" }]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx2>=2.13.1,<2.14",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "agatha_clickup"

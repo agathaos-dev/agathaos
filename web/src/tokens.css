@@ -1,0 +1,617 @@
+/* Design tokens of Agatha OS (docs/brand/README.md, brandbook version 1, October 2026).
+   The only file of the web app that holds color values (tokens.test.ts enforces it).
+   Brand values first, then the product colors derived from them for our theme in
+   light and dark (P15.10: "papel" and "berenjena de noche"), then the fonts and
+   shapes and the semantic tokens every view uses, per theme: ours in light by
+   default and in dark from prefers-color-scheme, seven more themes (decision
+   0181), and a manual choice stored per browser (data-theme on <html>, theme.ts).
+   Every text pair of every theme is checked by tokens.test.ts. */
+
+:root {
+  /* Brand colors. */
+  --berenjena: #3c1e40;
+  --mostaza: #e3b23c;
+  --ciruela: #7a5a7e;
+  --papel: #f6f1e7;
+  --tinta: #1e0f20;
+  --linea: #e3dcd0;
+  --blanco: #ffffff;
+
+  /* State colors. Mostaza marks what needs a person's attention (with tinta text);
+     red is only for errors and violated rules. */
+  --senal: #e3b23c;
+  --mostaza-texto: #7e5a0a;
+  --exito: #2a7354;
+  --error-brand: #b3261e;
+
+  /* Product colors (docs/brand/README.md, "Product colors"): the brand values
+     do not cover panels, chips and the dark theme, so these are derived from
+     them. Light ("papel"): */
+  --papel-panel: #fffcf6;
+  --linea-control: #cfc5b5;
+  --linea-campo: #958984;
+  --ciruela-oscura: #5a4560;
+  --exito-fondo: #e3efe8;
+  --error-fondo: #f7e3e1;
+  --chip-texto: #5b2b5e;
+  --chip-fondo: #ede6ee;
+  /* Dark ("berenjena de noche"): tinta page, berenjena panels. */
+  --noche-panel: #2a1730;
+  --noche-linea: #452a4b;
+  --noche-control: #5e4264;
+  --noche-campo: #79627c;
+  --noche-texto-2: #c9b8cc;
+  --noche-cuerpo: #dccfdd;
+  --noche-exito: #7fd1a8;
+  --noche-exito-fondo: #1e3a2e;
+  --noche-error: #f2958d;
+  --noche-error-fondo: #45161a;
+  --noche-chip: #d9b8dd;
+  --noche-nav-linea: #4e2d53;
+
+  /* Only for the secondary icon and banners. */
+  --gradient: linear-gradient(135deg, #26122a 0%, #5b2b5e 55%, #8e4e6e 100%);
+
+  /* Type: Atkinson Hyperlegible Next for text, Mono for code and ids (SIL OFL,
+     served by the app: main.tsx imports the font files). The font tokens are
+     per theme, below. */
+  --size-title: 1.75rem;
+  --size-title-large: 2.25rem;
+  --size-text: 1rem;
+  --size-small: 0.9375rem;
+  --size-code: 0.875rem;
+
+  /* Spacing scale: every margin, padding and gap of styles.css is one of these. */
+  --space-0: 2px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* The page grid: one width and one gutter for every view and the navigation bar. */
+  --page-max: 68rem;
+  --gutter: var(--space-5);
+  /* The sidebar (P15.17): its width beside the page on a wide screen. */
+  --sidebar-width: 15rem;
+
+}
+
+/* A narrow screen keeps a smaller gutter. */
+@media (max-width: 40rem) {
+  :root {
+    --gutter: var(--space-4);
+  }
+}
+
+/* The fonts and shapes of a theme: ours here, and on every element that sets a
+   theme (a preview of Appearance), so a theme that does not set one gets ours and
+   not the page's. Buttons and cards take their corners from these. */
+:root,
+[data-theme] {
+  --font-text: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --font-display: var(--font-text);
+  --font-display-style: normal;
+  --size-base: 100%;
+  --radius-tiny: 2px;
+  --radius-small: 4px;
+  --radius-medium: 6px;
+  --radius: 8px;
+  --radius-card: 10px;
+  --radius-large: 12px;
+  --radius-pill: 999px;
+  /* Weights: hierarchy comes from size and color, so headings are semibold and
+     emphasis is medium (Atkinson Next ships 500 and 600, main.tsx loads them).
+     A theme whose font is loaded only at 400 and 700 sets both to 700, so it
+     draws as it did before the polish pass. */
+  --weight-heading: 600;
+  --weight-strong: 500;
+  --radius-control: var(--radius);
+  --border-width: 1px;
+  --focus-width: 2px;
+  --caret-shape: auto;
+  --primary-fill: var(--primary);
+  /* Text on the accent color (an avatar): the primary label, unless a theme's
+     primary label is no fill's (Hacker3000's outlined buttons). */
+  --accent-text: var(--primary-text);
+}
+
+/* Ours in papel, the light theme and the default: papel page, near-white panels, tinta
+   text. Also on a theme preview (data-theme on a swatch of Appearance). */
+:root,
+[data-theme="ours-light"] {
+  color-scheme: light;
+  --bg: var(--papel);
+  --surface: var(--papel-panel);
+  --text: var(--tinta);
+  --muted: var(--ciruela);
+  --body: var(--ciruela-oscura);
+  --line: var(--linea);
+  --control-border: var(--linea-control);
+  --field-border: var(--linea-campo);
+  --accent: var(--berenjena);
+  --primary: var(--berenjena);
+  --primary-text: var(--blanco);
+  --secondary-text: var(--berenjena);
+  --signal: var(--senal);
+  --signal-on: var(--tinta);
+  --signal-text: var(--mostaza-texto);
+  --ok: var(--exito);
+  --ok-bg: var(--exito-fondo);
+  --error: var(--error-brand);
+  --error-bg: var(--error-fondo);
+  --chip: var(--chip-texto);
+  --chip-bg: var(--chip-fondo);
+  --danger: var(--error-brand);
+  --danger-text: var(--blanco);
+  --focus: var(--berenjena);
+
+  /* The navigation bar: berenjena in both themes, papel text, mostaza for the
+     current page and the counts that need attention. In dark a bottom line sets
+     it above the page. */
+  --nav-bg: var(--berenjena);
+  --nav-fill: var(--nav-bg);
+  --nav-text: var(--papel);
+  --nav-active: var(--mostaza);
+  --nav-line: var(--ciruela);
+  --nav-border: var(--berenjena);
+  --nav-focus: var(--mostaza);
+  --logo-name: var(--blanco);
+  --logo-os: var(--mostaza);
+  --mark: var(--blanco);
+}
+
+/* Ours in the dark, "berenjena de noche": tinta page, berenjena panels, papel text.
+   The same values twice: once for the system preference when no choice is
+   stored ("system" follows prefers-color-scheme between papel and berenjena de
+   noche), once for the manual choice and its preview. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --bg: var(--tinta);
+    --surface: var(--noche-panel);
+    --text: var(--papel);
+    --muted: var(--noche-texto-2);
+    --body: var(--noche-cuerpo);
+    --line: var(--noche-linea);
+    --control-border: var(--noche-control);
+    --field-border: var(--noche-campo);
+    --accent: var(--noche-chip);
+    --primary: var(--mostaza);
+    --primary-text: var(--tinta);
+    --secondary-text: var(--papel);
+    --signal: var(--senal);
+    --signal-on: var(--tinta);
+    --signal-text: var(--mostaza);
+    --ok: var(--noche-exito);
+    --ok-bg: var(--noche-exito-fondo);
+    --error: var(--noche-error);
+    --error-bg: var(--noche-error-fondo);
+    --chip: var(--noche-chip);
+    --chip-bg: var(--berenjena);
+    --danger: var(--noche-error);
+    --danger-text: var(--tinta);
+    --focus: var(--mostaza);
+    --nav-bg: var(--berenjena);
+    --nav-fill: var(--nav-bg);
+    --nav-text: var(--papel);
+    --nav-active: var(--mostaza);
+    --nav-line: var(--ciruela);
+    --nav-focus: var(--mostaza);
+    --nav-border: var(--noche-nav-linea);
+  }
+}
+
+[data-theme="ours-dark"] {
+  color-scheme: dark;
+  --bg: var(--tinta);
+  --surface: var(--noche-panel);
+  --text: var(--papel);
+  --muted: var(--noche-texto-2);
+  --body: var(--noche-cuerpo);
+  --line: var(--noche-linea);
+  --control-border: var(--noche-control);
+  --field-border: var(--noche-campo);
+  --accent: var(--noche-chip);
+  --primary: var(--mostaza);
+  --primary-text: var(--tinta);
+  --secondary-text: var(--papel);
+  --signal: var(--senal);
+  --signal-on: var(--tinta);
+  --signal-text: var(--mostaza);
+  --ok: var(--noche-exito);
+  --ok-bg: var(--noche-exito-fondo);
+  --error: var(--noche-error);
+  --error-bg: var(--noche-error-fondo);
+  --chip: var(--noche-chip);
+  --chip-bg: var(--berenjena);
+  --danger: var(--noche-error);
+  --danger-text: var(--tinta);
+  --focus: var(--mostaza);
+  --nav-bg: var(--berenjena);
+  --nav-fill: var(--nav-bg);
+  --nav-text: var(--papel);
+  --nav-active: var(--mostaza);
+  --nav-line: var(--ciruela);
+  --nav-focus: var(--mostaza);
+  --nav-border: var(--noche-nav-linea);
+}
+
+/* The seven other themes (decision 0181), each a full set of the semantic tokens
+   with its own values, fonts and shapes: they are product colors, so they live
+   here and not among the brand values, and none of them takes a brand color
+   (mostaza, berenjena, ciruela, papel, tinta). Only ours does. In every theme an
+   amber of its own (--signal) still marks what needs attention and red (--error)
+   still means an error; the sidebar stays dark, and the logo, the current page
+   and Create take the sidebar's own colors (--nav-text, --nav-active). */
+
+/* Corporate bored: grey page, navy sidebar, Word blue, the system's Arial. */
+[data-theme="corporate"] {
+  --weight-heading: 700;
+  --weight-strong: 700;
+  color-scheme: light;
+  --font-text: Arial, Helvetica, sans-serif;
+  --font-display: var(--font-text);
+  --radius-tiny: 2px;
+  --radius-small: 2px;
+  --radius-medium: 2px;
+  --radius: 2px;
+  --radius-card: 2px;
+  --radius-large: 2px;
+  --radius-pill: 2px;
+  --radius-control: 2px;
+  --bg: #f3f4f6;
+  --surface: #ffffff;
+  --text: #333333;
+  --muted: #5f6368;
+  --body: #404040;
+  --line: #d9dce1;
+  --control-border: #c3c7cd;
+  --field-border: #80858e;
+  --accent: #2b579a;
+  --primary: #2b579a;
+  --primary-text: #ffffff;
+  --secondary-text: #2b579a;
+  --signal: #f0b429;
+  --signal-on: #222222;
+  --signal-text: #7a5200;
+  --ok: #1e6b3a;
+  --ok-bg: #e3f1e7;
+  --error: #b3261e;
+  --error-bg: #fbe4e2;
+  --chip: #1f3a5f;
+  --chip-bg: #dfe7f2;
+  --danger: #b3261e;
+  --danger-text: #ffffff;
+  --focus: #2b579a;
+  --nav-bg: #1f3a5f;
+  --nav-fill: var(--nav-bg);
+  --nav-text: #ffffff;
+  --nav-active: #9cc3ff;
+  --nav-line: #2f4f7a;
+  --nav-focus: #9cc3ff;
+  --nav-border: #1f3a5f;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* Hacker3000: black page, phosphor green, JetBrains Mono everywhere, square
+   corners, outlined buttons and a block caret; a cursor blinks after the page
+   title (styles.css), still under reduced motion. */
+[data-theme="hacker3000"] {
+  --weight-heading: 700;
+  --weight-strong: 700;
+  color-scheme: dark;
+  --font-text: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: var(--font-text);
+  --font-mono: var(--font-text);
+  --radius-tiny: 0;
+  --radius-small: 0;
+  --radius-medium: 0;
+  --radius: 0;
+  --radius-card: 0;
+  --radius-large: 0;
+  --radius-pill: 0;
+  --radius-control: 0;
+  --caret-shape: block;
+  --bg: #000000;
+  --surface: #050f07;
+  --text: #33ff66;
+  --muted: #22c94e;
+  --body: #5cff85;
+  --line: #0f3a18;
+  --control-border: #1d5a2a;
+  --field-border: #1f8a3a;
+  --accent: #9dffb6;
+  --primary: #33ff66;
+  --primary-fill: var(--surface);
+  --primary-text: #33ff66;
+  --accent-text: #000000;
+  --secondary-text: #33ff66;
+  --signal: #ffcc33;
+  --signal-on: #000000;
+  --signal-text: #ffcc33;
+  --ok: #9dffb6;
+  --ok-bg: #0d2e15;
+  --error: #ff6b6b;
+  --error-bg: #3a0c0c;
+  --chip: #9dffb6;
+  --chip-bg: #0d2e15;
+  --danger: #ff6b6b;
+  --danger-text: #000000;
+  --focus: #33ff66;
+  --nav-bg: #031a08;
+  --nav-fill: var(--nav-bg);
+  --nav-text: #33ff66;
+  --nav-active: #33ff66;
+  --nav-line: #0f3a18;
+  --nav-focus: #33ff66;
+  --nav-border: #0f3a18;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* Melancholic poetic sunset: dusk violet, peach, Fraunces italic headings over
+   Atkinson, round pill buttons and soft cards. The sidebar fades to night
+   (--nav-fill; every text of the bar is checked against each stop). */
+[data-theme="sunset"] {
+  --weight-heading: 700;
+  --weight-strong: 700;
+  color-scheme: dark;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-display-style: italic;
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius: 16px;
+  --radius-card: 16px;
+  --radius-large: 16px;
+  --radius-control: 999px;
+  --bg: #2a1b3d;
+  --surface: #3b2550;
+  --text: #f7e6da;
+  --muted: #d4b8c8;
+  --body: #ecd6cf;
+  --line: #533766;
+  --control-border: #6d4a82;
+  --field-border: #a07fb3;
+  --accent: #ffb38a;
+  --primary: #ffb38a;
+  --primary-text: #2a1b3d;
+  --secondary-text: #ffb38a;
+  --signal: #f5b041;
+  --signal-on: #2a1b3d;
+  --signal-text: #f5b041;
+  --ok: #8fdcb0;
+  --ok-bg: #1f3a33;
+  --error: #ff7a9c;
+  --error-bg: #4a1a2e;
+  --chip: #ffd2b8;
+  --chip-bg: #4d2f63;
+  --danger: #ff7a9c;
+  --danger-text: #2a1b3d;
+  --focus: #ffb38a;
+  --nav-bg: #1c1129;
+  --nav-fill: linear-gradient(180deg, #4a2c5e 0%, #1c1129 100%);
+  --nav-text: #f7e6da;
+  --nav-active: #ffb38a;
+  --nav-line: #3b2550;
+  --nav-focus: #ffb38a;
+  --nav-border: #1c1129;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* Deep work abyss: near-black blues, bioluminescent cyan, Inter, minimal corners. */
+[data-theme="abyss"] {
+  --weight-heading: 700;
+  --weight-strong: 700;
+  color-scheme: dark;
+  --font-text: "Inter", system-ui, sans-serif;
+  --font-display: var(--font-text);
+  --radius-tiny: 2px;
+  --radius-small: 2px;
+  --radius-medium: 3px;
+  --radius: 4px;
+  --radius-card: 4px;
+  --radius-large: 6px;
+  --radius-pill: 4px;
+  --radius-control: 4px;
+  --bg: #070d1a;
+  --surface: #0e1a2e;
+  --text: #dce7f5;
+  --muted: #94a9c4;
+  --body: #bccbe0;
+  --line: #1a2b45;
+  --control-border: #2a3f5e;
+  --field-border: #4f6a8f;
+  --accent: #4ff0e0;
+  --primary: #4ff0e0;
+  --primary-text: #04121a;
+  --secondary-text: #dce7f5;
+  --signal: #ffc94d;
+  --signal-on: #070d1a;
+  --signal-text: #ffc94d;
+  --ok: #7fd1a8;
+  --ok-bg: #0f2e26;
+  --error: #ff8a8a;
+  --error-bg: #3a1420;
+  --chip: #9ff6ec;
+  --chip-bg: #0b2f3a;
+  --danger: #ff8a8a;
+  --danger-text: #070d1a;
+  --focus: #4ff0e0;
+  --nav-bg: #040812;
+  --nav-fill: var(--nav-bg);
+  --nav-text: #dce7f5;
+  --nav-active: #4ff0e0;
+  --nav-line: #1a2b45;
+  --nav-focus: #4ff0e0;
+  --nav-border: #1a2b45;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* Touch grass: sage page, moss, Nunito, soft 14 to 18px corners. */
+[data-theme="grass"] {
+  --weight-heading: 700;
+  --weight-strong: 700;
+  color-scheme: light;
+  --font-text: "Nunito", system-ui, sans-serif;
+  --font-display: var(--font-text);
+  --radius-tiny: 4px;
+  --radius-small: 8px;
+  --radius-medium: 10px;
+  --radius: 14px;
+  --radius-card: 16px;
+  --radius-large: 18px;
+  --radius-control: 14px;
+  --bg: #eef3e6;
+  --surface: #f8fbf3;
+  --text: #1f2a16;
+  --muted: #4f6340;
+  --body: #34452a;
+  --line: #d7e0c8;
+  --control-border: #bccaa6;
+  --field-border: #7a8a66;
+  --accent: #3f6b2e;
+  --primary: #3f6b2e;
+  --primary-text: #ffffff;
+  --secondary-text: #3f6b2e;
+  --signal: #f2b632;
+  --signal-on: #1f2a16;
+  --signal-text: #7a5200;
+  --ok: #1f6b45;
+  --ok-bg: #dcebdc;
+  --error: #b3261e;
+  --error-bg: #f7e1dc;
+  --chip: #2f4f22;
+  --chip-bg: #dde8cc;
+  --danger: #b3261e;
+  --danger-text: #ffffff;
+  --focus: #3f6b2e;
+  --nav-bg: #24401a;
+  --nav-fill: var(--nav-bg);
+  --nav-text: #eef3e6;
+  --nav-active: #c8e08a;
+  --nav-line: #3f6b2e;
+  --nav-focus: #c8e08a;
+  --nav-border: #24401a;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* Synthwave overtime: night purple, neon pink buttons, cyan links, Space Grotesk. */
+[data-theme="synthwave"] {
+  --weight-heading: 700;
+  --weight-strong: 700;
+  color-scheme: dark;
+  --font-text: "Space Grotesk", system-ui, sans-serif;
+  --font-display: var(--font-text);
+  --radius-tiny: 4px;
+  --radius-small: 6px;
+  --radius-medium: 6px;
+  --radius: 8px;
+  --radius-card: 10px;
+  --radius-large: 10px;
+  --radius-control: 6px;
+  --bg: #1a0b2e;
+  --surface: #2a1248;
+  --text: #f5e9ff;
+  --muted: #c9b3e6;
+  --body: #e2d0f5;
+  --line: #3d1f63;
+  --control-border: #5a2f8a;
+  --field-border: #8a5cc0;
+  --accent: #29e7ff;
+  --primary: #ff3ea5;
+  --primary-text: #1a0b2e;
+  --secondary-text: #29e7ff;
+  --signal: #ffd23f;
+  --signal-on: #1a0b2e;
+  --signal-text: #ffd23f;
+  --ok: #7fe0b0;
+  --ok-bg: #123a30;
+  --error: #ff6b6b;
+  --error-bg: #4a1426;
+  --chip: #ff9ad0;
+  --chip-bg: #43174f;
+  --danger: #ff6b6b;
+  --danger-text: #1a0b2e;
+  --focus: #29e7ff;
+  --nav-bg: #12061f;
+  --nav-fill: var(--nav-bg);
+  --nav-text: #f5e9ff;
+  --nav-active: #ff3ea5;
+  --nav-line: #3d1f63;
+  --nav-focus: #29e7ff;
+  --nav-border: #3d1f63;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* No-excuses contrast: black on white, AAA text, a larger base size, 3px borders
+   and a thick blue focus ring. */
+[data-theme="contrast"] {
+  color-scheme: light;
+  --size-base: 112.5%;
+  --border-width: 3px;
+  --focus-width: 4px;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #000000;
+  --muted: #1a1a1a;
+  --body: #000000;
+  --line: #000000;
+  --control-border: #000000;
+  --field-border: #000000;
+  --accent: #000000;
+  --primary: #000000;
+  --primary-text: #ffffff;
+  --secondary-text: #000000;
+  --signal: #ffcc00;
+  --signal-on: #000000;
+  --signal-text: #5c4000;
+  --ok: #005a2b;
+  --ok-bg: #ffffff;
+  --error: #a8001c;
+  --error-bg: #ffffff;
+  --chip: #000000;
+  --chip-bg: #ffffff;
+  --danger: #a8001c;
+  --danger-text: #ffffff;
+  --focus: #0047ff;
+  --nav-bg: #000000;
+  --nav-fill: var(--nav-bg);
+  --nav-text: #ffffff;
+  --nav-active: #ffffff;
+  --nav-line: #4d4d4d;
+  --nav-focus: #ffffff;
+  --nav-border: #000000;
+  /* The logo in the theme's sidebar colors: only ours keeps the brand's. */
+  --logo-name: var(--nav-text);
+  --logo-os: var(--nav-active);
+  --mark: var(--nav-text);
+}
+
+/* A radio's or a checkbox's mark: the theme's primary color, the one of its
+   buttons, not the browser's blue. Set on every element that sets a theme, so a
+   theme's preview gets its own. */
+:root,
+[data-theme] {
+  --control-accent: var(--primary);
+}

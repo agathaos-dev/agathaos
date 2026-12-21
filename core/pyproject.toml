@@ -1,0 +1,24 @@
+[project]
+name = "agathaos-core"
+version = "0.0.0"
+description = "Agatha core: event model, canonical form, signatures, validation and projection."
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Luis Fuentes" }]
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=50.0.2,<51",
+    "pydantic>=2.14.1,<3",
+]
+
+[project.optional-dependencies]
+# PostgresEventStore (docs/decisions/0140).
+postgres = ["psycopg[binary]>=3.2,<4"]
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "agatha_core"

@@ -1,0 +1,283 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agatha.dev/schemas/report.changes.v1.json",
+  "title": "Agatha change-management report",
+  "description": "Output of `agatha report changes --format json` (docs/specs/06-web-queues-connectors-report.md, decision 0125). Computed by agatha_core.report from the log alone. Keys are sorted; the same log, window and repositories give the same bytes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["report", "version", "team", "window", "repos", "log", "summary", "changes"],
+  "properties": {
+    "report": {"const": "changes"},
+    "version": {"const": 1},
+    "team": {
+      "description": "The team's id and name, null for an empty log.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "name"],
+          "properties": {"id": {"type": "string"}, "name": {"type": "string"}}
+        },
+        {"type": "null"}
+      ]
+    },
+    "window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "utc_offset"],
+      "properties": {
+        "from": {"$ref": "#/$defs/day"},
+        "to": {"$ref": "#/$defs/day"},
+        "utc_offset": {"type": "string", "pattern": "^[+-][0-9]{2}:[0-9]{2}$", "description": "Where the window's days start."}
+      }
+    },
+    "repos": {
+      "description": "The repositories asked for with --repo, or null for all.",
+      "type": ["array", "null"],
+      "items": {"$ref": "#/$defs/repo"}
+    },
+    "log": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["events", "at", "invalid_by_authority"],
+      "properties": {
+        "events": {"type": "integer", "minimum": 0, "description": "Events in the log the report was computed from."},
+        "at": {"oneOf": [{"$ref": "#/$defs/id"}, {"type": "null"}], "description": "The last of them in canonical order."},
+        "invalid_by_authority": {"type": "integer", "minimum": 0}
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["facts", "answers"],
+      "properties": {
+        "facts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "changes", "repos", "with_task", "without_task", "with_agent_session", "agent_tools", "commits",
+            "commits_with_session", "with_forge_approval", "with_person_approval",
+            "without_approval", "with_ci_success", "with_ci_failure_only", "with_tests",
+            "with_analysis", "gates_passed", "gates_failed", "without_gate", "decisions",
+            "approvers", "merge_time_from_forge", "with_files_recorded"
+          ],
+          "properties": {
+            "changes": {"$ref": "#/$defs/count"},
+            "repos": {"type": "array", "items": {"$ref": "#/$defs/repo"}},
+            "with_task": {"$ref": "#/$defs/count"},
+            "without_task": {"$ref": "#/$defs/count", "description": "Changes without a task: merged PRs no task claims, such as a history imported with `agatha ingest git --since`."},
+            "with_agent_session": {"$ref": "#/$defs/count"},
+            "agent_tools": {"type": "object", "additionalProperties": {"$ref": "#/$defs/count"}, "description": "Changes per agent tool."},
+            "commits": {"$ref": "#/$defs/count", "description": "Commits of the changes, merge commits apart."},
+            "commits_with_session": {"$ref": "#/$defs/count"},
+            "with_forge_approval": {"$ref": "#/$defs/count"},
+            "with_person_approval": {"$ref": "#/$defs/count"},
+            "without_approval": {"$ref": "#/$defs/count"},
+            "with_ci_success": {"$ref": "#/$defs/count"},
+            "with_ci_failure_only": {"$ref": "#/$defs/count"},
+            "with_tests": {"$ref": "#/$defs/count"},
+            "with_analysis": {"$ref": "#/$defs/count"},
+            "gates_passed": {"$ref": "#/$defs/count", "description": "Changes with gate results, all passed."},
+            "gates_failed": {"$ref": "#/$defs/count"},
+            "without_gate": {"$ref": "#/$defs/count"},
+            "decisions": {"$ref": "#/$defs/count", "description": "Distinct decisions in force on the changes."},
+            "approvers": {"type": "array", "items": {"type": "string"}, "description": "Persons, and forge accounts as forge:<login>."},
+            "merge_time_from_forge": {"$ref": "#/$defs/count"},
+            "with_files_recorded": {"$ref": "#/$defs/count", "description": "Changes whose merge recorded its files."}
+          }
+        },
+        "answers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["item", "question", "answer"],
+            "properties": {
+              "item": {"enum": ["review", "ai_control", "approval", "evidence"]},
+              "question": {"type": "string"},
+              "answer": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "changes": {"type": "array", "items": {"$ref": "#/$defs/change"}, "description": "PRs merged in the window, by merge time, repository and number."}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "day": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "utc": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "repo": {"type": "string", "minLength": 1},
+    "count": {"type": "integer", "minimum": 0},
+    "actor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind"],
+      "properties": {
+        "kind": {"enum": ["person", "agent", "system"]},
+        "person": {"type": "string"},
+        "tool": {"type": "string"},
+        "source": {"type": "string"}
+      }
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pr", "commits", "files", "files_state", "changed_files", "tasks", "sessions", "tools", "people",
+        "evidence", "gates", "decisions", "approvals"
+      ],
+      "properties": {
+        "pr": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["repo", "number", "merged_at", "merged_at_source", "day", "merge_commit", "observed"],
+          "properties": {
+            "repo": {"$ref": "#/$defs/repo"},
+            "number": {"type": "integer", "minimum": 1},
+            "merged_at": {"$ref": "#/$defs/utc"},
+            "merged_at_source": {"enum": ["forge", "observed"], "description": "forge: the pr_merged's merged_at; observed: when a node observed the merge."},
+            "day": {"$ref": "#/$defs/day", "description": "The day of merged_at at the window's offset."},
+            "merge_commit": {"type": ["string", "null"]},
+            "observed": {"$ref": "#/$defs/id", "description": "The pr_merged event."}
+          }
+        },
+        "commits": {
+          "type": "array",
+          "description": "As merged: the PR's commits, then its merge commit.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sha", "merge", "sessions"],
+            "properties": {
+              "sha": {"type": "string", "minLength": 1},
+              "merge": {"type": "boolean"},
+              "sessions": {"type": "array", "items": {"$ref": "#/$defs/id"}, "description": "Named by its Agatha-Session trailers."}
+            }
+          }
+        },
+        "files": {"type": ["array", "null"], "items": {"type": "string"}, "description": "The files its merge commit changed, as its pr_merged recorded them at ingestion (file anchors); null when not recorded."},
+        "files_state": {"enum": ["recorded", "truncated", "not_recorded"], "description": "truncated: the merge recorded fewer file anchors than changed_files."},
+        "changed_files": {"type": ["integer", "null"], "minimum": 0, "description": "The pr_merged's changed_files: how many files the merge commit changed."},
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["task", "title", "state", "initiative", "created_by", "implements"],
+            "properties": {
+              "task": {"$ref": "#/$defs/id"},
+              "title": {"type": "string"},
+              "state": {"type": "string"},
+              "initiative": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["id", "title"],
+                "properties": {"id": {"$ref": "#/$defs/id"}, "title": {"type": ["string", "null"]}}
+              },
+              "created_by": {"type": "string"},
+              "implements": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+              "proposed_by": {"$ref": "#/$defs/actor", "description": "Who proposed the task the person accepted."}
+            }
+          }
+        },
+        "sessions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["session", "task", "actor", "state", "started", "via"],
+            "properties": {
+              "session": {"$ref": "#/$defs/id"},
+              "task": {"$ref": "#/$defs/id"},
+              "actor": {"$ref": "#/$defs/actor"},
+              "state": {"type": "string"},
+              "started": {"$ref": "#/$defs/utc"},
+              "ended": {"$ref": "#/$defs/utc"},
+              "via": {"type": "array", "items": {"enum": ["commit", "task"]}}
+            }
+          }
+        },
+        "tools": {"type": "array", "items": {"type": "string"}},
+        "people": {"type": "array", "items": {"type": "string"}},
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["evidence", "kind", "result", "by", "recorded", "commits"],
+            "properties": {
+              "evidence": {"$ref": "#/$defs/id"},
+              "kind": {"enum": ["tests", "review", "ci", "analysis", "manual"]},
+              "result": {"type": "string"},
+              "by": {"$ref": "#/$defs/actor"},
+              "recorded": {"$ref": "#/$defs/utc"},
+              "commits": {"type": "array", "items": {"type": "string"}},
+              "workflow": {"type": "string"},
+              "source": {"type": "string"},
+              "counts": {"type": "object", "additionalProperties": {"$ref": "#/$defs/count"}},
+              "new": {"$ref": "#/$defs/count"},
+              "reviewer": {"type": "string"},
+              "ref": {"type": ["string", "integer"]}
+            }
+          }
+        },
+        "gates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["gate", "point", "target", "result", "evaluation", "commit", "evaluator", "rule_versions", "violations"],
+            "properties": {
+              "gate": {"$ref": "#/$defs/id"},
+              "point": {"type": ["string", "null"]},
+              "target": {"type": "string", "description": "A task id, or pr:<repo>#<number>."},
+              "result": {"type": "string"},
+              "evaluation": {"$ref": "#/$defs/id"},
+              "commit": {"type": "string"},
+              "evaluator": {"type": "string", "description": "The key that signed the evaluation."},
+              "rule_versions": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+              "violations": {"$ref": "#/$defs/count"}
+            }
+          }
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["decision", "subject", "scope", "state", "choice", "alternative", "signed_by", "signed", "proposed_by", "why"],
+            "properties": {
+              "decision": {"$ref": "#/$defs/id"},
+              "subject": {"type": "string"},
+              "scope": {"type": "string"},
+              "state": {"type": "string", "description": "In the whole log, now."},
+              "choice": {"type": ["integer", "null"]},
+              "alternative": {"type": ["string", "null"]},
+              "signed_by": {"type": "array", "items": {"type": "string"}},
+              "signed": {"$ref": "#/$defs/utc"},
+              "proposed_by": {"$ref": "#/$defs/actor"},
+              "why": {"type": "array", "items": {"enum": ["anchor", "gate", "implements"]}}
+            }
+          }
+        },
+        "approvals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["how"],
+            "properties": {
+              "how": {"enum": ["review", "task.created", "decision.signed"]},
+              "person": {"type": "string"},
+              "reviewer": {"type": "string"},
+              "evidence": {"$ref": "#/$defs/id"},
+              "task": {"$ref": "#/$defs/id"},
+              "decision": {"$ref": "#/$defs/id"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "at": "sha256:a279bf96ddd0dab5bf3a8dac1650dd4e2fa3363a005ad5c6158f66a91a8d7c5e",
+  "now": 1793113200000,
+  "today": 20753,
+  "utc_offset_minutes": -180,
+  "stale_days": 14,
+  "velocity_weeks": 4,
+  "team": {
+    "done": 2,
+    "total": 5,
+    "percent": 47,
+    "by_state": {
+      "cancelled": 1,
+      "done": 2,
+      "in_progress": 1,
+      "in_review": 1,
+      "open": 1
+    },
+    "velocity": 0.5,
+    "wip": 2,
+    "blocked": 0,
+    "stale": 0,
+    "lead_time_days": 2.0,
+    "cycle_time_days": 1.4,
+    "throughput": [
+      {
+        "first_day": 20698,
+        "last_day": 20704,
+        "done": 0
+      },
+      {
+        "first_day": 20705,
+        "last_day": 20711,
+        "done": 0
+      },
+      {
+        "first_day": 20712,
+        "last_day": 20718,
+        "done": 0
+      },
+      {
+        "first_day": 20719,
+        "last_day": 20725,
+        "done": 0
+      },
+      {
+        "first_day": 20726,
+        "last_day": 20732,
+        "done": 0
+      },
+      {
+        "first_day": 20733,
+        "last_day": 20739,
+        "done": 0
+      },
+      {
+        "first_day": 20740,
+        "last_day": 20746,
+        "done": 0
+      },
+      {
+        "first_day": 20747,
+        "last_day": 20753,
+        "done": 2
+      }
+    ]
+  },
+  "initiatives": [
+    {
+      "id": "sha256:50a5c5ee1b14e1b635ffb5d1fe576600cbb32fa70b22e078521ccb84da394c92",
+      "title": "J",
+      "state": "done",
+      "priority": 1,
+      "created": 1792756800000,
+      "started": 1792846800000,
+      "closed": 1793016000000,
+      "forecast": null,
+      "done": 1,
+      "total": 1,
+      "percent": 100,
+      "by_state": {
+        "done": 1
+      },
+      "velocity": 0.25,
+      "wip": 0,
+      "blocked": 0,
+      "stale": 0,
+      "lead_time_days": 3.0,
+      "cycle_time_days": 2.0,
+      "throughput": [
+        {
+          "first_day": 20698,
+          "last_day": 20704,
+          "done": 0
+        },
+        {
+          "first_day": 20705,
+          "last_day": 20711,
+          "done": 0
+        },
+        {
+          "first_day": 20712,
+          "last_day": 20718,
+          "done": 0
+        },
+        {
+          "first_day": 20719,
+          "last_day": 20725,
+          "done": 0
+        },
+        {
+          "first_day": 20726,
+          "last_day": 20732,
+          "done": 0
+        },
+        {
+          "first_day": 20733,
+          "last_day": 20739,
+          "done": 0
+        },
+        {
+          "first_day": 20740,
+          "last_day": 20746,
+          "done": 0
+        },
+        {
+          "first_day": 20747,
+          "last_day": 20753,
+          "done": 1
+        }
+      ],
+      "burn": [
+        {
+          "day": 20750,
+          "scope": 1,
+          "done": 0
+        },
+        {
+          "day": 20751,
+          "scope": 1,
+          "done": 0
+        },
+        {
+          "day": 20752,
+          "scope": 1,
+          "done": 1
+        }
+      ],
+      "tasks": [
+        {
+          "id": "sha256:faedaef714f27deb2a1459bcfb4b61ecee8bceddf5f38fdf1e020786972a3512",
+          "title": "F",
+          "state": "done",
+          "weight": 1000,
+          "percent": 100,
+          "basis": [
+            {
+              "code": "pr_merged",
+              "repo": "github.com/org/api",
+              "number": 4
+            },
+            {
+              "code": "no_close_gate"
+            }
+          ],
+          "moved_by": {
+            "event": "sha256:9e5b057380e4f29b8d3dc63d7c9d0348477caeb2aff1404f198b28230bf503e9",
+            "type": "delivery.observed",
+            "at": 1793016000000
+          },
+          "created": 1792758600000,
+          "started": 1792846800000,
+          "done": 1793016000000,
+          "cancelled": null,
+          "last_activity": 1793016000000,
+          "lead_time_days": 3.0,
+          "cycle_time_days": 2.0,
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff",
+      "title": "I",
+      "state": "in_progress",
+      "priority": 1,
+      "created": 1792587600000,
+      "started": 1792591200000,
+      "closed": null,
+      "forecast": 1800370800000,
+      "done": 1,
+      "total": 4,
+      "percent": 34,
+      "by_state": {
+        "cancelled": 1,
+        "done": 1,
+        "in_progress": 1,
+        "in_review": 1,
+        "open": 1
+      },
+      "velocity": 0.25,
+      "wip": 2,
+      "blocked": 0,
+      "stale": 0,
+      "lead_time_days": 1.0,
+      "cycle_time_days": 0.9,
+      "throughput": [
+        {
+          "first_day": 20698,
+          "last_day": 20704,
+          "done": 0
+        },
+        {
+          "first_day": 20705,
+          "last_day": 20711,
+          "done": 0
+        },
+        {
+          "first_day": 20712,
+          "last_day": 20718,
+          "done": 0
+        },
+        {
+          "first_day": 20719,
+          "last_day": 20725,
+          "done": 0
+        },
+        {
+          "first_day": 20726,
+          "last_day": 20732,
+          "done": 0
+        },
+        {
+          "first_day": 20733,
+          "last_day": 20739,
+          "done": 0
+        },
+        {
+          "first_day": 20740,
+          "last_day": 20746,
+          "done": 0
+        },
+        {
+          "first_day": 20747,
+          "last_day": 20753,
+          "done": 1
+        }
+      ],
+      "burn": [
+        {
+          "day": 20747,
+          "scope": 2,
+          "done": 0
+        },
+        {
+          "day": 20748,
+          "scope": 4,
+          "done": 1
+        },
+        {
+          "day": 20749,
+          "scope": 4,
+          "done": 1
+        },
+        {
+          "day": 20750,
+          "scope": 4,
+          "done": 1
+        },
+        {
+          "day": 20751,
+          "scope": 4,
+          "done": 1
+        },
+        {
+          "day": 20752,
+          "scope": 4,
+          "done": 1
+        },
+        {
+          "day": 20753,
+          "scope": 4,
+          "done": 1
+        }
+      ],
+      "tasks": [
+        {
+          "id": "sha256:3df5328aeed7e60c8f08a6a6d7b9e13709ef87896e31bf9efb8bd03d8173bc08",
+          "title": "A",
+          "state": "done",
+          "weight": 1000,
+          "percent": 100,
+          "basis": [
+            {
+              "code": "pr_merged",
+              "repo": "github.com/org/api",
+              "number": 2
+            },
+            {
+              "code": "no_close_gate"
+            }
+          ],
+          "moved_by": {
+            "event": "sha256:5d9c14ad0cbd6b9e6c76762bb5402197350dcb133687f9cdcc70403cada6c80c",
+            "type": "delivery.observed",
+            "at": 1792670400000
+          },
+          "created": 1792587960000,
+          "started": 1792591200000,
+          "done": 1792670400000,
+          "cancelled": null,
+          "last_activity": 1792677600000,
+          "lead_time_days": 1.0,
+          "cycle_time_days": 0.9,
+          "stale": false
+        },
+        {
+          "id": "sha256:3e1347426d3b89367e861147dc8548a3afdfba961f4aaeead1b00aa25dca23ca",
+          "title": "B",
+          "state": "in_review",
+          "weight": 250,
+          "percent": 25,
+          "basis": [
+            {
+              "code": "pr_open",
+              "repo": "github.com/org/api",
+              "number": 3
+            },
+            {
+              "code": "no_close_gate"
+            }
+          ],
+          "moved_by": {
+            "event": "sha256:d884d65634ffbe8c2619c0b175b8e03049fb8ae6cc47feffb1f1e0efdeec6ba2",
+            "type": "delivery.observed",
+            "at": 1792686600000
+          },
+          "created": 1792588320000,
+          "started": 1792594800000,
+          "done": null,
+          "cancelled": null,
+          "last_activity": 1792686600000,
+          "lead_time_days": null,
+          "cycle_time_days": null,
+          "stale": false
+        },
+        {
+          "id": "sha256:9882c3a6d45aeea17fbba988ab65528345dae3329a21cca753766fb1c921724c",
+          "title": "C",
+          "state": "cancelled",
+          "weight": null,
+          "percent": null,
+          "basis": [
+            {
+              "code": "cancelled",
+              "event": "sha256:8b8897230c98511c7325ef71825fce4b4e0b2e5d761a6dcc77b47ff8c7b1c2f1"
+            }
+          ],
+          "moved_by": {
+            "event": "sha256:8b8897230c98511c7325ef71825fce4b4e0b2e5d761a6dcc77b47ff8c7b1c2f1",
+            "type": "task.cancelled",
+            "at": 1792692000000
+          },
+          "created": 1792688400000,
+          "started": null,
+          "done": null,
+          "cancelled": 1792692000000,
+          "last_activity": 1792692000000,
+          "lead_time_days": null,
+          "cycle_time_days": null,
+          "stale": false
+        },
+        {
+          "id": "sha256:758ea1d354e25fad5b7a833cff087b5d0ed8a2d8a97c43b651ef19aec525dd3d",
+          "title": "D",
+          "state": "open",
+          "weight": 0,
+          "percent": 0,
+          "basis": [
+            {
+              "code": "no_session"
+            }
+          ],
+          "moved_by": {
+            "event": "sha256:758ea1d354e25fad5b7a833cff087b5d0ed8a2d8a97c43b651ef19aec525dd3d",
+            "type": "task.created",
+            "at": 1792695600000
+          },
+          "created": 1792695600000,
+          "started": null,
+          "done": null,
+          "cancelled": null,
+          "last_activity": 1792695600000,
+          "lead_time_days": null,
+          "cycle_time_days": null,
+          "stale": false
+        },
+        {
+          "id": "sha256:e8121f6261b660c07209f62659ae4658e0377c998bca4875200498be1617baa4",
+          "title": "E",
+          "state": "in_progress",
+          "weight": 125,
+          "percent": 12.5,
+          "basis": [
+            {
+              "code": "no_pr",
+              "sessions": 1
+            }
+          ],
+          "moved_by": {
+            "event": "sha256:6334f33cc26cf30f1147a4a988babff2953e3e93e3f4aa14d0f20f1a32656d54",
+            "type": "session.started",
+            "at": 1792699200000
+          },
+          "created": 1792697400000,
+          "started": 1792699200000,
+          "done": null,
+          "cancelled": null,
+          "last_activity": 1792699200000,
+          "lead_time_days": null,
+          "cycle_time_days": null,
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "sha256:64a47ff3557a6a8884d31139856af479f2a4add63783df282380a88d9283989b",
+      "title": "K",
+      "state": "open",
+      "priority": 1,
+      "created": 1793019600000,
+      "started": null,
+      "closed": null,
+      "forecast": null,
+      "done": 0,
+      "total": 0,
+      "percent": null,
+      "by_state": {},
+      "velocity": 0.0,
+      "wip": 0,
+      "blocked": 0,
+      "stale": 0,
+      "lead_time_days": null,
+      "cycle_time_days": null,
+      "throughput": [
+        {
+          "first_day": 20698,
+          "last_day": 20704,
+          "done": 0
+        },
+        {
+          "first_day": 20705,
+          "last_day": 20711,
+          "done": 0
+        },
+        {
+          "first_day": 20712,
+          "last_day": 20718,
+          "done": 0
+        },
+        {
+          "first_day": 20719,
+          "last_day": 20725,
+          "done": 0
+        },
+        {
+          "first_day": 20726,
+          "last_day": 20732,
+          "done": 0
+        },
+        {
+          "first_day": 20733,
+          "last_day": 20739,
+          "done": 0
+        },
+        {
+          "first_day": 20740,
+          "last_day": 20746,
+          "done": 0
+        },
+        {
+          "first_day": 20747,
+          "last_day": 20753,
+          "done": 0
+        }
+      ],
+      "burn": [
+        {
+          "day": 20752,
+          "scope": 0,
+          "done": 0
+        },
+        {
+          "day": 20753,
+          "scope": 0,
+          "done": 0
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "id": "sha256:03b4389a633320821f32c87ae86de37ff900b83ebde65b1cb2f8b7e6c1a72e8a",
+      "title": "L",
+      "state": "cancelled",
+      "priority": 1,
+      "created": 1793023200000,
+      "started": null,
+      "closed": 1793026800000,
+      "forecast": null,
+      "done": 0,
+      "total": 0,
+      "percent": null,
+      "by_state": {},
+      "velocity": 0.0,
+      "wip": 0,
+      "blocked": 0,
+      "stale": 0,
+      "lead_time_days": null,
+      "cycle_time_days": null,
+      "throughput": [
+        {
+          "first_day": 20698,
+          "last_day": 20704,
+          "done": 0
+        },
+        {
+          "first_day": 20705,
+          "last_day": 20711,
+          "done": 0
+        },
+        {
+          "first_day": 20712,
+          "last_day": 20718,
+          "done": 0
+        },
+        {
+          "first_day": 20719,
+          "last_day": 20725,
+          "done": 0
+        },
+        {
+          "first_day": 20726,
+          "last_day": 20732,
+          "done": 0
+        },
+        {
+          "first_day": 20733,
+          "last_day": 20739,
+          "done": 0
+        },
+        {
+          "first_day": 20740,
+          "last_day": 20746,
+          "done": 0
+        },
+        {
+          "first_day": 20747,
+          "last_day": 20753,
+          "done": 0
+        }
+      ],
+      "burn": [
+        {
+          "day": 20752,
+          "scope": 0,
+          "done": 0
+        }
+      ],
+      "tasks": []
+    }
+  ]
+}

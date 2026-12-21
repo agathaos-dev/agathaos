@@ -1,0 +1,17 @@
+# Local Semgrep rules of the SARIF fixture: one per SARIF level, no registry.
+rules:
+  - id: fixture.eval
+    languages: [python]
+    severity: ERROR
+    message: eval() runs arbitrary code
+    pattern: eval(...)
+  - id: fixture.shell-true
+    languages: [python]
+    severity: WARNING
+    message: a shell runs this command
+    pattern: subprocess.call(..., shell=True, ...)
+  - id: fixture.md5
+    languages: [python]
+    severity: INFO
+    message: MD5 is not collision resistant
+    pattern: hashlib.md5(...)

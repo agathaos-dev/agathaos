@@ -1,0 +1,21 @@
+{
+  "action": "created",
+  "issue": {
+    "number": 12,
+    "title": "Fix typo in the inbox view",
+    "user": {"login": "ana-dev", "id": 5001, "type": "User"},
+    "pull_request": {
+      "url": "https://api.github.com/repos/agathaos-dev/agathaos/pulls/12",
+      "html_url": "https://github.com/agathaos-dev/agathaos/pull/12"
+    }
+  },
+  "comment": {
+    "id": 9001,
+    "html_url": "https://github.com/agathaos-dev/agathaos/pull/12#issuecomment-9001",
+    "body": "I have read CLA.md and I agree to its terms.\n",
+    "user": {"login": "ana-dev", "id": 5001, "type": "User"},
+    "created_at": "2026-10-21T20:15:00Z"
+  },
+  "repository": {"full_name": "agathaos-dev/agathaos"},
+  "sender": {"login": "ana-dev", "id": 5001, "type": "User"}
+}

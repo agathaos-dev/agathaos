@@ -1,0 +1,60 @@
+file shop/__init__.py Python
+file shop/api/__init__.py Python
+file shop/api/orders.py Python
+file shop/db/__init__.py Python
+file shop/db/connection.py Python
+file shop/domain/__init__.py Python
+file shop/domain/order.py Python
+file shop/inventory/__init__.py Python
+file shop/inventory/stock.py Python
+file shop/payments/__init__.py Python
+file shop/payments/charge.py Python
+file shop/repo/__init__.py Python
+file shop/repo/orders.py Python
+file shop/services/__init__.py Python
+file shop/services/ordering.py Python
+edge shop/api/orders.py -> external:python-stdlib (3)
+edge shop/api/orders.py -> shop/services/ordering.py (3)
+edge shop/db/connection.py -> external:python-stdlib (4)
+edge shop/domain/order.py -> external:python-stdlib (2)
+edge shop/inventory/stock.py -> external:python-stdlib (2)
+edge shop/payments/charge.py -> external:python-stdlib (1)
+edge shop/payments/charge.py -> shop/domain/order.py (4)
+edge shop/repo/orders.py -> external:python-stdlib (1)
+edge shop/repo/orders.py -> shop/db/connection.py (3)
+edge shop/repo/orders.py -> shop/domain/order.py (4)
+edge shop/services/ordering.py -> external:python-stdlib (3)
+edge shop/services/ordering.py -> shop/domain/order.py (3)
+edge shop/services/ordering.py -> shop/repo/orders.py (3)
+symbol shop/api/orders.py: scip-python python . . `shop.api.orders`/__init__: -> scip-python python . . `shop.services.ordering`/__init__: [shop/services/ordering.py] (1)
+symbol shop/api/orders.py: scip-python python . . `shop.api.orders`/__init__: -> scip-python python . . `shop.services.ordering`/place(). [shop/services/ordering.py] (1)
+symbol shop/api/orders.py: scip-python python . . `shop.api.orders`/post_order(). -> scip-python python . . `shop.services.ordering`/place(). [shop/services/ordering.py] (1)
+symbol shop/api/orders.py: scip-python python . . `shop.api.orders`/post_order(). -> scip-python python python-stdlib 3.11 builtins/int# [external:python-stdlib] (1)
+symbol shop/api/orders.py: scip-python python . . `shop.api.orders`/post_order(). -> scip-python python python-stdlib 3.11 builtins/str# [external:python-stdlib] (2)
+symbol shop/db/connection.py: scip-python python . . `shop.db.connection`/connect(). -> scip-python python python-stdlib 3.11 builtins/dict# [external:python-stdlib] (1)
+symbol shop/db/connection.py: scip-python python . . `shop.db.connection`/connect(). -> scip-python python python-stdlib 3.11 builtins/str# [external:python-stdlib] (3)
+symbol shop/domain/order.py: scip-python python . . `shop.domain.order`/Order#__init__(). -> scip-python python python-stdlib 3.11 builtins/int# [external:python-stdlib] (1)
+symbol shop/domain/order.py: scip-python python . . `shop.domain.order`/Order#__init__(). -> scip-python python python-stdlib 3.11 builtins/str# [external:python-stdlib] (1)
+symbol shop/inventory/stock.py: scip-python python . . `shop.inventory.stock`/reserve(). -> scip-python python python-stdlib 3.11 builtins/bool# [external:python-stdlib] (1)
+symbol shop/inventory/stock.py: scip-python python . . `shop.inventory.stock`/reserve(). -> scip-python python python-stdlib 3.11 builtins/str# [external:python-stdlib] (1)
+symbol shop/payments/charge.py: scip-python python . . `shop.payments.charge`/__init__: -> scip-python python . . `shop.domain.order`/Order# [shop/domain/order.py] (1)
+symbol shop/payments/charge.py: scip-python python . . `shop.payments.charge`/__init__: -> scip-python python . . `shop.domain.order`/__init__: [shop/domain/order.py] (1)
+symbol shop/payments/charge.py: scip-python python . . `shop.payments.charge`/charge(). -> scip-python python . . `shop.domain.order`/Order# [shop/domain/order.py] (1)
+symbol shop/payments/charge.py: scip-python python . . `shop.payments.charge`/charge(). -> scip-python python . . `shop.domain.order`/Order#amount. [shop/domain/order.py] (1)
+symbol shop/payments/charge.py: scip-python python . . `shop.payments.charge`/charge(). -> scip-python python python-stdlib 3.11 builtins/int# [external:python-stdlib] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/__init__: -> scip-python python . . `shop.db.connection`/__init__: [shop/db/connection.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/__init__: -> scip-python python . . `shop.db.connection`/connect(). [shop/db/connection.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/__init__: -> scip-python python . . `shop.domain.order`/Order# [shop/domain/order.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/__init__: -> scip-python python . . `shop.domain.order`/__init__: [shop/domain/order.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/save(). -> scip-python python . . `shop.db.connection`/connect(). [shop/db/connection.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/save(). -> scip-python python . . `shop.domain.order`/Order# [shop/domain/order.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/save(). -> scip-python python . . `shop.domain.order`/Order#order_id. [shop/domain/order.py] (1)
+symbol shop/repo/orders.py: scip-python python . . `shop.repo.orders`/save(). -> scip-python python python-stdlib 3.11 builtins/str# [external:python-stdlib] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/__init__: -> scip-python python . . `shop.domain.order`/Order# [shop/domain/order.py] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/__init__: -> scip-python python . . `shop.domain.order`/__init__: [shop/domain/order.py] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/__init__: -> scip-python python . . `shop.repo.orders`/__init__: [shop/repo/orders.py] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/__init__: -> scip-python python . . `shop.repo.orders`/save(). [shop/repo/orders.py] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/place(). -> scip-python python . . `shop.domain.order`/Order# [shop/domain/order.py] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/place(). -> scip-python python . . `shop.repo.orders`/save(). [shop/repo/orders.py] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/place(). -> scip-python python python-stdlib 3.11 builtins/int# [external:python-stdlib] (1)
+symbol shop/services/ordering.py: scip-python python . . `shop.services.ordering`/place(). -> scip-python python python-stdlib 3.11 builtins/str# [external:python-stdlib] (2)

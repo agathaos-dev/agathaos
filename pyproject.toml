@@ -1,0 +1,93 @@
+[project]
+name = "agathaos-workspace"
+version = "0.0.0"
+description = "Workspace root for Agatha. Not published."
+requires-python = ">=3.12"
+
+[dependency-groups]
+dev = [
+    "cryptography>=50",
+    "rfc8785>=0.1.4",
+    "pytest>=9.1",
+    "ruff==0.17.1",
+    "mypy==2.4.0",
+    "agathaos-core[postgres]",
+    "agathaos",
+    "agathaos-shortcut",
+    "agathaos-clickup",
+    "agathaos-server",
+    "hypothesis==6.169.0",
+    # Browser end-to-end test of the passkey flow (docs/decisions/0036).
+    "playwright==1.64.0",
+    # The change report's schema and PDF are checked in tests (decisions 0125, 0126).
+    "pypdf==6.21.1",
+    "types-jsonschema==4.26.0.20261006",
+    "jsonschema>=4.26",
+]
+
+[tool.uv]
+package = false
+required-version = ">=0.13.4"
+# Node dependencies: releases at least a week old when phase 2 was locked
+# (docs/decisions/0029).
+exclude-newer-package = { fastapi = "2026-10-14T00:00:00Z", starlette = "2026-10-14T00:00:00Z", truststore = "2026-10-14T00:00:00Z" }
+
+[tool.uv.workspace]
+members = ["core", "node", "server", "integrations/shortcut", "integrations/clickup"]
+
+[tool.uv.sources]
+agathaos-core = { workspace = true }
+agathaos = { workspace = true }
+agathaos-shortcut = { workspace = true }
+agathaos-clickup = { workspace = true }
+agathaos-server = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = [
+    "spec/tests",
+    "core/tests",
+    "node/tests",
+    "server/tests",
+    "integrations/shortcut/tests",
+    "integrations/clickup/tests",
+    "tests",
+]
+pythonpath = [
+    ".github/cla",
+    "integrations/github-action",
+    "integrations/shortcut/tests",
+    "integrations/clickup/tests",
+    "core/tests",
+    "node/tests",
+    "server/tests",
+]
+addopts = "--import-mode=importlib -ra"
+markers = [
+    "e2e: browser end-to-end test (needs web/dist and Playwright's Chromium)",
+    "docker: builds the server image and runs it with docker compose (AGATHA_DOCKER=1)",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+# spec/ changes only with a person's approval (CLAUDE.md, invariant 6).
+extend-exclude = ["spec"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = [
+    "core",
+    "node",
+    "server",
+    "tests",
+    ".github/cla",
+    "integrations/github-action",
+    "integrations/shortcut",
+    "integrations/clickup",
+]
+mypy_path = ".github/cla:integrations/github-action:integrations/shortcut/tests:integrations/clickup/tests:core/tests:node/tests:server/tests"
+plugins = ["pydantic.mypy"]

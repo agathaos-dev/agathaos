@@ -1,0 +1,845 @@
+{
+  "checkpoints": [
+    {
+      "expect": {
+        "evidence": {
+          "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b": {
+            "anchors": [
+              {
+                "kind": "ci",
+                "provider": "github-actions",
+                "run": 9100
+              },
+              {
+                "kind": "commit",
+                "repo": "github.com/org/api",
+                "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+              }
+            ],
+            "counts": {
+              "error": 2,
+              "none": 0,
+              "note": 1,
+              "warning": 4
+            },
+            "kind": "analysis",
+            "new": 2,
+            "result": "completed",
+            "source": "semgrep"
+          }
+        }
+      },
+      "until": "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b"
+    }
+  ],
+  "description": "Analysis evidence (kind analysis) carries source, counts by SARIF level and new. A threshold rule compares a metric of the target's latest analysis evidence of its source: the PR's later semgrep run passes both semgrep rules, its codeql run fails the codeql rule; another PR fails both semgrep rules. A re-run of an evaluation that read the PR's first semgrep run reads that evidence only, and fails.",
+  "evaluations": [
+    {
+      "expect": {
+        "evidence": [
+          "sha256:57cda3ea7759e1fccf258774fc10ab9e07cd6ad834309e82f622178fde70d6ea"
+        ],
+        "result": "passed",
+        "rule_versions": [
+          "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+          "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+        ],
+        "violations": []
+      },
+      "gate": "sha256:64abba46f76720570db3fbb965727aef89a6ba2fbe5859acb7a5a9aadd89228d",
+      "target": {
+        "kind": "pr",
+        "number": 482,
+        "repo": "github.com/org/api"
+      }
+    },
+    {
+      "expect": {
+        "evidence": [
+          "sha256:4dbca423c6cece39839002769961be22841f03dd681e0c6c28787e6f9813fc9e",
+          "sha256:57cda3ea7759e1fccf258774fc10ab9e07cd6ad834309e82f622178fde70d6ea"
+        ],
+        "result": "failed",
+        "rule_versions": [
+          "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+          "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90",
+          "sha256:825c7b1acb921e7522027457c7b1c892192f9f9039c83b387a4c91cd441b60b6"
+        ],
+        "violations": [
+          {
+            "anchors": [
+              {
+                "kind": "ci",
+                "provider": "github-actions",
+                "run": 9100
+              },
+              {
+                "kind": "commit",
+                "repo": "github.com/org/api",
+                "sha": "6b1f53303a732ccc8c6aae6640399827c15250e3"
+              }
+            ],
+            "evidence": "sha256:4dbca423c6cece39839002769961be22841f03dd681e0c6c28787e6f9813fc9e",
+            "found": 5,
+            "kind": "threshold",
+            "reason": "threshold",
+            "rule": "sha256:825c7b1acb921e7522027457c7b1c892192f9f9039c83b387a4c91cd441b60b6"
+          }
+        ]
+      },
+      "gate": "sha256:cb2420fde308a694827ac7a38544d4187f9ce38cb95713fd6d9765aca93a8ece",
+      "target": {
+        "kind": "pr",
+        "number": 482,
+        "repo": "github.com/org/api"
+      }
+    },
+    {
+      "evidence": [
+        "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b"
+      ],
+      "expect": {
+        "evidence": [
+          "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b"
+        ],
+        "result": "failed",
+        "rule_versions": [
+          "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+          "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+        ],
+        "violations": [
+          {
+            "anchors": [
+              {
+                "kind": "ci",
+                "provider": "github-actions",
+                "run": 9100
+              },
+              {
+                "kind": "commit",
+                "repo": "github.com/org/api",
+                "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+              }
+            ],
+            "evidence": "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b",
+            "found": 2,
+            "kind": "threshold",
+            "reason": "threshold",
+            "rule": "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50"
+          },
+          {
+            "anchors": [
+              {
+                "kind": "ci",
+                "provider": "github-actions",
+                "run": 9100
+              },
+              {
+                "kind": "commit",
+                "repo": "github.com/org/api",
+                "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+              }
+            ],
+            "evidence": "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b",
+            "found": 2,
+            "kind": "threshold",
+            "reason": "threshold",
+            "rule": "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+          }
+        ]
+      },
+      "gate": "sha256:64abba46f76720570db3fbb965727aef89a6ba2fbe5859acb7a5a9aadd89228d",
+      "target": {
+        "kind": "pr",
+        "number": 482,
+        "repo": "github.com/org/api"
+      }
+    },
+    {
+      "expect": {
+        "evidence": [
+          "sha256:6d8b017e65d14ad4269443e0f12f80fda27bd250c49902f5fe892997eaa359a2"
+        ],
+        "result": "failed",
+        "rule_versions": [
+          "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+          "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+        ],
+        "violations": [
+          {
+            "anchors": [
+              {
+                "kind": "ci",
+                "provider": "github-actions",
+                "run": 9100
+              },
+              {
+                "kind": "commit",
+                "repo": "github.com/org/api",
+                "sha": "a625406f6977d45c1391b078f4d3656e0b75bfcb"
+              }
+            ],
+            "evidence": "sha256:6d8b017e65d14ad4269443e0f12f80fda27bd250c49902f5fe892997eaa359a2",
+            "found": 1,
+            "kind": "threshold",
+            "reason": "threshold",
+            "rule": "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50"
+          },
+          {
+            "anchors": [
+              {
+                "kind": "ci",
+                "provider": "github-actions",
+                "run": 9100
+              },
+              {
+                "kind": "commit",
+                "repo": "github.com/org/api",
+                "sha": "a625406f6977d45c1391b078f4d3656e0b75bfcb"
+              }
+            ],
+            "evidence": "sha256:6d8b017e65d14ad4269443e0f12f80fda27bd250c49902f5fe892997eaa359a2",
+            "found": 1,
+            "kind": "threshold",
+            "reason": "threshold",
+            "rule": "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+          }
+        ]
+      },
+      "gate": "sha256:64abba46f76720570db3fbb965727aef89a6ba2fbe5859acb7a5a9aadd89228d",
+      "target": {
+        "kind": "pr",
+        "number": 483,
+        "repo": "github.com/org/api"
+      }
+    }
+  ],
+  "events": [
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569601000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "initial_key": {
+          "key": "k_luis_passkey",
+          "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8"
+        },
+        "name": "Test team",
+        "webauthn_origins": [
+          "http://localhost:7340"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:161c01954717ccdeb37343e8b36c59f5d1cc9d532bd7ed466041143f674a79bf",
+      "parents": [],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid1h0ejBIYlloajVfbWNLbzQtUlFnZ1ZCNHJfVU9nT21BZXU4elFFTHNSWSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCvPeDE8CHCMKNMS6OSY94CEsU-QDrpgusJrBq3LNZ7HQIhAOJGXl1w-1NqT4BTGezVAFDZ7OOA2WDc0jf_kVZTVE2i"
+      },
+      "team": "tm_test",
+      "type": "team.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569602000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_luis",
+        "role": "decider",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:825a109cb28f91b2062fbb538f60ab94d79d9311051c1981310d412e844bab54",
+      "parents": [
+        "sha256:161c01954717ccdeb37343e8b36c59f5d1cc9d532bd7ed466041143f674a79bf"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQ2NrWmRZd0EwRTY1blAwdzVaV0o1ZzZnZ1luTG52aHRLdmk1OFByZmw1byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIActqx1PWR7hmIS6aT1Om7zPj1wPEQ9GeEqaMoW_hKF5AiEAg1PSZX1U_5wPUJi5zLBlWZ9qWt_wmJwod7OBvOzVgBE"
+      },
+      "team": "tm_test",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569603000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_luis",
+        "role": "dev",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:ab29f9eb35176ec8e2d119002507cd07d11d58ef8e476fae7a0b82bc43d49713",
+      "parents": [
+        "sha256:825a109cb28f91b2062fbb538f60ab94d79d9311051c1981310d412e844bab54"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiM1dzUXk5ajVhazBCVW9ETWpuX0txZkM5Q1dmNEFYTXEzNE9BcVp3dkFObyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIFJtC1nP6vdAHRqSPz6h64vf4ItvXdOdqKgw-B7oug8dAiB3gMznAHJ5wqXQHO_Syl4whRmElpKAtaG2WD4trtCn0Q"
+      },
+      "team": "tm_test",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569604000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_luis_mac",
+        "key_class": "node",
+        "person": "p_luis",
+        "public_key": "EzgrwuV2lUEbveGfOIve-Cjus18x8_5jSLlS6RF3kow"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:5b3ea0ecfbe6ea1ff3ba5e78a432956163feec2fd2e260449251ba39583733e4",
+      "parents": [
+        "sha256:ab29f9eb35176ec8e2d119002507cd07d11d58ef8e476fae7a0b82bc43d49713"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoia2V1dVNMSTZDRHdZV0lNU2JtTzQ0ZGpqOTdXNHlLZUlyUG83X2I0VjdpVSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQC28N4Jgom0EY8WG85B3bKXoRSyz8vAl7Ggqc7k3vpyNQIgauATERqZFp3BNdryTTZkWKduXpzoJvKGKMsRuj3A95c"
+      },
+      "team": "tm_test",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569605000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ci",
+        "key_class": "node",
+        "node": "n_ci",
+        "person": "p_luis",
+        "public_key": "stkYB4ux6CbglZEmXMct9AbpwduQR2A-ReNekKsk-Q8"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:9f32e71fe367168ac60eaac36706423a8edb3a1f525d2e5776e31d1c47c6ac64",
+      "parents": [
+        "sha256:5b3ea0ecfbe6ea1ff3ba5e78a432956163feec2fd2e260449251ba39583733e4"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVDZBMlZLUTBpOS1jSTIzTUVmNmwya21XYnZRZzFNTVNBREVyQmxHMkdTYyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQC0anIzK6d1z_Wg6y2ZOUqZtIzcj4S3iyiPnTG1wcXKlwIgfZdGJVzZWOeWBFUmI27BWEFWx8_en5fPM8WzhNlxtiA"
+      },
+      "team": "tm_test",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569606000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "rule": {
+          "kind": "threshold",
+          "metric": "error",
+          "op": "<=",
+          "source": "semgrep",
+          "value": 0
+        },
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+      "parents": [
+        "sha256:9f32e71fe367168ac60eaac36706423a8edb3a1f525d2e5776e31d1c47c6ac64"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiTkUtakZKQWZpaXdfUFN2VC1VZTlGdzlMUWFRUlM0OXdybkJUVXh1RzF2byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIHtSgS7EEieVTa63fa2kDJIpGw1Kj8WqJuulND5DEtKmAiAkiqTIehfm8-Hdsx_M7kl2AGszLDDKNuQ20xRU4-2hyw"
+      },
+      "team": "tm_test",
+      "type": "rule.defined"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569607000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "rule": {
+          "kind": "threshold",
+          "metric": "new",
+          "op": "==",
+          "source": "semgrep",
+          "value": 0
+        },
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90",
+      "parents": [
+        "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWkxfcTJiaDBFdFpvNkNyZjlaREZQQjFxZjZSeG1SUkZjMUtWVFRfTF9LcyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDNpkaHc2ilaCY_p_jizW9kpmO420s84yzMkJuEPa1SowIhAIQF5gHYKBS8KxEY0GT8JocleFrg8wyHaaTK3WEuGoei"
+      },
+      "team": "tm_test",
+      "type": "rule.defined"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569608000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "rule": {
+          "kind": "threshold",
+          "metric": "error",
+          "op": "<",
+          "source": "codeql",
+          "value": 1
+        },
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:825c7b1acb921e7522027457c7b1c892192f9f9039c83b387a4c91cd441b60b6",
+      "parents": [
+        "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiamNpazYzMk5YSTVPdmkwYXQ0OHE2Sm9tVDNBWmFYdjZMSTB4STRiUF9BayIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIEeSp5bsJCEUciSqxxo_2cHPwXAUR2-f8eQGwqBGcJa4AiEAjCKN4R9gmYAYK-EOrH8TCUiNe--zWKbSeYUeHa0IMSw"
+      },
+      "team": "tm_test",
+      "type": "rule.defined"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569609000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "point": "merge",
+        "rules": [
+          "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+          "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90"
+        ],
+        "strict": false
+      },
+      "format": "agatha/v0",
+      "id": "sha256:64abba46f76720570db3fbb965727aef89a6ba2fbe5859acb7a5a9aadd89228d",
+      "parents": [
+        "sha256:825c7b1acb921e7522027457c7b1c892192f9f9039c83b387a4c91cd441b60b6"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiODNQeUM5akJYMG8ySEJaQmRrQkFjdHZJc0V5R3IySkNSMEFFTUFNR2tmVSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCvpIxR6KH8Yb_qSPl2LhsEREMUXdxbWeR-MuMejSmI9QIhANx1kzMiLdtwpaJqUI3OjxoBcAO-xv94Q_g3Ih9bkSJw"
+      },
+      "team": "tm_test",
+      "type": "gate.configured"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569610000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "point": "merge",
+        "rules": [
+          "sha256:01689efe7a26d9307281f8e42b595ecff5c81935e229ad543d6744a602baad50",
+          "sha256:55fef53496ed789d2a5f2eb495cba657f12f307331acba5adf0226e7f625ae90",
+          "sha256:825c7b1acb921e7522027457c7b1c892192f9f9039c83b387a4c91cd441b60b6"
+        ],
+        "strict": false
+      },
+      "format": "agatha/v0",
+      "id": "sha256:cb2420fde308a694827ac7a38544d4187f9ce38cb95713fd6d9765aca93a8ece",
+      "parents": [
+        "sha256:64abba46f76720570db3fbb965727aef89a6ba2fbe5859acb7a5a9aadd89228d"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiV0JVWFhrT1JkbXVhbHFHTEs2ZFNYTjc2OXZvNG01R0FXaGQ3M2FkSUpfbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQDOR4_8GShL96-4Hs9PaNID9H1XKEXnmRo-D-XuQ5e21gIgL7bQsBotCykj4UYL_MbRNh-jZh-ph2m6PBG1ttigP3o"
+      },
+      "team": "tm_test",
+      "type": "gate.configured"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "github"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569611000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 482,
+            "repo": "github.com/org/api"
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "6b1f53303a732ccc8c6aae6640399827c15250e3"
+          }
+        ],
+        "kind": "pr_opened",
+        "ref": 482,
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:16bd340033c3ecb9d3d2ecb58c195333f173751e5a16ae0462cc8ec9cb7b142e",
+      "parents": [
+        "sha256:cb2420fde308a694827ac7a38544d4187f9ce38cb95713fd6d9765aca93a8ece"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "za2jnNEcf8OQ8chfPncifEE2Hr77b4aziwOFyXgvsFkWwL2NOuueYTTDKe11aw1uJR_1jdF-YmZHC1KOn6xpDw"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "github"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569612000,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 483,
+            "repo": "github.com/org/api"
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "a625406f6977d45c1391b078f4d3656e0b75bfcb"
+          }
+        ],
+        "kind": "pr_opened",
+        "ref": 483,
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:7e715fc3386d64cd5664935dfb2b4ddd45a4c01e896c2528d0d974bb10c9af17",
+      "parents": [
+        "sha256:16bd340033c3ecb9d3d2ecb58c195333f173751e5a16ae0462cc8ec9cb7b142e"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "QROJ3Fp7f2RaYAuEy0G8FN0CCEYVX8V_Y7MxjP5EUX9zRDHd3VYErxosDL8NqzKlBAJOlG6wxQXl9efnH3PXAQ"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "sarif"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569613000,
+        "node": "n_ci"
+      },
+      "data": {
+        "counts": {
+          "error": 2,
+          "none": 0,
+          "note": 1,
+          "warning": 4
+        },
+        "kind": "analysis",
+        "new": 2,
+        "ref": "semgrep-c1",
+        "refs": [
+          {
+            "kind": "ci",
+            "provider": "github-actions",
+            "run": 9100
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "2f22765d04931a078909145ca628d2264c852d7d"
+          }
+        ],
+        "repo": "github.com/org/api",
+        "result": "completed",
+        "source": "semgrep"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b",
+      "parents": [
+        "sha256:7e715fc3386d64cd5664935dfb2b4ddd45a4c01e896c2528d0d974bb10c9af17"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "JKJaT0mHRjzv0mkwYFMhdpwEeNiWbVD1Isb3tySvc8WDJpdZkPApqn8yWBg3WNS_5ATjcKcTTBjfTdqAIaPxAQ"
+      },
+      "team": "tm_test",
+      "type": "evidence.recorded"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "sarif"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569614000,
+        "node": "n_ci"
+      },
+      "data": {
+        "counts": {
+          "error": 0,
+          "none": 0,
+          "note": 1,
+          "warning": 4
+        },
+        "kind": "analysis",
+        "new": 0,
+        "ref": "semgrep-c2",
+        "refs": [
+          {
+            "kind": "ci",
+            "provider": "github-actions",
+            "run": 9100
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "6b1f53303a732ccc8c6aae6640399827c15250e3"
+          }
+        ],
+        "repo": "github.com/org/api",
+        "result": "completed",
+        "source": "semgrep"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:57cda3ea7759e1fccf258774fc10ab9e07cd6ad834309e82f622178fde70d6ea",
+      "parents": [
+        "sha256:3bf10356fa993bb8c0da207ffed6a2ba6d6a46cf282f74c1c14930f120d0dd8b"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "8Wh2j9lYpPZGeQ_WmOjBF-3Bql_e7Mj9as-GFz-V5JaSj3gDZ2yJiNRc08BGayNSqCIBN0kFdiC6r0BtAUPNDw"
+      },
+      "team": "tm_test",
+      "type": "evidence.recorded"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "sarif"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569615000,
+        "node": "n_ci"
+      },
+      "data": {
+        "counts": {
+          "error": 5,
+          "none": 0,
+          "note": 1,
+          "warning": 4
+        },
+        "kind": "analysis",
+        "new": 0,
+        "ref": "codeql-c2",
+        "refs": [
+          {
+            "kind": "ci",
+            "provider": "github-actions",
+            "run": 9100
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "6b1f53303a732ccc8c6aae6640399827c15250e3"
+          }
+        ],
+        "repo": "github.com/org/api",
+        "result": "completed",
+        "source": "codeql"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:4dbca423c6cece39839002769961be22841f03dd681e0c6c28787e6f9813fc9e",
+      "parents": [
+        "sha256:57cda3ea7759e1fccf258774fc10ab9e07cd6ad834309e82f622178fde70d6ea"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "kZCr_EjuD9jKB5kA7ZkdNtpVe1Ifu_2K2WsdmoIoEaGRKipGDalo-miRu_FCNQ8DQiQ_EQHBkYRuShmYGxmxBA"
+      },
+      "team": "tm_test",
+      "type": "evidence.recorded"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "sarif"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569616000,
+        "node": "n_ci"
+      },
+      "data": {
+        "counts": {
+          "error": 1,
+          "none": 0,
+          "note": 1,
+          "warning": 4
+        },
+        "kind": "analysis",
+        "new": 1,
+        "ref": "semgrep-c3",
+        "refs": [
+          {
+            "kind": "ci",
+            "provider": "github-actions",
+            "run": 9100
+          },
+          {
+            "kind": "commit",
+            "repo": "github.com/org/api",
+            "sha": "a625406f6977d45c1391b078f4d3656e0b75bfcb"
+          }
+        ],
+        "repo": "github.com/org/api",
+        "result": "completed",
+        "source": "semgrep"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:6d8b017e65d14ad4269443e0f12f80fda27bd250c49902f5fe892997eaa359a2",
+      "parents": [
+        "sha256:4dbca423c6cece39839002769961be22841f03dd681e0c6c28787e6f9813fc9e"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "pgJcUxgBenKIczKwGi5J7AKQ1onCpSzKd-xB8Pw8MOlPI0KNH4OfOdQDufxQh65CZ5lIsfChx7rdqCAZxKE1Cg"
+      },
+      "team": "tm_test",
+      "type": "evidence.recorded"
+    }
+  ],
+  "expect": {
+    "conflicts": [],
+    "invalid_by_authority": [],
+    "prs": {
+      "pr:github.com/org/api#482": {
+        "state": "open",
+        "tasks": []
+      }
+    }
+  },
+  "name": "threshold_rule"
+}

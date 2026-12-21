@@ -1,0 +1,219 @@
+# agatha-gate: evaluate a team's merge gates on a pull request, sign gate.evaluated
+# with the CI node key and push it to the team log; fail when a gate fails.
+# docs/specs/05-scanner-rules-gates.md ("GitHub Action"), decision 0092, README.md.
+# Copyright (c) 2026 Luis Fuentes. MIT, see ../LICENSE.
+name: Agatha gate
+description: >-
+  Evaluate a team's merge gates on a pull request with agatha-scan, sign
+  gate.evaluated with the CI node key and push it to the team log. Fails when
+  a gate fails. Without the two secrets it does nothing.
+inputs:
+  node-key:
+    description: >-
+      The CI node's private key, a secret: the single line of keys/<node>.ed25519
+      made by `agatha init --node <node>`. Without it the Action does nothing.
+    required: false
+    default: ""
+  log-deploy-key:
+    description: >-
+      A private SSH deploy key with write access to the team log repository, a
+      secret. Without it the Action does nothing.
+    required: false
+    default: ""
+  log-remote:
+    description: SSH URL of the team log repository, e.g. git@github.com:org/team-log.git.
+    required: true
+  person:
+    description: The person who registered the CI node key (key.registered data.person).
+    required: true
+  node:
+    description: The CI node's name; its key id is k_ plus the name without n_.
+    required: false
+    default: n_ci
+  gates:
+    description: Gate ids or prefixes to evaluate, space-separated. Default every merge gate.
+    required: false
+    default: ""
+  repo:
+    description: The repository's slug in the log. Default github.com/<owner>/<name>, lowercase.
+    required: false
+    default: ""
+  path:
+    description: Checkout of the pull request's repository, with its whole history (fetch-depth 0).
+    required: false
+    default: ${{ github.workspace }}
+  tools:
+    description: >-
+      Checkout of agathaOS whose agatha and agatha-scan evaluate the gates.
+      Default the repository this Action comes from.
+    required: false
+    default: ""
+  setup:
+    description: Command run in each temporary checkout before indexing, e.g. uv sync --locked.
+    required: false
+    default: ""
+  bin-dir:
+    description: >-
+      Directory of each temporary checkout put first on PATH while it is indexed,
+      e.g. .venv/bin after uv sync, so Python imports resolve with its python3.
+    required: false
+    default: ""
+  node-version:
+    description: Node.js for the SCIP indexers (scip-typescript needs >= 22.13).
+    required: false
+    default: "24.22.0"
+outputs:
+  result:
+    description: passed, failed, skipped (no gate to evaluate) or error; empty without secrets.
+    value: ${{ steps.gate.outputs.result }}
+  evaluations:
+    description: Ids of the gate.evaluated events emitted, space-separated.
+    value: ${{ steps.gate.outputs.evaluations }}
+runs:
+  using: composite
+  steps:
+    - id: check
+      shell: bash
+      env:
+        AGATHA_GATE_NODE_KEY: ${{ inputs.node-key }}
+        AGATHA_GATE_DEPLOY_KEY: ${{ inputs.log-deploy-key }}
+      run: python3 -I "$GITHUB_ACTION_PATH/agatha_gate.py" check
+
+    - id: plan
+      if: steps.check.outputs.enabled == 'true'
+      shell: bash
+      env:
+        AGATHA_GATE_PATH: ${{ inputs.path }}
+      run: python3 -I "$GITHUB_ACTION_PATH/agatha_gate.py" plan
+
+    # What the caches are keyed by: the scanner's sources, the indexers' lock and
+    # everything else an index depends on besides the commit (spec question 0021).
+    - id: tools
+      if: steps.plan.outputs.pull-request == 'true'
+      shell: bash
+      env:
+        AGATHA_GATE_TOOLS: ${{ inputs.tools }}
+        AGATHA_GATE_SETUP: ${{ inputs.setup }}
+        AGATHA_GATE_BIN_DIR: ${{ inputs.bin-dir }}
+        AGATHA_GATE_NODE_VERSION: ${{ inputs.node-version }}
+      run: |
+        tools="${AGATHA_GATE_TOOLS:-$GITHUB_ACTION_PATH/../..}"
+        tools="$(cd "$tools" && pwd)"
+        if [ ! -f "$tools/scanner/indexers.lock" ] || [ ! -f "$tools/uv.lock" ]; then
+          echo "::error title=agatha-gate::$tools is not a checkout of agathaOS"
+          exit 1
+        fi
+        scanner="$(cd "$tools/scanner" && find . -path ./target -prune -o -type f -print \
+          | LC_ALL=C sort | xargs sha256sum | sha256sum | cut -c1-16)"
+        environment="$(printf '%s\n' "$scanner" "$AGATHA_GATE_SETUP" "$AGATHA_GATE_BIN_DIR" \
+          "$AGATHA_GATE_NODE_VERSION" "$(python3 --version)" | sha256sum | cut -c1-16)"
+        {
+          echo "dir=$tools"
+          echo "scanner=$scanner"
+          echo "indexers=$(sha256sum "$tools/scanner/indexers.lock" | cut -c1-64)"
+          echo "environment=$environment"
+        } >> "$GITHUB_OUTPUT"
+
+    - if: steps.plan.outputs.pull-request == 'true'
+      uses: astral-sh/setup-uv@18d369b23da25a81e9458561248e1aafff6a70fa # v10.3.1
+      with:
+        version: "0.13.4"
+        enable-cache: true
+    - if: steps.plan.outputs.pull-request == 'true'
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      with:
+        node-version: ${{ inputs.node-version }}
+        package-manager-cache: false
+
+    # agatha-scan, built once per version of its sources.
+    - id: scanner
+      if: steps.plan.outputs.pull-request == 'true'
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/agatha-scan-bin
+        key: agatha-scan-bin-${{ runner.os }}-${{ runner.arch }}-${{ steps.tools.outputs.scanner }}
+    - if: steps.plan.outputs.pull-request == 'true' && steps.scanner.outputs.cache-hit != 'true'
+      shell: bash
+      working-directory: ${{ steps.tools.outputs.dir }}/scanner
+      run: |
+        rustup toolchain install
+        cargo build --release --locked
+        mkdir -p "$RUNNER_TEMP/agatha-scan-bin"
+        cp target/release/agatha-scan "$RUNNER_TEMP/agatha-scan-bin/agatha-scan"
+    - if: steps.plan.outputs.pull-request == 'true' && steps.scanner.outputs.cache-hit != 'true'
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/agatha-scan-bin
+        key: ${{ steps.scanner.outputs.cache-primary-key }}
+
+    # The SCIP indexers pinned in scanner/indexers.lock; installing them is the
+    # only step that reaches the npm registry (decision 0075).
+    - id: indexers
+      if: steps.plan.outputs.pull-request == 'true'
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/agatha-scan-cache/indexers
+        key: agatha-scan-indexers-${{ runner.os }}-${{ runner.arch }}-${{ steps.tools.outputs.indexers }}
+    - if: steps.plan.outputs.pull-request == 'true' && steps.indexers.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        AGATHA_SCAN_CACHE: ${{ runner.temp }}/agatha-scan-cache
+      run: '"$RUNNER_TEMP/agatha-scan-bin/agatha-scan" indexers install'
+    - if: steps.plan.outputs.pull-request == 'true' && steps.indexers.outputs.cache-hit != 'true'
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/agatha-scan-cache/indexers
+        key: ${{ steps.indexers.outputs.cache-primary-key }}
+
+    # The agatha command line, without the development tools.
+    - if: steps.plan.outputs.pull-request == 'true'
+      shell: bash
+      working-directory: ${{ steps.tools.outputs.dir }}
+      run: uv sync --locked --no-dev --package agathaos
+
+    # Indexes by commit (`agatha gate eval --indexes`): a new push to the same
+    # pull request reuses its base's index, and its head's when nothing changed.
+    - id: indexes
+      if: steps.plan.outputs.pull-request == 'true'
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/agatha-gate-indexes
+        key: agatha-gate-indexes-${{ runner.os }}-${{ runner.arch }}-${{ steps.tools.outputs.environment }}-${{ steps.plan.outputs.base }}-${{ steps.plan.outputs.head }}
+        restore-keys: |
+          agatha-gate-indexes-${{ runner.os }}-${{ runner.arch }}-${{ steps.tools.outputs.environment }}-${{ steps.plan.outputs.base }}-
+
+    - id: gate
+      if: steps.plan.outputs.pull-request == 'true'
+      shell: bash
+      env:
+        AGATHA_GATE_NODE_KEY: ${{ inputs.node-key }}
+        AGATHA_GATE_DEPLOY_KEY: ${{ inputs.log-deploy-key }}
+        AGATHA_GATE_LOG_REMOTE: ${{ inputs.log-remote }}
+        AGATHA_GATE_PERSON: ${{ inputs.person }}
+        AGATHA_GATE_NODE: ${{ inputs.node }}
+        AGATHA_GATE_GATES: ${{ inputs.gates }}
+        AGATHA_GATE_REPO: ${{ inputs.repo }}
+        AGATHA_GATE_PATH: ${{ inputs.path }}
+        AGATHA_GATE_SETUP: ${{ inputs.setup }}
+        AGATHA_GATE_BIN_DIR: ${{ inputs.bin-dir }}
+        AGATHA_GATE_INDEXES: ${{ runner.temp }}/agatha-gate-indexes
+        AGATHA_GATE_AGATHA: ${{ steps.tools.outputs.dir }}/.venv/bin/agatha
+        AGATHA_GATE_SCANNER: ${{ runner.temp }}/agatha-scan-bin/agatha-scan
+        AGATHA_SCAN_CACHE: ${{ runner.temp }}/agatha-scan-cache
+      run: python3 -I "$GITHUB_ACTION_PATH/agatha_gate.py" run
+
+    # Kept when the gate fails too; only the base's and the head's indexes.
+    - if: always() && steps.plan.outputs.pull-request == 'true' && steps.indexes.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        INDEXES: ${{ runner.temp }}/agatha-gate-indexes
+        BASE: ${{ steps.plan.outputs.base }}
+        HEAD: ${{ steps.plan.outputs.head }}
+      run: |
+        mkdir -p "$INDEXES"
+        find "$INDEXES" -mindepth 1 -maxdepth 1 ! -name "$BASE" ! -name "$HEAD" -exec rm -rf {} +
+    - if: always() && steps.plan.outputs.pull-request == 'true' && steps.indexes.outputs.cache-hit != 'true'
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/agatha-gate-indexes
+        key: ${{ steps.indexes.outputs.cache-primary-key }}

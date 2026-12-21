@@ -1,0 +1,215 @@
+{
+ "description": "Recorded by spec/reference/record_ror.py from a real browser; never edit by hand. See that file for the setup.",
+ "browser": "Chromium 156.0.8078.4 (Playwright), DevTools virtual authenticator",
+ "recorded": "2026-10-30",
+ "rp_id": "sign.agatha.test",
+ "rp_origin": "https://sign.agatha.test",
+ "related_origin": "https://app.related.test",
+ "well_known": {
+  "origins": [
+   "https://app.related.test",
+   "http://localhost:7349"
+  ]
+ },
+ "registration_at_rp_host": {
+  "credential_id": "IXrJwU9LIUpKc6pzCth1Tj9V57SYLdtidztJTCmED5I",
+  "client": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WbmFYTjBaWElnY0Y5aGJtRWdZWFFnYUc5emRBIiwib3JpZ2luIjoiaHR0cHM6Ly9zaWduLmFnYXRoYS50ZXN0IiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+  "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N5FAAAAAQECAwQFBgcIAQIDBAUGBwgAICF6ycFPSyFKSnOqcwrYdU4_Vee0mC3bYnc7SUwphA-SpQECAyYgASFYIMphYV8N6LtAmtJztFQNbIlDip0DWy4HWTrfPqPL6Li7IlggCSvnKPRHTAt3mIs6uQqST0-eWU4n3ZU3Yy-ZhFcPgN8",
+  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEymFhXw3ou0Ca0nO0VA1siUOKnQNbLgdZOt8-o8vouLsJK-co9EdMC3eYizq5CpJPT55ZTifdlTdjL5mEVw-A3w"
+ },
+ "registration_at_related_origin": {
+  "challenge": "cmVnaXN0ZXIgcF9jcnV6IHJlbGF0ZWQ",
+  "credential_id": "xzBgnEV7c9BXfzvxUqRAny5sj_Qo0MWXvBmzzBwwJ0U",
+  "client": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WbmFYTjBaWElnY0Y5amNuVjZJSEpsYkdGMFpXUSIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLnJlbGF0ZWQudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZSwib3RoZXJfa2V5c19jYW5fYmVfYWRkZWRfaGVyZSI6ImRvIG5vdCBjb21wYXJlIGNsaWVudERhdGFKU09OIGFnYWluc3QgYSB0ZW1wbGF0ZS4gU2VlIGh0dHBzOi8vZ29vLmdsL3lhYlBleCJ9",
+  "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N5FAAAAAQECAwQFBgcIAQIDBAUGBwgAIMcwYJxFe3PQV3878VKkQJ8ubI_0KNDFl7wZs8wcMCdFpQECAyYgASFYIM0vtPhQtwLcmarzoRC9S3HqJr0V6EarTrC9J5zV5nfdIlggU5f4Qn-EAC1XkovL49_t8GChtAxGcEH8ePhsI8OUxQ0",
+  "public_key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzS-0-FC3AtyZqvOhEL1LceomvRXoRqtOsL0nnNXmd91Tl_hCf4QALVeSi8vj3-3wYKG0DEZwQfx4-Gwjw5TFDQ"
+ },
+ "events": [
+  {
+   "format": "agatha/v0",
+   "team": "tm_ror",
+   "type": "team.created",
+   "actor": {
+    "kind": "person",
+    "person": "p_luis"
+   },
+   "clock": {
+    "ms": 1792569601000,
+    "c": 0,
+    "node": "n_luis_web"
+   },
+   "parents": [],
+   "data": {
+    "name": "Test team",
+    "webauthn_origins": [
+     "https://sign.agatha.test",
+     "https://app.related.test"
+    ],
+    "initial_key": {
+     "key": "k_luis_passkey",
+     "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8"
+    }
+   },
+   "id": "sha256:e6ec9f3b1752e747c18b7564dd7b82788726f51696afa3493f7ad6e31df6004a",
+   "signature": {
+    "scheme": "webauthn-es256",
+    "key": "k_luis_passkey",
+    "value": "MEQCIB3yWz49G1eoIKy5ecZo3xEra4Ag97gzYCSTd5v45XU3AiB7xDntDyjWT69CSIelPFDrUJvtk4jzylgLRXbm6Mx0wQ",
+    "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAQ",
+    "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQ216WWZ0WkprVmhnSjBnLThDV0RUbE1lWW1OVUljdkFMczNhYmx6bkJPRSIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0"
+   }
+  },
+  {
+   "format": "agatha/v0",
+   "team": "tm_ror",
+   "type": "team.rp_id_added",
+   "actor": {
+    "kind": "person",
+    "person": "p_luis"
+   },
+   "clock": {
+    "ms": 1792569602000,
+    "c": 0,
+    "node": "n_luis_web"
+   },
+   "parents": [
+    "sha256:e6ec9f3b1752e747c18b7564dd7b82788726f51696afa3493f7ad6e31df6004a"
+   ],
+   "data": {
+    "rp_id": "sign.agatha.test"
+   },
+   "id": "sha256:957e414b6a398377fdcd126b866df1c6980b907b05b950cf474ddb679df3f7ec",
+   "signature": {
+    "scheme": "webauthn-es256",
+    "key": "k_luis_passkey",
+    "value": "MEYCIQDFC1LIG_31zrWCmk_wOfywHBa74xx3GXVJcjp8q-eh3QIhANySlIie96aLGoQwBiVYuPhq5DiZ2WNXz2O4aqwnligB",
+    "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAg",
+    "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiUk93TEdJaXNOVVRqTDR3Z3o2NmlHaThiZDZXanU2cFgtc2FqcDkxOGpwUSIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0"
+   }
+  },
+  {
+   "format": "agatha/v0",
+   "team": "tm_ror",
+   "type": "person.added",
+   "actor": {
+    "kind": "person",
+    "person": "p_luis"
+   },
+   "clock": {
+    "ms": 1792569603000,
+    "c": 0,
+    "node": "n_luis_web"
+   },
+   "parents": [
+    "sha256:957e414b6a398377fdcd126b866df1c6980b907b05b950cf474ddb679df3f7ec"
+   ],
+   "data": {
+    "person": "p_ana",
+    "name": "Ana"
+   },
+   "id": "sha256:7e17ffcf630ecb7a470c0481cb085aa6173a6350fe28627c0b9dbf7e474eb030",
+   "signature": {
+    "scheme": "webauthn-es256",
+    "key": "k_luis_passkey",
+    "value": "MEUCIDp58eWi3ju2qfbR2e-ptGvZc18ouzQL1yaaoEgq0EBaAiEAm1hZYmj9UyOQSxNtQa1M6KCIcsDrqe3g58zXOyHYrjw",
+    "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAw",
+    "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMHFHYWpHeUduM3JkaWEzZU92UXdEclI2bnJDMHpPRHduM1JqaHMtenNkSSIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0"
+   }
+  },
+  {
+   "format": "agatha/v0",
+   "team": "tm_ror",
+   "type": "key.registered",
+   "actor": {
+    "kind": "person",
+    "person": "p_luis"
+   },
+   "clock": {
+    "ms": 1792569604000,
+    "c": 0,
+    "node": "n_luis_web"
+   },
+   "parents": [
+    "sha256:7e17ffcf630ecb7a470c0481cb085aa6173a6350fe28627c0b9dbf7e474eb030"
+   ],
+   "data": {
+    "key": "k_ana_sign",
+    "key_class": "presence",
+    "person": "p_ana",
+    "public_key": "BMphYV8N6LtAmtJztFQNbIlDip0DWy4HWTrfPqPL6Li7CSvnKPRHTAt3mIs6uQqST0-eWU4n3ZU3Yy-ZhFcPgN8"
+   },
+   "id": "sha256:e8674f2c417eea9bfe84e75a455f5367387787a63f8993b6b7ff6fc7e6f95de0",
+   "signature": {
+    "scheme": "webauthn-es256",
+    "key": "k_luis_passkey",
+    "value": "MEUCIFYNYo67v9PKsA6RrnCAST7ifTkS-z__eNlrAxpxZQbRAiEA8WOxph0QNlC5gjOV75QAjwg7M35sWQOmfEYoWgUOU00",
+    "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAABA",
+    "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid044QWxYMEo5RmdPbkhMaGZvMF9aa2gwRlBFXzdlUlF3YnQ1OFA4bXJLcyIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0"
+   }
+  },
+  {
+   "format": "agatha/v0",
+   "team": "tm_ror",
+   "type": "role.granted",
+   "actor": {
+    "kind": "person",
+    "person": "p_luis"
+   },
+   "clock": {
+    "ms": 1792569605000,
+    "c": 0,
+    "node": "n_luis_web"
+   },
+   "parents": [
+    "sha256:e8674f2c417eea9bfe84e75a455f5367387787a63f8993b6b7ff6fc7e6f95de0"
+   ],
+   "data": {
+    "person": "p_ana",
+    "role": "admin",
+    "scope": "team"
+   },
+   "id": "sha256:7d2501e87383569ef6641254867177b2afb973fd0d4eb91934552ee76ab20b84",
+   "signature": {
+    "scheme": "webauthn-es256",
+    "key": "k_luis_passkey",
+    "value": "MEYCIQDQ_waQLDBFWN7uaUxyTGqdFn-5v8ENDSbN2CATnFJaFQIhAIGd85IQNMFmYImgETzD_MKfLWDGD7vmSuMgAPuGyTf4",
+    "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAABQ",
+    "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiekVkMnczMm04UW9ZU1F1bjllak1zTEpfUmwxZ1QwVm4xUW10Q21xaDdqbyIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0"
+   }
+  },
+  {
+   "format": "agatha/v0",
+   "team": "tm_ror",
+   "type": "person.added",
+   "actor": {
+    "kind": "person",
+    "person": "p_ana"
+   },
+   "clock": {
+    "ms": 1792569606000,
+    "c": 0,
+    "node": "n_ana_web"
+   },
+   "parents": [
+    "sha256:7d2501e87383569ef6641254867177b2afb973fd0d4eb91934552ee76ab20b84"
+   ],
+   "data": {
+    "person": "p_cruz",
+    "name": "Cruz"
+   },
+   "id": "sha256:7f7443175363bbddbc2a09818e98eea963815d5d333a41bac0a7404c04f31f3a",
+   "signature": {
+    "scheme": "webauthn-es256",
+    "key": "k_ana_sign",
+    "value": "MEYCIQCWBiZs0-jAIXeipf-Xl9RmKgrVAn6U5Lc5xzZqi3NuuwIhAOX1YuKedduy4hXM4fG16DUntd08QzQ-58PqlfSxFHaX",
+    "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAg",
+    "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiOWZYNkJzYVk3bWNIX0RhRkhEb3FmUXY3SzRwWE9TTnpsNXZEaXZGdWZvZyIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLnJlbGF0ZWQudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0"
+   }
+  }
+ ],
+ "signed_at_related_origin": "sha256:7f7443175363bbddbc2a09818e98eea963815d5d333a41bac0a7404c04f31f3a",
+ "refused_caller": {
+  "origin": "http://localhost:7349",
+  "error": "SecurityError: The relying party ID is not a registrable domain suffix of, nor equal to the current domain. Subsequently, fetching the .well-known/webauthn resource of the claimed RP ID was successful, but no listed origin matched the caller."
+ }
+}

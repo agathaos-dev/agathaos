@@ -1,0 +1,593 @@
+{
+  "api_version": "2022-11-28",
+  "source": "see README.md",
+  "note": "acme/api PR #12 merged, #13 open, #11 closed unmerged; acme/web PR #7 open.",
+  "interactions": [
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/api/pulls"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8",
+          "etag": "W/\"api-pulls-1\"",
+          "link": "<https://api.github.com/repositories/101/pulls?state=all&sort=updated&direction=desc&per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/101/pulls?state=all&sort=updated&direction=desc&per_page=100&page=2>; rel=\"last\""
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/api/pulls/13",
+            "id": 1013,
+            "node_id": "PR_kwDOAAAB",
+            "html_url": "https://github.com/acme/api/pull/13",
+            "number": 13,
+            "state": "open",
+            "locked": false,
+            "title": "Bump dependencies",
+            "user": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "body": null,
+            "created_at": "2026-10-20T12:05:00Z",
+            "updated_at": "2026-10-20T12:05:00Z",
+            "closed_at": null,
+            "merged_at": null,
+            "merge_commit_sha": "23314d7bea1cc56649619acc1cbf758572bb1ba9",
+            "draft": false,
+            "head": {
+              "label": "acme:deps",
+              "ref": "deps",
+              "sha": "a785211f8829e7288027a49bf008c6b74480d1c4",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "base": {
+              "label": "acme:main",
+              "ref": "main",
+              "sha": "b7cc70edaa1f229ecb597639b938d4709b913a57",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "author_association": "MEMBER",
+            "auto_merge": null
+          },
+          {
+            "url": "https://api.github.com/repos/acme/api/pulls/12",
+            "id": 1012,
+            "node_id": "PR_kwDOAAAB",
+            "html_url": "https://github.com/acme/api/pull/12",
+            "number": 12,
+            "state": "closed",
+            "locked": false,
+            "title": "Rate limiter",
+            "user": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "body": null,
+            "created_at": "2026-10-20T10:05:00Z",
+            "updated_at": "2026-10-20T14:00:00Z",
+            "closed_at": "2026-10-20T14:00:00Z",
+            "merged_at": "2026-10-20T14:00:00Z",
+            "merge_commit_sha": "886cd358d9bdf3848bdcf505a803911b52f7f92f",
+            "draft": false,
+            "head": {
+              "label": "acme:rate-limiter",
+              "ref": "rate-limiter",
+              "sha": "c29f845faa88681704084695aea8ace0fa376aba",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "base": {
+              "label": "acme:main",
+              "ref": "main",
+              "sha": "b7cc70edaa1f229ecb597639b938d4709b913a57",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "author_association": "MEMBER",
+            "auto_merge": null
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repositories/101/pulls",
+        "page": 2
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/api/pulls/11",
+            "id": 1011,
+            "node_id": "PR_kwDOAAAB",
+            "html_url": "https://github.com/acme/api/pull/11",
+            "number": 11,
+            "state": "closed",
+            "locked": false,
+            "title": "Abandoned spike",
+            "user": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "body": null,
+            "created_at": "2026-10-19T09:00:00Z",
+            "updated_at": "2026-10-19T18:00:00Z",
+            "closed_at": "2026-10-19T18:00:00Z",
+            "merged_at": null,
+            "merge_commit_sha": "93062b01a5c4ad22fdea29d764ff2a854b38be58",
+            "draft": false,
+            "head": {
+              "label": "acme:spike",
+              "ref": "spike",
+              "sha": "319bb164c91e63a98447efaf570116c96d8b1167",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "base": {
+              "label": "acme:main",
+              "ref": "main",
+              "sha": "b7cc70edaa1f229ecb597639b938d4709b913a57",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "author_association": "MEMBER",
+            "auto_merge": null
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/api/pulls/12/commits"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/api/commits/dfa753670e14eb1e4eafd77e7af0ff12e044194a",
+            "sha": "dfa753670e14eb1e4eafd77e7af0ff12e044194a",
+            "node_id": "C_kwDOAAAB",
+            "html_url": "https://github.com/acme/api/commit/dfa753670e14eb1e4eafd77e7af0ff12e044194a",
+            "commit": {
+              "url": "https://api.github.com/repos/acme/api/git/commits/dfa753670e14eb1e4eafd77e7af0ff12e044194a",
+              "author": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T10:00:00Z"
+              },
+              "committer": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T10:00:00Z"
+              },
+              "message": "Add token bucket limiter\n\nAgatha-Session: {{session}}",
+              "tree": {
+                "url": "https://api.github.com/repos/acme/api/tree/9c9ae4f89619c33f5f27e6d9d3c848bb3796598b",
+                "sha": "9c9ae4f89619c33f5f27e6d9d3c848bb3796598b"
+              },
+              "comment_count": 0,
+              "verification": {
+                "verified": false,
+                "reason": "unsigned",
+                "signature": null,
+                "payload": null,
+                "verified_at": null
+              }
+            },
+            "author": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "committer": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "parents": [
+              {
+                "url": "https://api.github.com/repos/acme/api/commits/b3107880c585a3e0b496eb52535b2cfddafd6807",
+                "sha": "b3107880c585a3e0b496eb52535b2cfddafd6807"
+              }
+            ]
+          },
+          {
+            "url": "https://api.github.com/repos/acme/api/commits/c29f845faa88681704084695aea8ace0fa376aba",
+            "sha": "c29f845faa88681704084695aea8ace0fa376aba",
+            "node_id": "C_kwDOAAAB",
+            "html_url": "https://github.com/acme/api/commit/c29f845faa88681704084695aea8ace0fa376aba",
+            "commit": {
+              "url": "https://api.github.com/repos/acme/api/git/commits/c29f845faa88681704084695aea8ace0fa376aba",
+              "author": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T10:30:00Z"
+              },
+              "committer": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T10:30:00Z"
+              },
+              "message": "Tune limiter defaults\n\nNo trailer on this one.",
+              "tree": {
+                "url": "https://api.github.com/repos/acme/api/tree/19bd33faa139d3789c877f85266a213538ae57a7",
+                "sha": "19bd33faa139d3789c877f85266a213538ae57a7"
+              },
+              "comment_count": 0,
+              "verification": {
+                "verified": false,
+                "reason": "unsigned",
+                "signature": null,
+                "payload": null,
+                "verified_at": null
+              }
+            },
+            "author": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "committer": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "parents": [
+              {
+                "url": "https://api.github.com/repos/acme/api/commits/b0862952ae82a33c42fffaae3cd36f3596073072",
+                "sha": "b0862952ae82a33c42fffaae3cd36f3596073072"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/api/pulls/13/commits"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/api/commits/a785211f8829e7288027a49bf008c6b74480d1c4",
+            "sha": "a785211f8829e7288027a49bf008c6b74480d1c4",
+            "node_id": "C_kwDOAAAB",
+            "html_url": "https://github.com/acme/api/commit/a785211f8829e7288027a49bf008c6b74480d1c4",
+            "commit": {
+              "url": "https://api.github.com/repos/acme/api/git/commits/a785211f8829e7288027a49bf008c6b74480d1c4",
+              "author": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T12:00:00Z"
+              },
+              "committer": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T12:00:00Z"
+              },
+              "message": "Bump dependencies",
+              "tree": {
+                "url": "https://api.github.com/repos/acme/api/tree/b5deaab8520b2a09a77fd40c976729aa862db537",
+                "sha": "b5deaab8520b2a09a77fd40c976729aa862db537"
+              },
+              "comment_count": 0,
+              "verification": {
+                "verified": false,
+                "reason": "unsigned",
+                "signature": null,
+                "payload": null,
+                "verified_at": null
+              }
+            },
+            "author": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "committer": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "parents": [
+              {
+                "url": "https://api.github.com/repos/acme/api/commits/f5f9d7b5385850bd95bc13bd2ad33d9a1c03138f",
+                "sha": "f5f9d7b5385850bd95bc13bd2ad33d9a1c03138f"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/web/pulls"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8",
+          "etag": "W/\"web-pulls-1\""
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/web/pulls/7",
+            "id": 1007,
+            "node_id": "PR_kwDOAAAB",
+            "html_url": "https://github.com/acme/web/pull/7",
+            "number": 7,
+            "state": "open",
+            "locked": false,
+            "title": "Show rate limit errors",
+            "user": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "body": null,
+            "created_at": "2026-10-20T11:05:00Z",
+            "updated_at": "2026-10-20T11:05:00Z",
+            "closed_at": null,
+            "merged_at": null,
+            "merge_commit_sha": "e9912eb041e6ebf10fcae89a9192aaa8365ed81d",
+            "draft": false,
+            "head": {
+              "label": "acme:rate-errors",
+              "ref": "rate-errors",
+              "sha": "545fd22f4377a136023631390f0b05f88908c2b7",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "base": {
+              "label": "acme:main",
+              "ref": "main",
+              "sha": "16298f66cf3b2fc5f6a8295867ec299aa0d0d237",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "author_association": "MEMBER",
+            "auto_merge": null
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/web/pulls/7/commits"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/web/commits/545fd22f4377a136023631390f0b05f88908c2b7",
+            "sha": "545fd22f4377a136023631390f0b05f88908c2b7",
+            "node_id": "C_kwDOAAAB",
+            "html_url": "https://github.com/acme/web/commit/545fd22f4377a136023631390f0b05f88908c2b7",
+            "commit": {
+              "url": "https://api.github.com/repos/acme/web/git/commits/545fd22f4377a136023631390f0b05f88908c2b7",
+              "author": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T11:00:00Z"
+              },
+              "committer": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-20T11:00:00Z"
+              },
+              "message": "Show rate limit errors\n\nCo-authored-by: Luis <luis@example.com>\nAgatha-Session: {{session}}",
+              "tree": {
+                "url": "https://api.github.com/repos/acme/web/tree/83b933439f03cb465eb9f0b023247833bc814b9a",
+                "sha": "83b933439f03cb465eb9f0b023247833bc814b9a"
+              },
+              "comment_count": 0,
+              "verification": {
+                "verified": false,
+                "reason": "unsigned",
+                "signature": null,
+                "payload": null,
+                "verified_at": null
+              }
+            },
+            "author": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "committer": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "parents": [
+              {
+                "url": "https://api.github.com/repos/acme/web/commits/aa1e056781fc285cb60fcee1bc86153bb011de14",
+                "sha": "aa1e056781fc285cb60fcee1bc86153bb011de14"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/api/actions/runs"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": {
+          "total_count": 2,
+          "workflow_runs": [
+            {
+              "id": 30433643,
+              "name": "CI",
+              "node_id": "WFR_kwLOAAAB",
+              "check_suite_id": 30433644,
+              "head_branch": "main",
+              "head_sha": "886cd358d9bdf3848bdcf505a803911b52f7f92f",
+              "path": ".github/workflows/ci.yml@main",
+              "run_number": 643,
+              "event": "push",
+              "display_title": "CI",
+              "status": "in_progress",
+              "conclusion": null,
+              "workflow_id": 159038,
+              "url": "https://api.github.com/repos/acme/api/actions/runs/30433643",
+              "html_url": "https://github.com/acme/api/actions/runs/30433643",
+              "pull_requests": [],
+              "created_at": "2026-10-20T14:05:00Z",
+              "updated_at": "2026-10-20T14:05:00Z",
+              "run_attempt": 1,
+              "run_started_at": "2026-10-20T14:05:00Z"
+            },
+            {
+              "id": 30433642,
+              "name": "CI",
+              "node_id": "WFR_kwLOAAAB",
+              "check_suite_id": 30433643,
+              "head_branch": "main",
+              "head_sha": "c29f845faa88681704084695aea8ace0fa376aba",
+              "path": ".github/workflows/ci.yml@main",
+              "run_number": 642,
+              "event": "push",
+              "display_title": "CI",
+              "status": "completed",
+              "conclusion": "success",
+              "workflow_id": 159038,
+              "url": "https://api.github.com/repos/acme/api/actions/runs/30433642",
+              "html_url": "https://github.com/acme/api/actions/runs/30433642",
+              "pull_requests": [],
+              "created_at": "2026-10-20T10:31:00Z",
+              "updated_at": "2026-10-20T10:31:00Z",
+              "run_attempt": 1,
+              "run_started_at": "2026-10-20T10:31:00Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/web/actions/runs"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": {
+          "total_count": 0,
+          "workflow_runs": []
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/api/pulls/12/reviews"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": []
+      }
+    }
+  ]
+}

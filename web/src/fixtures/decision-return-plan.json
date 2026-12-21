@@ -1,0 +1,335 @@
+{
+  "sha256:452e5d140e4df4d2684b7a59cb139afdaa72df9a1593feb998b8aa69b20e9213": {
+    "decision": "sha256:452e5d140e4df4d2684b7a59cb139afdaa72df9a1593feb998b8aa69b20e9213",
+    "subject": "Pick",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 2,
+      "merge_commit": "m2",
+      "merged_at": 1792670400000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000,
+        "tasks": [
+          "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+        ],
+        "decisions": [
+          "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 6,
+        "merge_commit": "m6",
+        "merged_at": 1792882800000,
+        "tasks": [
+          "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+        ],
+        "decisions": [
+          "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+          "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 5,
+        "merge_commit": "m5",
+        "merged_at": 1792875600000,
+        "tasks": [
+          "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+        ],
+        "decisions": [
+          "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+          "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 4,
+        "merge_commit": "m4",
+        "merged_at": 1792778400000,
+        "tasks": [
+          "sha256:62c732138af820dea93c6228a1951b9e696f00f859e200a82fd1a565ad28c20c"
+        ],
+        "decisions": [
+          "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d"
+        ]
+      }
+    ],
+    "unrevertable": [
+      {
+        "repo": "github.com/org/api",
+        "number": 8,
+        "merge_commit": null,
+        "merged_at": 1793016000000,
+        "tasks": [],
+        "decisions": [],
+        "reason": "no_merge_commit"
+      }
+    ],
+    "decisions": {
+      "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086": {
+        "subject": "Sidebar",
+        "state": "signed"
+      },
+      "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c": {
+        "subject": "Theme",
+        "state": "proposed"
+      },
+      "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1": {
+        "subject": "Store v2",
+        "state": "signed"
+      },
+      "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d": {
+        "subject": "Store",
+        "state": "superseded"
+      },
+      "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66": {
+        "subject": "Cache",
+        "state": "proposed"
+      }
+    },
+    "tasks": {
+      "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06": {
+        "title": "W",
+        "state": "done",
+        "initiative": "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+      },
+      "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5": {
+        "title": "G",
+        "state": "done",
+        "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      },
+      "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441": {
+        "title": "C",
+        "state": "done",
+        "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      },
+      "sha256:62c732138af820dea93c6228a1951b9e696f00f859e200a82fd1a565ad28c20c": {
+        "title": "E",
+        "state": "cancelled",
+        "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      }
+    },
+    "initiative": null,
+    "title": "Return to decision 452e5d14: Pick",
+    "plan": "# Return to decision 452e5d14: Pick\n\nReturn the code to how it was right after decision `452e5d14` (Pick) took effect. Its point is `github.com/org/api#2`, merged 2026-10-22T12:00:00Z (merge commit `m2`). Every merge after it on the default branch is reverted, newest first, on a branch, and goes back through a pull request; the decision's own work stays. History is never rewritten: do not force-push, reset or rebase the default branch.\n\n## Merges to revert, newest first\n\n| PR | Merge commit | Merged | Tasks | Decisions |\n| --- | --- | --- | --- | --- |\n| github.com/org/web#10 | `m10` | 2026-10-28T20:00:00Z | W | `688d60a6` Sidebar; `bb7d4179` Theme |\n| github.com/org/api#9 | `m9` | 2026-10-28T13:00:00Z | G | `1220029d` Store v2 |\n| github.com/org/api#6 | `m6` | 2026-10-24T23:00:00Z | C | `722ac0b4` Store; `639b753c` Cache |\n| github.com/org/api#5 | `m5` | 2026-10-24T21:00:00Z | C | `722ac0b4` Store; `639b753c` Cache |\n| github.com/org/api#4 | `m4` | 2026-10-23T18:00:00Z | E | `722ac0b4` Store |\n\n## Not reverted\n\nThese merges came after the point but were recorded without a merge commit, so this plan cannot revert them. If one of them must be undone too, raise a signal.\n\n- github.com/org/api#8, merged 2026-10-26T12:00:00Z: (no task)\n\n## Steps\n\n1. Start an Agatha session on this task (`agatha_start_session`) before the first commit, so that each revert commit carries its `Agatha-Session` trailer.\n2. In a clean checkout of `github.com/org/web`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-452e5d14 \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m10  # github.com/org/web#10\ngit push -u origin agatha/return-452e5d14\n```\n\n3. In a clean checkout of `github.com/org/api`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-452e5d14 \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m9  # github.com/org/api#9\nrevert m6  # github.com/org/api#6\nrevert m5  # github.com/org/api#5\nrevert m4  # github.com/org/api#4\ngit push -u origin agatha/return-452e5d14\n```\n\n4. Open a pull request from `agatha/return-452e5d14` to the default branch of each repository, titled \"Return to decision 452e5d14: Pick\", listing the PRs it reverts. A person merges it through the merge gate; do not merge it yourself.\n\nOn a conflict, stop and raise a signal (`agatha_raise_signal`) naming the merge that conflicts; do not resolve it by dropping later work. If a merge listed here is not on the default branch, stop and raise a signal too.\n"
+  },
+  "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d": {
+    "decision": "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+    "subject": "Store",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 6,
+      "merge_commit": "m6",
+      "merged_at": 1792882800000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000,
+        "tasks": [
+          "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+        ],
+        "decisions": [
+          "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+        ]
+      }
+    ],
+    "unrevertable": [
+      {
+        "repo": "github.com/org/api",
+        "number": 8,
+        "merge_commit": null,
+        "merged_at": 1793016000000,
+        "tasks": [],
+        "decisions": [],
+        "reason": "no_merge_commit"
+      }
+    ],
+    "decisions": {
+      "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086": {
+        "subject": "Sidebar",
+        "state": "signed"
+      },
+      "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c": {
+        "subject": "Theme",
+        "state": "proposed"
+      },
+      "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1": {
+        "subject": "Store v2",
+        "state": "signed"
+      }
+    },
+    "tasks": {
+      "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06": {
+        "title": "W",
+        "state": "done",
+        "initiative": "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+      },
+      "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5": {
+        "title": "G",
+        "state": "done",
+        "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      }
+    },
+    "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff",
+    "title": "Return to decision 722ac0b4: Store",
+    "plan": "# Return to decision 722ac0b4: Store\n\nReturn the code to how it was right after decision `722ac0b4` (Store) took effect. Its point is `github.com/org/api#6`, merged 2026-10-24T23:00:00Z (merge commit `m6`). Every merge after it on the default branch is reverted, newest first, on a branch, and goes back through a pull request; the decision's own work stays. History is never rewritten: do not force-push, reset or rebase the default branch.\n\n## Merges to revert, newest first\n\n| PR | Merge commit | Merged | Tasks | Decisions |\n| --- | --- | --- | --- | --- |\n| github.com/org/web#10 | `m10` | 2026-10-28T20:00:00Z | W | `688d60a6` Sidebar; `bb7d4179` Theme |\n| github.com/org/api#9 | `m9` | 2026-10-28T13:00:00Z | G | `1220029d` Store v2 |\n\n## Not reverted\n\nThese merges came after the point but were recorded without a merge commit, so this plan cannot revert them. If one of them must be undone too, raise a signal.\n\n- github.com/org/api#8, merged 2026-10-26T12:00:00Z: (no task)\n\n## Steps\n\n1. Start an Agatha session on this task (`agatha_start_session`) before the first commit, so that each revert commit carries its `Agatha-Session` trailer.\n2. In a clean checkout of `github.com/org/web`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-722ac0b4 \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m10  # github.com/org/web#10\ngit push -u origin agatha/return-722ac0b4\n```\n\n3. In a clean checkout of `github.com/org/api`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-722ac0b4 \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m9  # github.com/org/api#9\ngit push -u origin agatha/return-722ac0b4\n```\n\n4. Open a pull request from `agatha/return-722ac0b4` to the default branch of each repository, titled \"Return to decision 722ac0b4: Store\", listing the PRs it reverts. A person merges it through the merge gate; do not merge it yourself.\n\nOn a conflict, stop and raise a signal (`agatha_raise_signal`) naming the merge that conflicts; do not resolve it by dropping later work. If a merge listed here is not on the default branch, stop and raise a signal too.\n"
+  },
+  "sha256:342dc69d371b5bfcfa0790745aea6307f3e5f24ce03269ea26e1a6b6287ca0d1": {
+    "decision": "sha256:342dc69d371b5bfcfa0790745aea6307f3e5f24ce03269ea26e1a6b6287ca0d1",
+    "subject": "Late",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 6,
+      "merge_commit": "m6",
+      "merged_at": 1792882800000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000,
+        "tasks": [
+          "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+        ],
+        "decisions": [
+          "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+        ]
+      }
+    ],
+    "unrevertable": [
+      {
+        "repo": "github.com/org/api",
+        "number": 8,
+        "merge_commit": null,
+        "merged_at": 1793016000000,
+        "tasks": [],
+        "decisions": [],
+        "reason": "no_merge_commit"
+      }
+    ],
+    "decisions": {
+      "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086": {
+        "subject": "Sidebar",
+        "state": "signed"
+      },
+      "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c": {
+        "subject": "Theme",
+        "state": "proposed"
+      },
+      "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1": {
+        "subject": "Store v2",
+        "state": "signed"
+      }
+    },
+    "tasks": {
+      "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06": {
+        "title": "W",
+        "state": "done",
+        "initiative": "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+      },
+      "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5": {
+        "title": "G",
+        "state": "done",
+        "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      }
+    },
+    "initiative": null,
+    "title": "Return to decision 342dc69d: Late",
+    "plan": "# Return to decision 342dc69d: Late\n\nReturn the code to how it was right after decision `342dc69d` (Late) took effect. Its point is `github.com/org/api#6`, merged 2026-10-24T23:00:00Z (merge commit `m6`). Every merge after it on the default branch is reverted, newest first, on a branch, and goes back through a pull request; the decision's own work stays. History is never rewritten: do not force-push, reset or rebase the default branch.\n\n## Merges to revert, newest first\n\n| PR | Merge commit | Merged | Tasks | Decisions |\n| --- | --- | --- | --- | --- |\n| github.com/org/web#10 | `m10` | 2026-10-28T20:00:00Z | W | `688d60a6` Sidebar; `bb7d4179` Theme |\n| github.com/org/api#9 | `m9` | 2026-10-28T13:00:00Z | G | `1220029d` Store v2 |\n\n## Not reverted\n\nThese merges came after the point but were recorded without a merge commit, so this plan cannot revert them. If one of them must be undone too, raise a signal.\n\n- github.com/org/api#8, merged 2026-10-26T12:00:00Z: (no task)\n\n## Steps\n\n1. Start an Agatha session on this task (`agatha_start_session`) before the first commit, so that each revert commit carries its `Agatha-Session` trailer.\n2. In a clean checkout of `github.com/org/web`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-342dc69d \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m10  # github.com/org/web#10\ngit push -u origin agatha/return-342dc69d\n```\n\n3. In a clean checkout of `github.com/org/api`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-342dc69d \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m9  # github.com/org/api#9\ngit push -u origin agatha/return-342dc69d\n```\n\n4. Open a pull request from `agatha/return-342dc69d` to the default branch of each repository, titled \"Return to decision 342dc69d: Late\", listing the PRs it reverts. A person merges it through the merge gate; do not merge it yourself.\n\nOn a conflict, stop and raise a signal (`agatha_raise_signal`) naming the merge that conflicts; do not resolve it by dropping later work. If a merge listed here is not on the default branch, stop and raise a signal too.\n"
+  },
+  "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1": {
+    "decision": "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1",
+    "subject": "Store v2",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 9,
+      "merge_commit": "m9",
+      "merged_at": 1793192400000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      }
+    ],
+    "unrevertable": [],
+    "decisions": {
+      "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086": {
+        "subject": "Sidebar",
+        "state": "signed"
+      },
+      "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c": {
+        "subject": "Theme",
+        "state": "proposed"
+      }
+    },
+    "tasks": {
+      "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06": {
+        "title": "W",
+        "state": "done",
+        "initiative": "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+      }
+    },
+    "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff",
+    "title": "Return to decision 1220029d: Store v2",
+    "plan": "# Return to decision 1220029d: Store v2\n\nReturn the code to how it was right after decision `1220029d` (Store v2) took effect. Its point is `github.com/org/api#9`, merged 2026-10-28T13:00:00Z (merge commit `m9`). Every merge after it on the default branch is reverted, newest first, on a branch, and goes back through a pull request; the decision's own work stays. History is never rewritten: do not force-push, reset or rebase the default branch.\n\n## Merges to revert, newest first\n\n| PR | Merge commit | Merged | Tasks | Decisions |\n| --- | --- | --- | --- | --- |\n| github.com/org/web#10 | `m10` | 2026-10-28T20:00:00Z | W | `688d60a6` Sidebar; `bb7d4179` Theme |\n\n## Steps\n\n1. Start an Agatha session on this task (`agatha_start_session`) before the first commit, so that each revert commit carries its `Agatha-Session` trailer.\n2. In a clean checkout of `github.com/org/web`, run:\n\n```sh\nset -e\ngit fetch origin\ngit remote set-head origin --auto\ngit switch -c agatha/return-1220029d \"$(git symbolic-ref --short refs/remotes/origin/HEAD)\"\nrevert() {  # a merge commit (two parents) is reverted against its first parent\n  if git rev-parse --verify --quiet \"$1^2\" >/dev/null; then\n    git revert --no-edit -m 1 \"$1\"\n  else\n    git revert --no-edit \"$1\"\n  fi\n}\nrevert m10  # github.com/org/web#10\ngit push -u origin agatha/return-1220029d\n```\n\n3. Open a pull request from `agatha/return-1220029d` to the default branch of each repository, titled \"Return to decision 1220029d: Store v2\", listing the PRs it reverts. A person merges it through the merge gate; do not merge it yourself.\n\nOn a conflict, stop and raise a signal (`agatha_raise_signal`) naming the merge that conflicts; do not resolve it by dropping later work. If a merge listed here is not on the default branch, stop and raise a signal too.\n"
+  }
+}

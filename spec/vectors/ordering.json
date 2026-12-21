@@ -1,0 +1,211 @@
+{
+  "events": [
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600000,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "initiative": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "title": "Cobro con reintento"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+      "parents": [],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "UXRIAkE7myO4Yvcdgs7Iq-Qy4elIRcqqP1xQLcmsGJhrGqU08TfLRm9s1gONT9kLOEcTyt0VEbT-pEE8ncmmCQ"
+      },
+      "team": "tm_test",
+      "type": "task.proposed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600005,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 482,
+            "repo": "github.com/org/api"
+          }
+        ],
+        "kind": "pr_opened",
+        "ref": 482,
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "parents": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "yTfpZn89h6u30tJadbyOVkDXN2Tq68Ig7omvQVo_rzrrze7zM69AcF7N7OfCNpf-DRlqtf4xlz2o4Y9y8OK4AQ"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 1,
+        "ms": 1792569600000,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "anchors": [],
+        "result": "discarded",
+        "session": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "parents": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "xof7jdbFbwL8LtkEr9CH_RcH1RTE-Unm-sDBdsS3vWLtZAPWPd0H3a1bOW6iNLfKHN9xIVWKm43CeJjgkK4tBw"
+      },
+      "team": "tm_test",
+      "type": "attempt.recorded"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 1,
+        "ms": 1792569600005,
+        "node": "n_ci"
+      },
+      "data": {
+        "kind": "ci",
+        "refs": [
+          {
+            "kind": "ci",
+            "provider": "github",
+            "run": 99
+          }
+        ],
+        "result": "passed"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e",
+      "parents": [
+        "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+        "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "ZFXQf6Y5IYBmIksYFvRbeJBuMQDaM9JhFp-2pLTO14Fl8TzqYAVf7oODSFoFKCLVPpV98l9DH6nBsoWYX5_TBg"
+      },
+      "team": "tm_test",
+      "type": "evidence.recorded"
+    },
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600005,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "anchors": [],
+        "reason": "Test inestable en cobro",
+        "severity": 2
+      },
+      "format": "agatha/v0",
+      "id": "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "parents": [
+        "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0"
+      ],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "X_swxrwbpjR0uGNunWN7B2_mx-Maaub8zCrU9SY-QZqoW5xpH9LoVpgyVx5VStm4wgyi_tnqwMRulbBQhuC5Bw"
+      },
+      "team": "tm_test",
+      "type": "signal.raised"
+    }
+  ],
+  "expected_order": [
+    "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+    "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+    "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+    "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+    "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e"
+  ],
+  "input_orders": [
+    [
+      "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+      "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e",
+      "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0"
+    ],
+    [
+      "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+      "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e"
+    ],
+    [
+      "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+      "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e"
+    ],
+    [
+      "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e",
+      "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+      "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f"
+    ],
+    [
+      "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e",
+      "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+    ],
+    [
+      "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e",
+      "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+    ]
+  ]
+}

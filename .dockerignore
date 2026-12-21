@@ -1,0 +1,25 @@
+# Only what server/Dockerfile copies; never local homes, secrets or builds.
+*
+!pyproject.toml
+!uv.lock
+!core/
+!node/
+!server/
+!integrations/shortcut/
+!integrations/clickup/
+!web/
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/tests/
+web/node_modules
+web/dist
+server/secrets
+# Render copies its secret files into the root of the build context
+# (render.yaml, docs/dogfood/hosted.md): never into an image.
+deploy_key
+org_log_deploy_key
+github_token
+known_hosts
+rclone.conf
+server/.env

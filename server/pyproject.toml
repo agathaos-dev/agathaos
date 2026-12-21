@@ -1,0 +1,28 @@
+[project]
+name = "agathaos-server"
+version = "0.0.0"
+description = "Agatha server: the node API and web in hosted mode, configured by environment variables."
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Luis Fuentes" }]
+requires-python = ">=3.12"
+dependencies = [
+    "agathaos",
+    "agathaos-core[postgres]",
+    "uvicorn>=0.54.0,<0.55",
+]
+
+[project.scripts]
+agatha-server = "agatha_server.main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "agatha_server"
+
+[tool.uv.sources]
+agathaos = { workspace = true }
+agathaos-core = { workspace = true }

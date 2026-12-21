@@ -1,0 +1,405 @@
+{
+  "cases": [
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIBeksQnUWS_UyvNqhBptjxWOwJreF0kkO0sjMdvEXhxOAiEA_KJ7IRaJrXKPhqU-htVrhv3ZM6d6gFJy_hXhOweSPmA"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "",
+      "expected_status": "valid",
+      "name": "valid"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MdAAAAAg",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIBPXn0MgvvHthyJB-hC9Tlh6x-WNLjuvHMAoNkSbpFZLAiEAwIfp08uglrCSgLxHLJ7hN9GmEaOxowvvrkt37k0wwCU"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "",
+      "expected_status": "valid",
+      "name": "valid_passkey_backed_up"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MBAAAAAw",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCIEGyORKexAVad3a_l_KJJ4SIdSdM95Isc8tWjf363PdnAiBlcHqppT7vq-tl7KckYecazy5krcoe1K_ZbAvLJzIWNQ"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_user_verified",
+      "expected_status": "invalid",
+      "name": "missing_uv"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MEAAAABA",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQD6Ogj6IEWVRy_QcxNBVeUImyzLQ6FKMuI9Nx1ifSV_LAIgZl6wzw2NthnuR613JT9pRFNINosN6RFy9jsdGK9SOos"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_user_present",
+      "expected_status": "invalid",
+      "name": "missing_up"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiS2ZlV2pnLU92LXVyWVB2U2ZNY1E2WXBVR2Y1V1pzaC0zNTZUdHY3MGxPNCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCIAHm1Sjm91og__AV0No4pSBCQ0jbAiqWrehhkg1kHkJdAiBrZ32tPxT4qSovAZScWXYH857lGxCQFmgEZyF2YckVPg"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_challenge",
+      "expected_status": "invalid",
+      "name": "challenge_of_another_event"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "nBgN4M1pnueIl8R8_bPn7h11kG4xt3RqR0fepTaQmDcFAAAABg",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHBzOi8vZXZpbC5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCICuznu6gDCiCWLQdqXuoXxgM1V9m-zDw7yp5kc5mqs7RAiAe3_RN07UnykOzzdWYTQm7tRQyD1GXaYaT1MIogsKxQw"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_origin",
+      "expected_status": "invalid",
+      "name": "origin_not_in_team"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABw",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQCaSjUOmX2O_fRwlSXI7j3co0FgHbbEMcklMpWgYr91eQIhAPxlzr4K999LvQNLkkhtVaw89L3hQEV4vO9ZRt44DWDv"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_type",
+      "expected_status": "invalid",
+      "name": "create_instead_of_get"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "uA6rjj5I-4XWO5DL8rPagDG24FQLEqaHmFJWClSLKhQFAAAACA",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmFnYXRoYS5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQDlY0WsSGn2cMOSuWXBxMziZ-oMRQr-T-wgqHpl7Gli0QIgbcfONK7VHZlgcLT5-pL3j6rsaBDZUx05awd2j3Id0QQ"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_rp_id",
+      "expected_status": "invalid",
+      "name": "rp_id_parent_domain"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjp0cnVlfQ",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQDOgUH1AuFR6raIuuEuLh8LsTcT27M2PaQLvBradfMA3QIgGMyKNjZP9p0iAWR_uv95D9UUreY-B-JfLS4_sWb1fv8"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_cross_origin",
+      "expected_status": "invalid",
+      "name": "cross_origin"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MVAAAACg",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCIEqrHy2bMa78ogPQFNs47hrN-a4ShsXsTwWXcpwzIGi9AiAl5DWvgPAoc2M9kA-vzZsIG_85C6Q7hwv2ukBXgsmsnA"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_backup_state",
+      "expected_status": "invalid",
+      "name": "backup_state_without_eligibility"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "Q5PQTZXk5u32E4gLSzfYhsKO6n-_OX-m6rwv5xP7xq4FAAAACw",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHBzOi8vb3RoZXIuYWdhdGhhLmV4YW1wbGUiLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQDMiY3fYVWUDGXB_ZaZJLuX6UoGCrQUtrc0BOLXP84oOwIgJpsrZ0gn0MrpLQZha-yNc68zNGAhbTCpJiIfj6_I5kE"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "",
+      "expected_status": "valid",
+      "name": "related_origin_with_team_rp_id"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600000,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:129bc115a833c9e289c4374bba8749b47ec9e7b811264e10f7a478f705536337",
+        "parents": [],
+        "signature": {
+          "authenticator": "JAU54jYuHblADHkjNjHzy5R9bKvJ-OoptFseBEm69GcFAAAADA",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYnM3eGpVWkwwNjlHeTdrazRYakJrc2tQcm5xd2IzMWRQOVkyajZieXZ5cyIsIm9yaWdpbiI6Imh0dHBzOi8vb3RoZXIuYWdhdGhhLmV4YW1wbGUiLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQCcrTr_5ko4SAoWP_r_egp4prjg85a8-8pH2dxp1GhK7AIhAOKAcIF-57wGpn9wqjWfIcpAQfquIrVQX2EUHFVfbG_N"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_code": "webauthn_rp_id",
+      "expected_status": "invalid",
+      "name": "related_origin_rp_id_not_of_team"
+    }
+  ],
+  "challenge_b64url": "bs7xjUZL069Gy7kk4XjBkskPrnqwb31dP9Y2j6byvys",
+  "description": "webauthn-es256 person events from a software authenticator (spec/reference/soft_webauthn.py). Check each event with no known events, the keys below, the team origins and the team RP IDs.",
+  "keys": {
+    "k_luis_passkey": {
+      "key_class": "presence",
+      "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8",
+      "public_key_hex": "047dbc336848cd4ded39a02d6f0aff655384d85926a05095f3997856d19f7e0d8096166fbea7fa3e7b619a4730c3a1b492d6608b4271cf0644c78fca9f2c9fd1bf"
+    }
+  },
+  "origins": [
+    "http://localhost:7340",
+    "https://app.agatha.example",
+    "https://other.agatha.example"
+  ],
+  "rp_ids": [
+    "app.agatha.example"
+  ]
+}

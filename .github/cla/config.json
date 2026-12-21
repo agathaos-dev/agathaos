@@ -1,0 +1,7 @@
+{
+  "phrase": "I have read CLA.md and I agree to its terms.",
+  "branch": "cla-signatures",
+  "file": "signatures.json",
+  "context": "cla",
+  "allowlist": ["radix1001", "*[bot]"]
+}

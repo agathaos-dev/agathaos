@@ -1,0 +1,6 @@
+# Pinned so that index and evaluation output is byte-identical across machines
+# (docs/specs/05-scanner-rules-gates.md, reproducibility).
+[toolchain]
+channel = "1.99.1"
+components = ["rustfmt", "clippy"]
+profile = "minimal"

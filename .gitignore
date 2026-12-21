@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+
+# Local originals, kept outside the repository
+/files/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+/dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Web
+node_modules/
+web/dist/
+# Failure screenshots of the accessibility checks (pnpm test:a11y).
+web/.vitest/
+# Screenshots for review (AGATHA_SCREENS, web/a11y/screens.shot.tsx).
+web/.screens/
+
+# Rust
+scanner/target/
+
+# Claude Code: per-developer settings (`agatha hooks install --tool claude-code`)
+.claude/settings.local.json
+
+# Server: settings with secrets stay on the machine (server/README.md)
+server/.env

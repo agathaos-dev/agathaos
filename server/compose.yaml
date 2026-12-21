@@ -1,0 +1,80 @@
+# The Agatha server with Postgres, and Caddy in front for TLS (profile `tls`).
+# Run from server/:  docker compose --profile tls up -d --build
+# Settings come from the environment or an `.env` file next to this one
+# (server/README.md). Secrets are files in ./secrets, never values here.
+name: agatha
+
+services:
+  db:
+    image: postgres:17.6-bookworm
+    environment:
+      POSTGRES_USER: agatha
+      POSTGRES_DB: agatha
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "--username=agatha", "--dbname=agatha"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  server:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+      target: runtime
+    image: agatha-server:local
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      AGATHA_ORIGIN: ${AGATHA_ORIGIN:?set AGATHA_ORIGIN to https://app.<domain>}
+      AGATHA_NODE: ${AGATHA_NODE:-n_agatha_server}
+      AGATHA_LOG_REMOTE: ${AGATHA_LOG_REMOTE:-}
+      AGATHA_LOG_REMOTES: ${AGATHA_LOG_REMOTES:-}
+      AGATHA_PERSON: ${AGATHA_PERSON:-}
+      AGATHA_REPOS: ${AGATHA_REPOS:-}
+      AGATHA_DATABASE_URL: postgresql://agatha@db:5432/agatha
+      AGATHA_DATABASE_PASSWORD_FILE: /run/secrets/db_password
+      AGATHA_GIT_SSH_KEY_FILE: /run/secrets/deploy_key
+      GITHUB_TOKEN_FILE: /run/secrets/github_token
+    secrets: [db_password, deploy_key, github_token]
+    volumes:
+      - data:/data
+    tmpfs:
+      - /run/agatha:uid=10001,gid=10001,mode=0700
+    expose: ["7340"]
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2.10.2
+    profiles: [tls]
+    depends_on: [server]
+    environment:
+      AGATHA_DOMAIN: ${AGATHA_DOMAIN:?set AGATHA_DOMAIN to app.<domain>}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+secrets:
+  db_password:
+    file: ./secrets/db_password
+  deploy_key:
+    file: ./secrets/deploy_key
+  github_token:
+    file: ./secrets/github_token
+
+volumes:
+  data:
+  pgdata:
+  caddy_data:
+  caddy_config:

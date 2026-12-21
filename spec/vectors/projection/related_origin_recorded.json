@@ -1,0 +1,205 @@
+{
+  "checkpoints": [],
+  "description": "Recorded with Chromium 156.0.8078.4 (Playwright), DevTools virtual authenticator (spec/reference/record_ror.py): a passkey created at https://sign.agatha.test signs, at https://app.related.test, an event of a team that has RP ID sign.agatha.test; sign.agatha.test serves /.well-known/webauthn listing that origin (WebAuthn L3 section 5.11).",
+  "events": [
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569601000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "initial_key": {
+          "key": "k_luis_passkey",
+          "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8"
+        },
+        "name": "Test team",
+        "webauthn_origins": [
+          "https://sign.agatha.test",
+          "https://app.related.test"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:e6ec9f3b1752e747c18b7564dd7b82788726f51696afa3493f7ad6e31df6004a",
+      "parents": [],
+      "signature": {
+        "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQ216WWZ0WkprVmhnSjBnLThDV0RUbE1lWW1OVUljdkFMczNhYmx6bkJPRSIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIB3yWz49G1eoIKy5ecZo3xEra4Ag97gzYCSTd5v45XU3AiB7xDntDyjWT69CSIelPFDrUJvtk4jzylgLRXbm6Mx0wQ"
+      },
+      "team": "tm_ror",
+      "type": "team.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569602000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "rp_id": "sign.agatha.test"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:957e414b6a398377fdcd126b866df1c6980b907b05b950cf474ddb679df3f7ec",
+      "parents": [
+        "sha256:e6ec9f3b1752e747c18b7564dd7b82788726f51696afa3493f7ad6e31df6004a"
+      ],
+      "signature": {
+        "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiUk93TEdJaXNOVVRqTDR3Z3o2NmlHaThiZDZXanU2cFgtc2FqcDkxOGpwUSIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDFC1LIG_31zrWCmk_wOfywHBa74xx3GXVJcjp8q-eh3QIhANySlIie96aLGoQwBiVYuPhq5DiZ2WNXz2O4aqwnligB"
+      },
+      "team": "tm_ror",
+      "type": "team.rp_id_added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569603000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "name": "Ana",
+        "person": "p_ana"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:7e17ffcf630ecb7a470c0481cb085aa6173a6350fe28627c0b9dbf7e474eb030",
+      "parents": [
+        "sha256:957e414b6a398377fdcd126b866df1c6980b907b05b950cf474ddb679df3f7ec"
+      ],
+      "signature": {
+        "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMHFHYWpHeUduM3JkaWEzZU92UXdEclI2bnJDMHpPRHduM1JqaHMtenNkSSIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIDp58eWi3ju2qfbR2e-ptGvZc18ouzQL1yaaoEgq0EBaAiEAm1hZYmj9UyOQSxNtQa1M6KCIcsDrqe3g58zXOyHYrjw"
+      },
+      "team": "tm_ror",
+      "type": "person.added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569604000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ana_sign",
+        "key_class": "presence",
+        "person": "p_ana",
+        "public_key": "BMphYV8N6LtAmtJztFQNbIlDip0DWy4HWTrfPqPL6Li7CSvnKPRHTAt3mIs6uQqST0-eWU4n3ZU3Yy-ZhFcPgN8"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:e8674f2c417eea9bfe84e75a455f5367387787a63f8993b6b7ff6fc7e6f95de0",
+      "parents": [
+        "sha256:7e17ffcf630ecb7a470c0481cb085aa6173a6350fe28627c0b9dbf7e474eb030"
+      ],
+      "signature": {
+        "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAABA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid044QWxYMEo5RmdPbkhMaGZvMF9aa2gwRlBFXzdlUlF3YnQ1OFA4bXJLcyIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIFYNYo67v9PKsA6RrnCAST7ifTkS-z__eNlrAxpxZQbRAiEA8WOxph0QNlC5gjOV75QAjwg7M35sWQOmfEYoWgUOU00"
+      },
+      "team": "tm_ror",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569605000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_ana",
+        "role": "admin",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:7d2501e87383569ef6641254867177b2afb973fd0d4eb91934552ee76ab20b84",
+      "parents": [
+        "sha256:e8674f2c417eea9bfe84e75a455f5367387787a63f8993b6b7ff6fc7e6f95de0"
+      ],
+      "signature": {
+        "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAABQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiekVkMnczMm04UW9ZU1F1bjllak1zTEpfUmwxZ1QwVm4xUW10Q21xaDdqbyIsIm9yaWdpbiI6Imh0dHBzOi8vc2lnbi5hZ2F0aGEudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDQ_waQLDBFWN7uaUxyTGqdFn-5v8ENDSbN2CATnFJaFQIhAIGd85IQNMFmYImgETzD_MKfLWDGD7vmSuMgAPuGyTf4"
+      },
+      "team": "tm_ror",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_ana"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569606000,
+        "node": "n_ana_web"
+      },
+      "data": {
+        "name": "Cruz",
+        "person": "p_cruz"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:7f7443175363bbddbc2a09818e98eea963815d5d333a41bac0a7404c04f31f3a",
+      "parents": [
+        "sha256:7d2501e87383569ef6641254867177b2afb973fd0d4eb91934552ee76ab20b84"
+      ],
+      "signature": {
+        "authenticator": "lyQ0lEYV9EI0EyOrZYPHnF7FTS8ZNvVFPiQFHqtS5N4FAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiOWZYNkJzYVk3bWNIX0RhRkhEb3FmUXY3SzRwWE9TTnpsNXZEaXZGdWZvZyIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLnJlbGF0ZWQudGVzdCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_ana_sign",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCWBiZs0-jAIXeipf-Xl9RmKgrVAn6U5Lc5xzZqi3NuuwIhAOX1YuKedduy4hXM4fG16DUntd08QzQ-58PqlfSxFHaX"
+      },
+      "team": "tm_ror",
+      "type": "person.added"
+    }
+  ],
+  "expect": {
+    "invalid_by_authority": [],
+    "persons": {
+      "p_cruz": {
+        "added_by": "sha256:7f7443175363bbddbc2a09818e98eea963815d5d333a41bac0a7404c04f31f3a"
+      }
+    },
+    "team": {
+      "webauthn_origins": [
+        "https://sign.agatha.test",
+        "https://app.related.test"
+      ],
+      "webauthn_rp_ids": [
+        "sign.agatha.test"
+      ]
+    }
+  },
+  "name": "related_origin_recorded"
+}

@@ -1,0 +1,299 @@
+{
+ "api_version": "2022-11-28",
+ "source": "see README.md",
+ "note": "CI on the merge commit completed ({{merge_conclusion}}); a later push to main ran CI.",
+ "interactions": [
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/pulls"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "etag": "W/\"api-pulls-21\""
+    },
+    "body": [
+     {
+      "url": "https://api.github.com/repos/acme/api/pulls/21",
+      "id": 1021,
+      "node_id": "PR_kwDOAAAB",
+      "html_url": "https://github.com/acme/api/pull/21",
+      "number": 21,
+      "state": "closed",
+      "locked": false,
+      "title": "Retry failed charges",
+      "user": {
+       "login": "ana-dev",
+       "id": 2,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "body": null,
+      "created_at": "2026-10-26T09:00:00Z",
+      "updated_at": "2026-10-26T10:04:00Z",
+      "closed_at": "2026-10-26T10:04:00Z",
+      "merged_at": "2026-10-26T10:04:00Z",
+      "merge_commit_sha": "9e8d7c6b5a4f30211f0e1d2c3b4a59687766554f",
+      "draft": false,
+      "head": {
+       "label": "acme:retry",
+       "ref": "retry",
+       "sha": "4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+       "user": {
+        "login": "acme",
+        "id": 9,
+        "node_id": "MDQ6VXNlcjE=",
+        "type": "User",
+        "site_admin": false
+       }
+      },
+      "base": {
+       "label": "acme:main",
+       "ref": "main",
+       "sha": "b7cc70edaa1f229ecb597639b938d4709b913a57",
+       "user": {
+        "login": "acme",
+        "id": 9,
+        "node_id": "MDQ6VXNlcjE=",
+        "type": "User",
+        "site_admin": false
+       }
+      },
+      "author_association": "MEMBER",
+      "auto_merge": null
+     }
+    ]
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/pulls/21/commits"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+     {
+      "url": "https://api.github.com/repos/acme/api/commits/4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+      "sha": "4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+      "node_id": "C_kwDOAAAB",
+      "html_url": "https://github.com/acme/api/commit/4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+      "commit": {
+       "url": "https://api.github.com/repos/acme/api/git/commits/4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+       "author": {
+        "name": "Ana Dev",
+        "email": "ana@example.com",
+        "date": "2026-10-26T09:55:00Z"
+       },
+       "committer": {
+        "name": "Ana Dev",
+        "email": "ana@example.com",
+        "date": "2026-10-26T09:55:00Z"
+       },
+       "message": "Retry failed charges\n\nAgatha-Session: {{session}}",
+       "tree": {
+        "url": "https://api.github.com/repos/acme/api/tree/5f4e3d2c1b0a99887766554433221100ffeeddcc",
+        "sha": "5f4e3d2c1b0a99887766554433221100ffeeddcc"
+       },
+       "comment_count": 0,
+       "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+       }
+      },
+      "author": {
+       "login": "ana-dev",
+       "id": 2,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "committer": {
+       "login": "ana-dev",
+       "id": 2,
+       "node_id": "MDQ6VXNlcjE=",
+       "type": "User",
+       "site_admin": false
+      },
+      "parents": [
+       {
+        "url": "https://api.github.com/repos/acme/api/commits/b7cc70edaa1f229ecb597639b938d4709b913a57",
+        "sha": "b7cc70edaa1f229ecb597639b938d4709b913a57"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/actions/runs"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+     "total_count": 4,
+     "workflow_runs": [
+      {
+       "id": 41000004,
+       "name": "CI",
+       "node_id": "WFR_kwLOAAAB",
+       "check_suite_id": 41000005,
+       "head_branch": "main",
+       "head_sha": "1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d",
+       "path": ".github/workflows/ci.yml@main",
+       "run_number": 4,
+       "event": "push",
+       "display_title": "CI",
+       "status": "completed",
+       "conclusion": "success",
+       "workflow_id": 159038,
+       "url": "https://api.github.com/repos/acme/api/actions/runs/41000004",
+       "html_url": "https://github.com/acme/api/actions/runs/41000004",
+       "pull_requests": [],
+       "created_at": "2026-10-26T10:30:00Z",
+       "updated_at": "2026-10-26T10:30:00Z",
+       "run_attempt": 1,
+       "run_started_at": "2026-10-26T10:30:00Z"
+      },
+      {
+       "id": 41000003,
+       "name": "CI",
+       "node_id": "WFR_kwLOAAAB",
+       "check_suite_id": 41000004,
+       "head_branch": "main",
+       "head_sha": "9e8d7c6b5a4f30211f0e1d2c3b4a59687766554f",
+       "path": ".github/workflows/ci.yml@main",
+       "run_number": 3,
+       "event": "push",
+       "display_title": "CI",
+       "status": "completed",
+       "conclusion": "{{merge_conclusion}}",
+       "workflow_id": 159038,
+       "url": "https://api.github.com/repos/acme/api/actions/runs/41000003",
+       "html_url": "https://github.com/acme/api/actions/runs/41000003",
+       "pull_requests": [],
+       "created_at": "2026-10-26T10:04:30Z",
+       "updated_at": "2026-10-26T10:07:00Z",
+       "run_attempt": 1,
+       "run_started_at": "2026-10-26T10:04:30Z"
+      },
+      {
+       "id": 41000002,
+       "name": "CLA",
+       "node_id": "WFR_kwLOAAAB",
+       "check_suite_id": 41000003,
+       "head_branch": "retry",
+       "head_sha": "4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+       "path": ".github/workflows/cla.yml@retry",
+       "run_number": 2,
+       "event": "pull_request",
+       "display_title": "CLA",
+       "status": "completed",
+       "conclusion": "success",
+       "workflow_id": 159039,
+       "url": "https://api.github.com/repos/acme/api/actions/runs/41000002",
+       "html_url": "https://github.com/acme/api/actions/runs/41000002",
+       "pull_requests": [],
+       "created_at": "2026-10-26T09:56:30Z",
+       "updated_at": "2026-10-26T09:56:30Z",
+       "run_attempt": 1,
+       "run_started_at": "2026-10-26T09:56:30Z"
+      },
+      {
+       "id": 41000001,
+       "name": "CI",
+       "node_id": "WFR_kwLOAAAB",
+       "check_suite_id": 41000002,
+       "head_branch": "retry",
+       "head_sha": "4b6a7c1d2e3f405162738495a6b7c8d9e0f1a2b3",
+       "path": ".github/workflows/ci.yml@retry",
+       "run_number": 1,
+       "event": "pull_request",
+       "display_title": "CI",
+       "status": "completed",
+       "conclusion": "success",
+       "workflow_id": 159038,
+       "url": "https://api.github.com/repos/acme/api/actions/runs/41000001",
+       "html_url": "https://github.com/acme/api/actions/runs/41000001",
+       "pull_requests": [],
+       "created_at": "2026-10-26T09:56:00Z",
+       "updated_at": "2026-10-26T09:56:00Z",
+       "run_attempt": 1,
+       "run_started_at": "2026-10-26T09:56:00Z"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/actions/runs",
+    "params": {
+     "head_sha": "9e8d7c6b5a4f30211f0e1d2c3b4a59687766554f"
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8",
+     "etag": "W/\"runs-9e8d7c6-1\""
+    },
+    "body": {
+     "total_count": 1,
+     "workflow_runs": [
+      {
+       "id": 41000003,
+       "name": "CI",
+       "node_id": "WFR_kwLOAAAB",
+       "check_suite_id": 41000004,
+       "head_branch": "main",
+       "head_sha": "9e8d7c6b5a4f30211f0e1d2c3b4a59687766554f",
+       "path": ".github/workflows/ci.yml@main",
+       "run_number": 3,
+       "event": "push",
+       "display_title": "CI",
+       "status": "completed",
+       "conclusion": "{{merge_conclusion}}",
+       "workflow_id": 159038,
+       "url": "https://api.github.com/repos/acme/api/actions/runs/41000003",
+       "html_url": "https://github.com/acme/api/actions/runs/41000003",
+       "pull_requests": [],
+       "created_at": "2026-10-26T10:04:30Z",
+       "updated_at": "2026-10-26T10:07:00Z",
+       "run_attempt": 1,
+       "run_started_at": "2026-10-26T10:04:30Z"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/repos/acme/api/pulls/21/reviews"
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json; charset=utf-8"
+    },
+    "body": []
+   }
+  }
+ ]
+}

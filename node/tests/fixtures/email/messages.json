@@ -1,0 +1,7 @@
+[
+  {
+    "to": "dora@example.com",
+    "subject": "p_luis invited you to Test team on Agatha",
+    "text": "p_luis invited you to Test team on Agatha.\n\nOpen this link to join (it works once, for 7 days):\nhttps://app.example.com/join#i=<code>\n\nYou can read your inbox at once. Agatha asks you to create a passkey the first time you sign something, and an admin approves it.\n\nIf you did not expect this invitation, ignore this message.\n"
+  }
+]

@@ -1,0 +1,88 @@
+# Render Blueprint template of an organization's Agatha server
+# (docs/self-hosting/render.md, decision record 0180). Copy it to the root of
+# the organization's own deployment repository as render.yaml and replace each
+# <slug> with the organization's slug: org_acme's resources become
+# acme-agatha-server, acme-agatha-data and acme-agatha-db, and its node
+# n_acme_server. Render applies a Blueprint to an existing service or database
+# of the same name, so no name may be one another Blueprint of the workspace
+# uses.
+#
+# The service runs the image agathaOS publishes (.github/workflows/server-image.yml);
+# nothing is built here. Render does not redeploy an image service when its tag
+# moves: deploy with Manual Deploy or the service's deploy hook (the guide,
+# "Updates"). Pin a release, ghcr.io/agathaos-dev/agatha-server:vX.Y.Z, once there
+# is one.
+#
+# Not in this file, added by hand in the dashboard (the guide): the secret files
+# (deploy_key, org_log_deploy_key, github_token, known_hosts, rclone.conf), the
+# custom domain, and registry credentials if the image is private. Values marked
+# `sync: false` are asked once, when the Blueprint is created. Region and names
+# cannot change afterwards.
+services:
+  - type: web
+    name: <slug>-agatha-server
+    runtime: image
+    image:
+      url: ghcr.io/agathaos-dev/agatha-server:main
+      # Only for a private image, with a credential added in Workspace Settings:
+      # creds:
+      #   fromRegistryCreds:
+      #     name: ghcr-agatha
+    plan: 0.5c-512mb
+    region: oregon
+    healthCheckPath: /health
+    disk:
+      name: <slug>-agatha-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "7340"
+      - key: AGATHA_ORIGIN
+        sync: false # https://app.<domain>
+      # The first project's log: git@github.com:<owner>/<project-log>.git
+      - key: AGATHA_LOG_REMOTE
+        sync: false
+      # The organization log, git@github.com:<owner>/<org-log>.git; a further
+      # project log is appended here with its key file in AGATHA_GIT_SSH_KEY_FILES.
+      - key: AGATHA_LOG_REMOTES
+        sync: false
+      - key: AGATHA_PERSON
+        value: p_agatha_server
+      - key: AGATHA_NODE
+        value: n_<slug>_server
+      # The first project's code repositories, github.com/<owner>/<repo>,
+      # comma-separated, as project.created names them.
+      - key: AGATHA_REPOS
+        sync: false
+      # The one variable that may carry a secret value (decision 121eb700):
+      # Render binds this Blueprint's own database's internal URL to it.
+      - key: AGATHA_DATABASE_URL
+        fromDatabase:
+          name: <slug>-agatha-db
+          property: connectionString
+      - key: AGATHA_DATABASE_URL_FROM_ENV
+        value: "1"
+      - key: AGATHA_GIT_SSH_KEY_FILE
+        value: /etc/secrets/deploy_key
+      - key: AGATHA_GIT_SSH_KEY_FILES
+        value: /etc/secrets/org_log_deploy_key
+      - key: AGATHA_GIT_KNOWN_HOSTS
+        value: /etc/secrets/known_hosts
+      - key: GITHUB_TOKEN_FILE
+        value: /etc/secrets/github_token
+      - key: RCLONE_CONFIG
+        value: /etc/secrets/rclone.conf
+      - key: AGATHA_BACKUP_REMOTE
+        sync: false # rclone destination, e.g. backup:agatha; empty for no backups
+      - key: AGATHA_BACKUP_RECIPIENT
+        sync: false # age public key(s), space-separated
+
+databases:
+  - name: <slug>-agatha-db
+    plan: 0.1c-256mb
+    region: oregon
+    postgresMajorVersion: "17"
+    databaseName: agatha
+    user: agatha
+    ipAllowList: [] # only the service, over Render's private network

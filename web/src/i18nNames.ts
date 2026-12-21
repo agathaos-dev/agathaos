@@ -1,0 +1,58 @@
+// The strings of people and agents by name (P15.22): how an actor, a key and an
+// event read as a sentence, the plain labels of an inbox item's urgency, and
+// the "Technical details" fold with the label of each id it lists. In English;
+// es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart from i18n.ts, which
+// spreads them into each locale, so every locale holds every key (MessageKey).
+
+export const namesEn = {
+  "technical.title": "Technical details",
+  "technical.id": "Id",
+  "technical.task": "Task id",
+  "technical.initiative": "Initiative id",
+  "technical.decision": "Decision id",
+  "technical.event": "Event id",
+  "technical.actor": "Recorded actor",
+  "technical.gate": "Gate id",
+  "technical.evaluation": "Evaluation id",
+  "technical.commit": "Commit",
+  "technical.mergeCommit": "Merge commit of {pr}",
+  "technical.base": "Base commit",
+  "technical.key": "Signing key",
+  "technical.evaluators": "Evaluator keys",
+  "technical.rule": "Rule",
+  "technical.ruleVersion": "Rule version",
+  "technical.evidence": "Evidence {kind}",
+  "technical.signal": "Signal id",
+  "technical.reason": "Reason code",
+  "technical.severity": "Severity",
+  "technical.subject": "Subject",
+  "technical.dependency": "Dependency id",
+  "technical.proposal": "Proposal id",
+  "names.someone": "someone",
+  "names.anAgent": "an agent",
+  "names.aSystem": "a system",
+  "names.agent": "{tool} for {person}",
+  "names.system": "{source} on {node}",
+  "names.unnamedKey": "an unnamed key",
+  "names.keyOn": "the key of {node} ({who})",
+  "names.keyOf": "a key of {who}",
+  "names.did": "{what} by {who}.",
+  "names.aTask": "a task",
+  "names.anInitiative": "an initiative",
+  "names.aGate": "A gate",
+  "names.gate": "{point} gate",
+  "names.aDecision": "another decision",
+  "names.earlierStep": "an earlier step",
+  "invalid.sentence": "Not valid: {why}. It changed nothing.",
+  "invalid.role_missing": "signed by someone without that role",
+  "invalid.key_revoked": "signed with a key that was revoked",
+  "invalid.not_session_owner": "signed by someone other than the session's owner",
+  "invalid.other": "Agatha did not accept who signed it",
+  "inbox.urgency.none": "No urgency given",
+  "inbox.urgency.low": "Low urgency",
+  "inbox.urgency.medium": "Medium urgency",
+  "inbox.urgency.high": "High urgency",
+  "decision.carriesRule": "Signing it puts a rule in force, which gates check on every change.",
+};
+
+export type NamesKey = keyof typeof namesEn;

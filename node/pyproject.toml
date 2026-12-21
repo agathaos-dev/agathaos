@@ -1,0 +1,36 @@
+[project]
+name = "agathaos"
+version = "0.0.0"
+description = "Agatha node: CLI, local daemon, HTTP API, MCP server, git sync and ingestion."
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Luis Fuentes" }]
+requires-python = ">=3.12"
+dependencies = [
+    "agathaos-core",
+    "agathaos-shortcut",
+    "agathaos-clickup",
+    "cryptography>=50.0.2,<51",
+    "fastapi>=0.143.0,<0.144",
+    "uvicorn>=0.54.0,<0.55",
+    "httpx2>=2.13.1,<2.14",
+    "websockets>=17.2,<17.3",
+    "mcp>=2.3.0,<2.4",
+    "fpdf2>=2.8.9,<2.9",
+]
+
+[project.scripts]
+agatha = "agatha_node.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "agatha_node"
+
+[tool.uv.sources]
+agathaos-core = { workspace = true }
+agathaos-shortcut = { workspace = true }
+agathaos-clickup = { workspace = true }

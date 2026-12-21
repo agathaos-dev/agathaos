@@ -1,0 +1,543 @@
+{
+  "at": "sha256:568a9ff3605a7ca7727f770f47a686a282effea6051defdc3d9c5fa46ccc7341",
+  "decisions": [
+    {
+      "id": "sha256:452e5d140e4df4d2684b7a59cb139afdaa72df9a1593feb998b8aa69b20e9213",
+      "subject": "Pick",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792605600000,
+      "decided_at": 1792672200000,
+      "superseded_at": null,
+      "alternatives": [
+        "x",
+        "y"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "x",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": {
+        "repo": "github.com/org/api",
+        "number": 2,
+        "merge_commit": "m2",
+        "merged_at": 1792670400000
+      },
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+      "subject": "Store",
+      "state": "superseded",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792756800000,
+      "decided_at": 1792764000000,
+      "superseded_at": 1793106000000,
+      "alternatives": [
+        "SQLite",
+        "Postgres"
+      ],
+      "recommended": 1,
+      "choice": 1,
+      "chosen": "Postgres",
+      "initiatives": [
+        "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      ],
+      "implemented_by": [
+        "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441",
+        "sha256:62c732138af820dea93c6228a1951b9e696f00f859e200a82fd1a565ad28c20c"
+      ],
+      "implementation": "done",
+      "merges": [
+        {
+          "repo": "github.com/org/api",
+          "number": 5,
+          "merge_commit": "m5",
+          "merged_at": 1792875600000
+        },
+        {
+          "repo": "github.com/org/api",
+          "number": 6,
+          "merge_commit": "m6",
+          "merged_at": 1792882800000
+        }
+      ],
+      "point": {
+        "repo": "github.com/org/api",
+        "number": 6,
+        "merge_commit": "m6",
+        "merged_at": 1792882800000
+      },
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": false,
+      "on_path": true
+    },
+    {
+      "id": "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66",
+      "subject": "Cache",
+      "state": "proposed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792757160000,
+      "decided_at": null,
+      "superseded_at": null,
+      "alternatives": [
+        "LRU",
+        "None"
+      ],
+      "recommended": 0,
+      "choice": null,
+      "chosen": null,
+      "initiatives": [
+        "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      ],
+      "implemented_by": [
+        "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+      ],
+      "implementation": "done",
+      "merges": [
+        {
+          "repo": "github.com/org/api",
+          "number": 5,
+          "merge_commit": "m5",
+          "merged_at": 1792875600000
+        },
+        {
+          "repo": "github.com/org/api",
+          "number": 6,
+          "merge_commit": "m6",
+          "merged_at": 1792882800000
+        }
+      ],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": false,
+      "on_path": false
+    },
+    {
+      "id": "sha256:9f57e5f88755cbcfaf3d9a331481f1de6037a6933c5f6e153b2038f6865f71f3",
+      "subject": "Rejected",
+      "state": "rejected",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792782000000,
+      "decided_at": 1792785600000,
+      "superseded_at": null,
+      "alternatives": [
+        "a",
+        "b"
+      ],
+      "recommended": 1,
+      "choice": null,
+      "chosen": null,
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": false,
+      "on_path": false
+    },
+    {
+      "id": "sha256:342dc69d371b5bfcfa0790745aea6307f3e5f24ce03269ea26e1a6b6287ca0d1",
+      "subject": "Late",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792843200000,
+      "decided_at": 1792890000000,
+      "superseded_at": null,
+      "alternatives": [
+        "yes",
+        "no"
+      ],
+      "recommended": 0,
+      "choice": 1,
+      "chosen": "no",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": {
+        "repo": "github.com/org/api",
+        "number": 6,
+        "merge_commit": "m6",
+        "merged_at": 1792882800000
+      },
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1",
+      "subject": "Store v2",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1793102400000,
+      "decided_at": 1793109600000,
+      "superseded_at": null,
+      "alternatives": [
+        "Postgres 18",
+        "Keep"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Postgres 18",
+      "initiatives": [
+        "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+      ],
+      "implemented_by": [
+        "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+      ],
+      "implementation": "done",
+      "merges": [
+        {
+          "repo": "github.com/org/api",
+          "number": 9,
+          "merge_commit": "m9",
+          "merged_at": 1793192400000
+        }
+      ],
+      "point": {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000
+      },
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+      "subject": "Sidebar",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1793203200000,
+      "decided_at": 1793210400000,
+      "superseded_at": null,
+      "alternatives": [
+        "Top bar",
+        "Left sidebar"
+      ],
+      "recommended": 1,
+      "choice": 1,
+      "chosen": "Left sidebar",
+      "initiatives": [
+        "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+      ],
+      "implemented_by": [
+        "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+      ],
+      "implementation": "done",
+      "merges": [
+        {
+          "repo": "github.com/org/web",
+          "number": 10,
+          "merge_commit": "m10",
+          "merged_at": 1793217600000
+        }
+      ],
+      "point": {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000
+      },
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c",
+      "subject": "Theme",
+      "state": "proposed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1793205000000,
+      "decided_at": null,
+      "superseded_at": null,
+      "alternatives": [
+        "Follow the system",
+        "Dark"
+      ],
+      "recommended": 0,
+      "choice": null,
+      "chosen": null,
+      "initiatives": [
+        "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+      ],
+      "implemented_by": [
+        "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+      ],
+      "implementation": "done",
+      "merges": [
+        {
+          "repo": "github.com/org/web",
+          "number": 10,
+          "merge_commit": "m10",
+          "merged_at": 1793217600000
+        }
+      ],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": false,
+      "on_path": false
+    },
+    {
+      "id": "sha256:568a9ff3605a7ca7727f770f47a686a282effea6051defdc3d9c5fa46ccc7341",
+      "subject": "Weekly releases",
+      "state": "proposed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1793275200000,
+      "decided_at": null,
+      "superseded_at": null,
+      "alternatives": [
+        "Weekly",
+        "Biweekly"
+      ],
+      "recommended": 0,
+      "choice": null,
+      "chosen": null,
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": false,
+      "on_path": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1",
+      "to": "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+      "kind": "supersedes"
+    },
+    {
+      "from": "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66",
+      "to": "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+      "kind": "shares_task"
+    },
+    {
+      "from": "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+      "to": "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c",
+      "kind": "shares_task"
+    }
+  ],
+  "areas": [
+    {
+      "id": "other",
+      "decisions": 9
+    }
+  ],
+  "present": [
+    "sha256:452e5d140e4df4d2684b7a59cb139afdaa72df9a1593feb998b8aa69b20e9213",
+    "sha256:342dc69d371b5bfcfa0790745aea6307f3e5f24ce03269ea26e1a6b6287ca0d1",
+    "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1",
+    "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086"
+  ],
+  "timeline": [
+    {
+      "repo": "github.com/org/api",
+      "number": 1,
+      "merge_commit": "m1",
+      "merged_at": 1792585800000,
+      "tasks": [],
+      "decisions": []
+    },
+    {
+      "repo": "github.com/org/api",
+      "number": 2,
+      "merge_commit": "m2",
+      "merged_at": 1792670400000,
+      "tasks": [
+        "sha256:3df5328aeed7e60c8f08a6a6d7b9e13709ef87896e31bf9efb8bd03d8173bc08"
+      ],
+      "decisions": []
+    },
+    {
+      "repo": "github.com/org/api",
+      "number": 4,
+      "merge_commit": "m4",
+      "merged_at": 1792778400000,
+      "tasks": [
+        "sha256:62c732138af820dea93c6228a1951b9e696f00f859e200a82fd1a565ad28c20c"
+      ],
+      "decisions": [
+        "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d"
+      ]
+    },
+    {
+      "repo": "github.com/org/api",
+      "number": 5,
+      "merge_commit": "m5",
+      "merged_at": 1792875600000,
+      "tasks": [
+        "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+      ],
+      "decisions": [
+        "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+        "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66"
+      ]
+    },
+    {
+      "repo": "github.com/org/api",
+      "number": 6,
+      "merge_commit": "m6",
+      "merged_at": 1792882800000,
+      "tasks": [
+        "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+      ],
+      "decisions": [
+        "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+        "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66"
+      ]
+    },
+    {
+      "repo": "github.com/org/api",
+      "number": 8,
+      "merge_commit": null,
+      "merged_at": 1793016000000,
+      "tasks": [],
+      "decisions": []
+    },
+    {
+      "repo": "github.com/org/api",
+      "number": 9,
+      "merge_commit": "m9",
+      "merged_at": 1793192400000,
+      "tasks": [
+        "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+      ],
+      "decisions": [
+        "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+      ]
+    },
+    {
+      "repo": "github.com/org/web",
+      "number": 10,
+      "merge_commit": "m10",
+      "merged_at": 1793217600000,
+      "tasks": [
+        "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+      ],
+      "decisions": [
+        "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+        "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+      ]
+    }
+  ],
+  "initiatives": {
+    "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff": {
+      "title": "I",
+      "state": "in_progress"
+    },
+    "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a": {
+      "title": "Web",
+      "state": "done"
+    }
+  },
+  "tasks": {
+    "sha256:3df5328aeed7e60c8f08a6a6d7b9e13709ef87896e31bf9efb8bd03d8173bc08": {
+      "title": "A",
+      "state": "done",
+      "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+    },
+    "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441": {
+      "title": "C",
+      "state": "done",
+      "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+    },
+    "sha256:62c732138af820dea93c6228a1951b9e696f00f859e200a82fd1a565ad28c20c": {
+      "title": "E",
+      "state": "cancelled",
+      "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+    },
+    "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5": {
+      "title": "G",
+      "state": "done",
+      "initiative": "sha256:bdaca3ca69d5c3dbd04b84c469cadd1df2225742efe7fea7cba8f2a853b2e6ff"
+    },
+    "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06": {
+      "title": "W",
+      "state": "done",
+      "initiative": "sha256:dae57931d9a1cd63c39751450a8362b65db64cbbb724f53ff2209f476af1312a"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "client": "Claude Code 2.1.308 (desktop app 3.1623.4 bundle), recorded 2026-10-23",
+  "launch": "headless run in a linked worktree ({{worktree}}) with --project-config-root {{main}} and --add-dir {{add_dir}}, as the desktop app launches worktree sessions",
+  "server_process": {
+    "cwd": "{{main}}",
+    "env": {
+      "CLAUDE_PROJECT_DIR": "{{main}}",
+      "CLAUDE_CODE_SESSION_ID": "{{claude_session}}"
+    }
+  },
+  "modern": {
+    "server": "MCP Python SDK 2.3.0 MCPServer over stdio: the connection opens on 2026-07-28 and ServerSession.list_roots() raises NoBackChannelError",
+    "discover": {
+      "jsonrpc": "2.0",
+      "id": "server-discover-probe-1",
+      "method": "server/discover",
+      "params": {
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "claude-code",
+            "title": "Claude Code",
+            "version": "2.1.308",
+            "description": "Anthropic's agentic coding tool",
+            "websiteUrl": "https://claude.com/claude-code"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {
+            "roots": {
+              "listChanged": true
+            },
+            "elicitation": {
+              "form": {},
+              "url": {}
+            },
+            "extensions": {
+              "io.modelcontextprotocol/tasks": {}
+            }
+          }
+        }
+      }
+    },
+    "first_call": {
+      "method": "tools/call",
+      "params": {
+        "name": "roots_probe_mrtr",
+        "arguments": {},
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "claude-code",
+            "title": "Claude Code",
+            "version": "2.1.308",
+            "description": "Anthropic's agentic coding tool",
+            "websiteUrl": "https://claude.com/claude-code"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {
+            "roots": {
+              "listChanged": true
+            },
+            "elicitation": {
+              "form": {},
+              "url": {}
+            }
+          },
+          "claudecode/toolUseId": "{{tool_use_id}}",
+          "progressToken": 4
+        }
+      },
+      "jsonrpc": "2.0",
+      "id": 4
+    },
+    "input_required": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "inputRequests": {
+          "roots": {
+            "method": "roots/list"
+          }
+        },
+        "requestState": "{{request_state}}",
+        "resultType": "input_required",
+        "_meta": {
+          "io.modelcontextprotocol/serverInfo": {
+            "name": "rootsprobe",
+            "version": ""
+          }
+        }
+      }
+    },
+    "retry": {
+      "method": "tools/call",
+      "params": {
+        "name": "roots_probe_mrtr",
+        "arguments": {},
+        "_meta": {
+          "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+          "io.modelcontextprotocol/clientInfo": {
+            "name": "claude-code",
+            "title": "Claude Code",
+            "version": "2.1.308",
+            "description": "Anthropic's agentic coding tool",
+            "websiteUrl": "https://claude.com/claude-code"
+          },
+          "io.modelcontextprotocol/clientCapabilities": {
+            "roots": {
+              "listChanged": true
+            },
+            "elicitation": {
+              "form": {},
+              "url": {}
+            }
+          },
+          "claudecode/toolUseId": "{{tool_use_id}}",
+          "progressToken": 5
+        },
+        "inputResponses": {
+          "roots": {
+            "roots": [
+              {
+                "uri": "file://{{worktree}}"
+              },
+              {
+                "uri": "file://{{add_dir}}"
+              }
+            ]
+          }
+        },
+        "requestState": "{{request_state}}"
+      },
+      "jsonrpc": "2.0",
+      "id": 5
+    }
+  },
+  "legacy": {
+    "server": "hand-written stdio server that answered server/discover with an empty result, so the client fell back to the initialize handshake",
+    "initialize": {
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2025-11-25",
+        "capabilities": {
+          "roots": {
+            "listChanged": true
+          },
+          "elicitation": {
+            "form": {},
+            "url": {}
+          }
+        },
+        "clientInfo": {
+          "name": "claude-code",
+          "title": "Claude Code",
+          "version": "2.1.308",
+          "description": "Anthropic's agentic coding tool",
+          "websiteUrl": "https://claude.com/claude-code"
+        }
+      },
+      "jsonrpc": "2.0",
+      "id": 0
+    },
+    "roots_list_result": {
+      "result": {
+        "roots": [
+          {
+            "uri": "file://{{worktree}}"
+          },
+          {
+            "uri": "file://{{add_dir}}"
+          }
+        ]
+      },
+      "jsonrpc": "2.0",
+      "id": "roots-1"
+    }
+  },
+  "add_dir_in_main": {
+    "recorded": "2026-10-26, Claude Code 2.1.308 (desktop app bundle), headless run",
+    "launch": "in a linked worktree ({{worktree}}) with --project-config-root {{main}}, --add-dir {{add_dir}} and --add-dir {{main}}/node, the flags the desktop app gave a phase 6 session (ps of its claude process)",
+    "server": "hand-written stdio server that answered server/discover with an empty result, so the client fell back to the initialize handshake",
+    "server_process": {
+      "cwd": "{{main}}",
+      "env": {
+        "CLAUDE_PROJECT_DIR": "{{main}}"
+      }
+    },
+    "roots_list_result": {
+      "result": {
+        "roots": [
+          {
+            "uri": "file://{{worktree}}"
+          },
+          {
+            "uri": "file://{{main}}/node"
+          },
+          {
+            "uri": "file://{{add_dir}}"
+          }
+        ]
+      },
+      "jsonrpc": "2.0",
+      "id": "roots-1"
+    }
+  }
+}

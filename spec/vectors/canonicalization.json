@@ -1,0 +1,113 @@
+{
+  "invalid": [
+    {
+      "error": "$.v: non-integer numbers are not allowed",
+      "input": {
+        "v": 1.5
+      },
+      "name": "float"
+    },
+    {
+      "error": "$.v: null is not allowed; omit the field",
+      "input": {
+        "v": null
+      },
+      "name": "null"
+    },
+    {
+      "error": "$.v: text is not NFC",
+      "input": {
+        "v": "é"
+      },
+      "name": "nfd_text"
+    },
+    {
+      "error": "$.é: key is not NFC",
+      "input": {
+        "é": 1
+      },
+      "name": "nfd_key"
+    },
+    {
+      "error": "$.v: integer out of safe range",
+      "input": {
+        "v": 9007199254740992
+      },
+      "name": "int_over"
+    }
+  ],
+  "valid": [
+    {
+      "canonical": "{\"A\":4,\"a\":2,\"aa\":3,\"b\":1}",
+      "canonical_hex": "7b2241223a342c2261223a322c226161223a332c2262223a317d",
+      "input": {
+        "A": 4,
+        "a": 2,
+        "aa": 3,
+        "b": 1
+      },
+      "name": "key_order_ascii"
+    },
+    {
+      "canonical": "{\"z\":3,\"é\":4,\"😀\":2,\"\":1}",
+      "canonical_hex": "7b227a223a332c22c3a9223a342c22f09f9880223a322c22ee8080223a317d",
+      "input": {
+        "z": 3,
+        "é": 4,
+        "": 1,
+        "😀": 2
+      },
+      "name": "key_order_utf16"
+    },
+    {
+      "canonical": "{\"a\":{\"b\":{},\"c\":[]},\"z\":[3,{\"x\":false,\"y\":true}]}",
+      "canonical_hex": "7b2261223a7b2262223a7b7d2c2263223a5b5d7d2c227a223a5b332c7b2278223a66616c73652c2279223a747275657d5d7d",
+      "input": {
+        "a": {
+          "b": {},
+          "c": []
+        },
+        "z": [
+          3,
+          {
+            "x": false,
+            "y": true
+          }
+        ]
+      },
+      "name": "nested"
+    },
+    {
+      "canonical": "{\"t\":\"line\\nbreak\\ttab \\\"quote\\\" back\\\\slash \\u0001 \\u001f \"}",
+      "canonical_hex": "7b2274223a226c696e655c6e627265616b5c74746162205c2271756f74655c22206261636b5c5c736c617368205c7530303031205c7530303166207f227d",
+      "input": {
+        "t": "line\nbreak\ttab \"quote\" back\\slash \u0001 \u001f "
+      },
+      "name": "escapes"
+    },
+    {
+      "canonical": "{\"t\":\"ñandú — 漢字 🚀  \"}",
+      "canonical_hex": "7b2274223a22c3b1616e64c3ba20e2809420e6bca2e5ad9720f09f9a8020e280a8227d",
+      "input": {
+        "t": "ñandú — 漢字 🚀  "
+      },
+      "name": "unicode_literal"
+    },
+    {
+      "canonical": "{\"max\":9007199254740991,\"min\":-9007199254740991,\"zero\":0}",
+      "canonical_hex": "7b226d6178223a393030373139393235343734303939312c226d696e223a2d393030373139393235343734303939312c227a65726f223a307d",
+      "input": {
+        "max": 9007199254740991,
+        "min": -9007199254740991,
+        "zero": 0
+      },
+      "name": "int_limits"
+    },
+    {
+      "canonical": "{}",
+      "canonical_hex": "7b7d",
+      "input": {},
+      "name": "empty"
+    }
+  ]
+}

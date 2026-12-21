@@ -1,0 +1,203 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # The Postgres event store's tests run against this service (docs/decisions/0140).
+    services:
+      postgres:
+        image: postgres:17.6-bookworm
+        env:
+          POSTGRES_USER: agatha
+          POSTGRES_PASSWORD: agatha-ci-only
+          POSTGRES_DB: agatha
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready --username=agatha"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      AGATHA_TEST_POSTGRES_URL: postgresql://agatha:agatha-ci-only@127.0.0.1:5432/agatha
+      AGATHA_POSTGRES_REQUIRED: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@18d369b23da25a81e9458561248e1aafff6a70fa # v10.3.1
+        with:
+          version: "0.13.4"
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest
+      - run: uv build --all-packages
+
+  server-image:
+    # The server image builds, and `docker compose` runs it with Postgres: health,
+    # web app, a team log joined and stored in Postgres, no secret in the image or
+    # the logs (server/tests/test_docker_smoke.py).
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@18d369b23da25a81e9458561248e1aafff6a70fa # v10.3.1
+        with:
+          version: "0.13.4"
+          enable-cache: true
+      - run: uv sync --locked
+      - run: docker build --file server/Dockerfile --target runtime --tag agatha-server:local .
+      - run: uv run pytest -m docker server/tests
+        env:
+          AGATHA_DOCKER: "1"
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # No `cache: pnpm` here: setup-node would look for pnpm before it exists.
+      # The store is cached below, the way setup-node's advanced usage documents.
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: web/.nvmrc
+          package-manager-cache: false
+      # Must equal packageManager in web/package.json (tests/test_ci_workflow.py).
+      - run: npm install -g pnpm@12.14.0
+      - id: pnpm-store
+        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ steps.pnpm-store.outputs.path }}
+          key: pnpm-store-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('web/pnpm-lock.yaml') }}
+          restore-keys: |
+            pnpm-store-${{ runner.os }}-${{ runner.arch }}-
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test
+      # Accessibility (phase 15, docs/decisions/0155): axe-core at WCAG 2.2 AA on
+      # every view in both themes and the keyboard paths, in headless Chromium.
+      # web/package.json pins the playwright that pyproject.toml pins, so the
+      # Python e2e steps below reuse this browser.
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:a11y
+      - run: pnpm build
+      # The entry chunk under 300 kB and no chunk Vite warns about (web/scripts/bundle-size.mjs).
+      - run: pnpm size
+      # Passkey flows end to end (node/tests/test_e2e_*.py, marked e2e): the node
+      # serves web/dist, Chromium signs with virtual authenticators, and an MCP
+      # client drives a real `agatha mcp` (phase 4 acceptance).
+      - uses: astral-sh/setup-uv@18d369b23da25a81e9458561248e1aafff6a70fa # v10.3.1
+        with:
+          version: "0.13.4"
+          enable-cache: true
+      - run: uv sync --locked
+        working-directory: .
+      - run: uv run playwright install --with-deps chromium
+        working-directory: .
+      # Every e2e-marked module: test_e2e_passkey.py, test_e2e_members.py, test_e2e_phase4.py.
+      - run: uv run pytest -m e2e node/tests
+        working-directory: .
+        env:
+          AGATHA_E2E: "1"
+
+  scanner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: scanner
+    env:
+      # Where `agatha-scan indexers install` puts the pinned SCIP indexers.
+      AGATHA_SCAN_CACHE: ${{ github.workspace }}/.agatha-scan-cache
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Installs the toolchain pinned in scanner/rust-toolchain.toml.
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: scanner
+      # Node runs both indexers (scip-typescript needs >= 22.13); scip-python
+      # resolves imports with the python3 on PATH (>= 3.10).
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24.22.0"
+          package-manager-cache: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets --locked -- -D warnings
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ env.AGATHA_SCAN_CACHE }}/indexers
+          key: scip-indexers-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('scanner/indexers.lock') }}
+      # Setup, not a test: `npm ci` from the lock is the only step that reaches
+      # the npm registry, and it does nothing when the cache already has them.
+      - run: cargo run --locked -- indexers install
+      # --include-ignored runs the tests that need the real indexers, among
+      # them the determinism test (phase 5 acceptance criterion 2).
+      - run: cargo test --locked -- --include-ignored
+      # Phase 5 acceptance criterion 3 with the real scanner: the node evaluates
+      # a gate in temporary worktrees and disputes a forged evaluation. It uses
+      # the debug binary `cargo test` built and the indexers installed above.
+      # The SARIF tests check the golden payload and that a trimmed SARIF gives
+      # the same payload (decision 0105) with that binary.
+      - uses: astral-sh/setup-uv@18d369b23da25a81e9458561248e1aafff6a70fa # v10.3.1
+        with:
+          version: "0.13.4"
+          enable-cache: true
+      - run: uv sync --locked
+        working-directory: .
+      - run: uv run pytest node/tests/test_gate_scanner.py node/tests/test_sarif.py node/tests/test_baseline.py
+        working-directory: .
+        env:
+          AGATHA_SCAN: ${{ github.workspace }}/scanner/target/debug/agatha-scan
+          AGATHA_SCAN_REQUIRED: "1"
+
+  spec-vectors:
+    # The committed vectors must equal what spec/reference/gen_vectors.py and
+    # gen_phase1_vectors.py produce. The generators write next to themselves, so
+    # they run on a copy of spec/.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@18d369b23da25a81e9458561248e1aafff6a70fa # v10.3.1
+        with:
+          version: "0.13.4"
+          enable-cache: true
+      - run: uv sync --locked
+      - name: Regenerate vectors and compare
+        run: |
+          cp -R spec "$RUNNER_TEMP/spec"
+          uv run python "$RUNNER_TEMP/spec/reference/gen_vectors.py"
+          uv run python "$RUNNER_TEMP/spec/reference/gen_phase1_vectors.py"
+          diff -r spec/vectors "$RUNNER_TEMP/spec/vectors"

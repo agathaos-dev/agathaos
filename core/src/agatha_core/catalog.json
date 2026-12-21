@@ -1,0 +1,104 @@
+{
+  "format": "agatha/v0",
+  "actor_kinds": {
+    "person": {"fields": ["kind", "person"], "schemes": ["webauthn-es256", "webauthn-es256-batch"], "key_class": "presence"},
+    "agent": {"fields": ["kind", "person", "tool"], "optional": ["role"], "schemes": ["ed25519"], "key_class": "node"},
+    "system": {"fields": ["kind", "node", "source"], "schemes": ["ed25519"], "key_class": "node"}
+  },
+  "tools": ["claude-code", "codex", "cursor", "copilot", "fulcro"],
+  "tool_pattern": "^other:[a-z0-9][a-z0-9-]{0,62}$",
+  "organization_pattern": "^org_[a-z0-9][a-z0-9_-]{0,62}$",
+  "logs": ["team", "organization"],
+  "roles": ["admin", "decider", "dev", "observer", "client"],
+  "types": {
+    "team.created":          {"actors": ["person"], "roles": [], "data": ["name", "webauthn_origins", "initial_key"], "batch": false},
+    "team.organization_set": {"actors": ["person"], "roles": ["admin"], "data": ["organization", "project_event"], "batch": false},
+    "repo.linked":           {"actors": ["person"], "roles": ["admin"], "data": ["repo"]},
+    "repo.unlinked":         {"actors": ["person"], "roles": ["admin"], "data": ["repo"]},
+    "team.origin_added":     {"actors": ["person"], "roles": ["admin"], "data": ["origin"], "logs": ["team", "organization"], "batch": false},
+    "team.rp_id_added":      {"actors": ["person"], "roles": ["admin"], "data": ["rp_id"], "logs": ["team", "organization"], "batch": false},
+    "person.added":          {"actors": ["person"], "roles": ["admin"], "data": ["person", "name"], "logs": ["team", "organization"], "batch": "invitation"},
+    "key.registered":        {"actors": ["person"], "roles": ["owner", "admin"], "data": ["key", "key_class", "person", "public_key"], "logs": ["team", "organization"], "batch": "replicas"},
+    "key.revoked":           {"actors": ["person"], "roles": ["owner", "admin"], "data": ["key"], "logs": ["team", "organization"], "batch": "replicas"},
+    "role.granted":          {"actors": ["person"], "roles": ["admin"], "data": ["person", "role", "scope"], "logs": ["team", "organization"], "batch": "invitation"},
+    "role.revoked":          {"actors": ["person"], "roles": ["admin"], "data": ["person", "role", "scope"], "logs": ["team", "organization"], "batch": "replicas"},
+
+    "organization.created":  {"actors": ["person"], "roles": [], "data": ["name", "webauthn_origins", "initial_key"], "logs": ["organization"], "batch": false},
+    "project.created":       {"actors": ["person"], "roles": ["admin"], "data": ["project", "name", "repos", "log"], "logs": ["organization"]},
+    "project.repo_added":    {"actors": ["person"], "roles": ["admin"], "data": ["project", "repo"], "logs": ["organization"]},
+    "project.repo_removed":  {"actors": ["person"], "roles": ["admin"], "data": ["project", "repo"], "logs": ["organization"]},
+    "project.archived":      {"actors": ["person"], "roles": ["admin"], "data": ["project"], "logs": ["organization"]},
+
+    "initiative.created":    {"actors": ["person"], "roles": ["decider"], "data": ["title", "repos", "priority"]},
+    "initiative.updated":    {"actors": ["person"], "roles": ["decider"], "data": ["initiative", "changes"]},
+    "initiative.cancelled":  {"actors": ["person"], "roles": ["decider"], "data": ["initiative"]},
+    "task.created":          {"actors": ["person"], "roles": ["dev"], "data": ["initiative", "title"]},
+    "task.proposed":         {"actors": ["agent", "system"], "roles": [], "data": ["initiative", "title"]},
+    "task.updated":          {"actors": ["person", "system"], "roles": ["dev", "decider"], "data": ["task", "changes"]},
+    "task.cancelled":        {"actors": ["person"], "roles": ["dev", "decider"], "data": ["task"]},
+    "dependency.proposed":   {"actors": ["agent", "system", "person"], "roles": [], "data": ["from", "to", "origin", "anchors"]},
+    "dependency.confirmed":  {"actors": ["person"], "roles": ["decider"], "data": [], "one_of": [["proposal", "proposals"]]},
+    "dependency.withdrawn":  {"actors": ["person"], "roles": ["decider"], "data": ["dependency"]},
+    "queue.proposed":        {"actors": ["system"], "roles": [], "data": ["person", "tasks", "basis"]},
+    "queue.confirmed":       {"actors": ["person"], "roles": ["decider", "queue_owner"], "data": ["proposal", "tasks"]},
+    "proposal.dismissed":    {"actors": ["person"], "roles": ["dev", "decider", "queue_owner"], "data": [], "one_of": [["proposal", "proposals"]]},
+
+    "session.started":       {"actors": ["agent", "person"], "roles": [], "data": ["task", "trace_level"]},
+    "session.ended":         {"actors": ["agent", "person"], "roles": [], "data": ["session"]},
+    "attempt.recorded":      {"actors": ["agent"], "roles": [], "data": ["session", "result", "anchors"]},
+    "step.recorded":         {"actors": ["agent"], "roles": [], "data": ["session", "anchors"]},
+    "delivery.observed":     {"actors": ["system"], "roles": [], "data": ["kind", "repo", "ref", "anchors"]},
+    "evidence.recorded":     {"actors": ["agent", "system", "person"], "roles": [], "data": ["kind", "result", "refs"]},
+
+    "decision.proposed":     {"actors": ["agent", "person"], "roles": [], "data": ["subject", "alternatives", "recommended", "scope", "anchors"]},
+    "decision.signed":       {"actors": ["person"], "roles": ["decider"], "data": ["proposal", "choice"]},
+    "decision.rejected":     {"actors": ["person"], "roles": ["decider"], "data": ["proposal"]},
+    "decision.superseded":   {"actors": ["person"], "roles": ["decider"], "data": ["original", "by"]},
+
+    "rule.defined":          {"actors": ["person"], "roles": ["admin"], "data": ["rule", "scope"]},
+    "rule.retired":          {"actors": ["person"], "roles": ["admin"], "data": ["rule"]},
+    "gate.configured":       {"actors": ["person"], "roles": ["admin"], "data": ["point", "rules", "strict"]},
+    "gate.evaluated":        {"actors": ["system"], "roles": [], "data": ["gate", "target", "commit", "scanner_version", "index_hash", "rule_versions", "result", "violations"]},
+    "trace_level.changed":   {"actors": ["person"], "roles": ["admin", "decider"], "data": ["scope", "level"]},
+    "content.suppressed":    {"actors": ["person"], "roles": ["admin"], "data": ["key_scope"]},
+
+    "signal.raised":         {"actors": ["agent", "system", "person"], "roles": [], "data": ["severity", "reason", "anchors"]},
+    "signal.handled":        {"actors": ["person"], "roles": ["dev", "decider"], "data": ["signal", "action"]}
+  },
+  "enums": {
+    "key_class": ["presence", "node", "encryption"],
+    "dependency.origin": ["declared", "code"],
+    "attempt.result": ["accepted", "discarded"],
+    "delivery.kind": ["commit", "pr_opened", "pr_merged", "pr_closed", "deployment"],
+    "evidence.kind": ["tests", "review", "ci", "analysis", "manual"],
+    "analysis.level": ["error", "warning", "note", "none"],
+    "gate.point": ["merge", "close", "deploy"],
+    "rule.op": ["<", "<=", "==", "!=", ">=", ">"],
+    "trace_level": [1, 2, 3],
+    "anchor.kind": ["repo", "commit", "pr", "file", "symbol", "tracker", "ci", "task"]
+  },
+  "anchors": {
+    "repo":    ["repo"],
+    "commit":  ["repo", "sha"],
+    "pr":      ["repo", "number"],
+    "file":    ["repo", "path", "commit"],
+    "symbol":  ["repo", "symbol", "commit"],
+    "tracker": ["system", "type", "id"],
+    "ci":      ["provider", "run"],
+    "task":    ["task"]
+  },
+  "anchors_optional": {
+    "file":    ["line"],
+    "symbol":  ["line"]
+  },
+  "rules": {
+    "must_not_depend":   ["from", "to"],
+    "only_via":          ["from", "to", "via"],
+    "layers":            ["order"],
+    "requires_evidence": ["evidence_kind", "result"],
+    "threshold":         ["source", "metric", "op", "value"]
+  },
+  "rules_optional": {
+    "requires_evidence": ["workflow"]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "sha256:452e5d140e4df4d2684b7a59cb139afdaa72df9a1593feb998b8aa69b20e9213": {
+    "decision": "sha256:452e5d140e4df4d2684b7a59cb139afdaa72df9a1593feb998b8aa69b20e9213",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 2,
+      "merge_commit": "m2",
+      "merged_at": 1792670400000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000,
+        "tasks": [
+          "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+        ],
+        "decisions": [
+          "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 6,
+        "merge_commit": "m6",
+        "merged_at": 1792882800000,
+        "tasks": [
+          "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+        ],
+        "decisions": [
+          "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+          "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 5,
+        "merge_commit": "m5",
+        "merged_at": 1792875600000,
+        "tasks": [
+          "sha256:0737b183df1acd10eef7952c41e216d581dc85e9550abc66b7150ac9f7e3f441"
+        ],
+        "decisions": [
+          "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+          "sha256:639b753c37f53cd3ab8cf03a81c9e5973cae2548c9c92a504608e9f3b9f52b66"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 4,
+        "merge_commit": "m4",
+        "merged_at": 1792778400000,
+        "tasks": [
+          "sha256:62c732138af820dea93c6228a1951b9e696f00f859e200a82fd1a565ad28c20c"
+        ],
+        "decisions": [
+          "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d"
+        ]
+      }
+    ],
+    "unrevertable": [
+      {
+        "repo": "github.com/org/api",
+        "number": 8,
+        "merge_commit": null,
+        "merged_at": 1793016000000,
+        "tasks": [],
+        "decisions": [],
+        "reason": "no_merge_commit"
+      }
+    ]
+  },
+  "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d": {
+    "decision": "sha256:722ac0b447dd1b96572898813a89d1d590ec1413ea15b6f463d558c4341ce18d",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 6,
+      "merge_commit": "m6",
+      "merged_at": 1792882800000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000,
+        "tasks": [
+          "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+        ],
+        "decisions": [
+          "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+        ]
+      }
+    ],
+    "unrevertable": [
+      {
+        "repo": "github.com/org/api",
+        "number": 8,
+        "merge_commit": null,
+        "merged_at": 1793016000000,
+        "tasks": [],
+        "decisions": [],
+        "reason": "no_merge_commit"
+      }
+    ]
+  },
+  "sha256:342dc69d371b5bfcfa0790745aea6307f3e5f24ce03269ea26e1a6b6287ca0d1": {
+    "decision": "sha256:342dc69d371b5bfcfa0790745aea6307f3e5f24ce03269ea26e1a6b6287ca0d1",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 6,
+      "merge_commit": "m6",
+      "merged_at": 1792882800000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      },
+      {
+        "repo": "github.com/org/api",
+        "number": 9,
+        "merge_commit": "m9",
+        "merged_at": 1793192400000,
+        "tasks": [
+          "sha256:f3ba157b960ed1ffaf8633492a3672e33f65e00de9c3ee53e075f0ab8c763db5"
+        ],
+        "decisions": [
+          "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1"
+        ]
+      }
+    ],
+    "unrevertable": [
+      {
+        "repo": "github.com/org/api",
+        "number": 8,
+        "merge_commit": null,
+        "merged_at": 1793016000000,
+        "tasks": [],
+        "decisions": [],
+        "reason": "no_merge_commit"
+      }
+    ]
+  },
+  "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1": {
+    "decision": "sha256:1220029d445bbf9ac1dab463326ab99ab63df36d79356d1b81dad44a1c3aa6a1",
+    "point": {
+      "repo": "github.com/org/api",
+      "number": 9,
+      "merge_commit": "m9",
+      "merged_at": 1793192400000
+    },
+    "merges": [
+      {
+        "repo": "github.com/org/web",
+        "number": 10,
+        "merge_commit": "m10",
+        "merged_at": 1793217600000,
+        "tasks": [
+          "sha256:6d9c4081ffde09bfa1ead96f90ce987ba0da5c426f7e8621b168738b77abcc06"
+        ],
+        "decisions": [
+          "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+          "sha256:bb7d417961e81ffba6b3746194e8374313b72efdd918464627c4415f971d8e5c"
+        ]
+      }
+    ],
+    "unrevertable": []
+  },
+  "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086": {
+    "decision": "sha256:688d60a69b8e1888bf20487968669c3c97e4026ba189e0da4d38766329b27086",
+    "point": {
+      "repo": "github.com/org/web",
+      "number": 10,
+      "merge_commit": "m10",
+      "merged_at": 1793217600000
+    },
+    "merges": [],
+    "unrevertable": []
+  }
+}

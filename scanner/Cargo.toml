@@ -1,0 +1,31 @@
+[package]
+name = "agatha-scan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Agatha scanner: code index, rule evaluation and SARIF ingestion."
+license = "MIT"
+authors = ["Luis Fuentes"]
+publish = false
+# indexers.lock is compiled in (lock::LOCK); its hash is part of scanner_version.
+include = ["src/**", "indexers.lock", "Cargo.toml", "LICENSE", "README.md"]
+
+[dependencies]
+# Pinned so that index and evaluation output is byte-identical across machines
+# (docs/specs/05-scanner-rules-gates.md, reproducibility). Each was released at
+# least a week before it was added.
+clap = { version = "=4.6.7", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+protobuf = "=3.7.2"
+scip = "=0.10.0"
+serde_json = "=1.0.154"
+sha2 = "=0.11.1"
+tempfile = "=3.27.0"
+# Fallback for files no SCIP indexer covers (decision 0078). The grammars depend
+# on tree-sitter-language, not on tree-sitter, so they load into 0.27.
+tree-sitter = "=0.27.1"
+tree-sitter-python = "=0.25.0"
+tree-sitter-typescript = "=0.23.2"
+# The NFC check of paths and symbols before they reach anchors (SPEC section 3;
+# decision 0104).
+unicode-normalization = "=0.1.25"
+

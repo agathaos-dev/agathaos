@@ -1,0 +1,3824 @@
+{
+  "events": [
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600000,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "initiative": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "title": "Cobro con reintento"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+      "parents": [],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "UXRIAkE7myO4Yvcdgs7Iq-Qy4elIRcqqP1xQLcmsGJhrGqU08TfLRm9s1gONT9kLOEcTyt0VEbT-pEE8ncmmCQ"
+      },
+      "team": "tm_test",
+      "type": "task.proposed"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600005,
+        "node": "n_ci"
+      },
+      "data": {
+        "anchors": [
+          {
+            "kind": "pr",
+            "number": 482,
+            "repo": "github.com/org/api"
+          }
+        ],
+        "kind": "pr_opened",
+        "ref": 482,
+        "repo": "github.com/org/api"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+      "parents": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "yTfpZn89h6u30tJadbyOVkDXN2Tq68Ig7omvQVo_rzrrze7zM69AcF7N7OfCNpf-DRlqtf4xlz2o4Y9y8OK4AQ"
+      },
+      "team": "tm_test",
+      "type": "delivery.observed"
+    },
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 1,
+        "ms": 1792569600000,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "anchors": [],
+        "result": "discarded",
+        "session": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+      "parents": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "xof7jdbFbwL8LtkEr9CH_RcH1RTE-Unm-sDBdsS3vWLtZAPWPd0H3a1bOW6iNLfKHN9xIVWKm43CeJjgkK4tBw"
+      },
+      "team": "tm_test",
+      "type": "attempt.recorded"
+    },
+    {
+      "actor": {
+        "kind": "system",
+        "node": "n_ci",
+        "source": "git"
+      },
+      "clock": {
+        "c": 1,
+        "ms": 1792569600005,
+        "node": "n_ci"
+      },
+      "data": {
+        "kind": "ci",
+        "refs": [
+          {
+            "kind": "ci",
+            "provider": "github",
+            "run": 99
+          }
+        ],
+        "result": "passed"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:2a0c027083dcc45f8c2c27001f54edd8078a67e02527f8dcd6fb66e22c18256e",
+      "parents": [
+        "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0",
+        "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f"
+      ],
+      "signature": {
+        "key": "k_ci",
+        "scheme": "ed25519",
+        "value": "ZFXQf6Y5IYBmIksYFvRbeJBuMQDaM9JhFp-2pLTO14Fl8TzqYAVf7oODSFoFKCLVPpV98l9DH6nBsoWYX5_TBg"
+      },
+      "team": "tm_test",
+      "type": "evidence.recorded"
+    },
+    {
+      "actor": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600005,
+        "node": "n_luis_mac"
+      },
+      "data": {
+        "anchors": [],
+        "reason": "Test inestable en cobro",
+        "severity": 2
+      },
+      "format": "agatha/v0",
+      "id": "sha256:979f65d3e1fa7436b20e582f63dc4b7afad75bbe46909c81b984485b2bc478f0",
+      "parents": [
+        "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0"
+      ],
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "X_swxrwbpjR0uGNunWN7B2_mx-Maaub8zCrU9SY-QZqoW5xpH9LoVpgyVx5VStm4wgyi_tnqwMRulbBQhuC5Bw"
+      },
+      "team": "tm_test",
+      "type": "signal.raised"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569600001,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_luis_laptop",
+        "key_class": "node",
+        "person": "p_luis",
+        "public_key": "WJG_m-4o8RWNkRnqrSocAMkpOgxelyjjYd8nvGjXIKU"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:aee0a74b4623d6989f70fd145d64a96ca82c9302341345128bf0679126c54fe0",
+      "parents": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid19ZVjI2N1huQXFRWW9DQVB2YkcwSzVhQlBhUEFWSnI2eUpuSnZuZ1dhQSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIFdjcqUBxD2Sq8ycIon1Se2QQ88cPAkbgByRTsNIq6IqAiEA3yxQnqYuIRjnWoVGUzJd81QS_o3qvfx-LAk12q5SQi4"
+      },
+      "team": "tm_test",
+      "type": "key.registered"
+    }
+  ],
+  "keys": {
+    "k_ci": {
+      "key_class": "node",
+      "public_key_hex": "0a58fa3ae6a9b1bb3e28b72719945148f4fbd57239b1a7d027aa3baa37408c98"
+    },
+    "k_luis_mac": {
+      "key_class": "node",
+      "public_key_hex": "1dea8b7d65215d794e42ec978d52eb7bf439694d378753ef7127b7941c816f07"
+    },
+    "k_luis_mac_x25519": {
+      "key_class": "encryption",
+      "public_key_hex": "69b26d59d38f6d7fa603af7bd4eac0b2b45649d38244b0414e0c3454e8ee9100"
+    }
+  },
+  "scenarios": [
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "git"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600005,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            }
+          ],
+          "kind": "pr_opened",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "yTfpZn89h6u30tJadbyOVkDXN2Tq68Ig7omvQVo_rzrrze7zM69AcF7N7OfCNpf-DRlqtf4xlz2o4Y9y8OK4AQ"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "valid_child"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "git"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600005,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            }
+          ],
+          "kind": "pr_opened",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "yTfpZn89h6u30tJadbyOVkDXN2Tq68Ig7omvQVo_rzrrze7zM69AcF7N7OfCNpf-DRlqtf4xlz2o4Y9y8OK4AQ"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "waiting for parents",
+      "expected_status": "pending",
+      "known": [],
+      "name": "missing_parent_pending"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:247938c878948eaa10ed8bbe5b5fc73034ed3150314803549b7f50d879907bd2",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "Vhq0oMZv-rZ7z6vvtA6jHL9ZIGJB1BMtiyNu4ZT35M7Wi0MTpjJK7oQqxqlEjFwI0bXmd8GYvFasYK11Zw1MDQ"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_reason": "scheme ed25519 not allowed for person",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "person_event_with_node_key"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "choice": 0,
+          "proposal": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:247938c878948eaa10ed8bbe5b5fc73034ed3150314803549b7f50d879907bd2",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "webauthn-es256",
+          "value": "Vhq0oMZv-rZ7z6vvtA6jHL9ZIGJB1BMtiyNu4ZT35M7Wi0MTpjJK7oQqxqlEjFwI0bXmd8GYvFasYK11Zw1MDQ"
+        },
+        "team": "tm_test",
+        "type": "decision.signed"
+      },
+      "expected_reason": "key class node cannot sign person events",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "person_event_claiming_webauthn_with_node_key"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "git"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600005,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            }
+          ],
+          "kind": "pr_opened",
+          "ref": 483,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "yTfpZn89h6u30tJadbyOVkDXN2Tq68Ig7omvQVo_rzrrze7zM69AcF7N7OfCNpf-DRlqtf4xlz2o4Y9y8OK4AQ"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "id does not match canonical body",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "tampered_data"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "git"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600005,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            }
+          ],
+          "kind": "pr_opened",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "xof7jdbFbwL8LtkEr9CH_RcH1RTE-Unm-sDBdsS3vWLtZAPWPd0H3a1bOW6iNLfKHN9xIVWKm43CeJjgkK4tBw"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "bad signature",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "bad_signature"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569599999,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [],
+          "result": "accepted",
+          "session": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:b6e8787f6a94418a19d93e20b3dad75a664bd1e4d35ad1e784c950fae5234bbe",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "Ldg_LHnCBFtQFYkpbkwja6rnPakyLKO-0N0BB7SD169O7FlO1CCNueAv3kciEIol_okCfsl7ZuS0p5NpqysGBQ"
+        },
+        "team": "tm_test",
+        "type": "attempt.recorded"
+      },
+      "expected_reason": "clock earlier than parent",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "clock_before_parent"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [],
+          "kind": "pr_merged",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:c09c77c06b3088e0106d48cb845f9b337fa76d54a7eeab99f529389521188555",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "V1SKgm85hmACExZee4T0gPu2xwHk1TxtIgfjX_XBUL3Eps88X2KvI7TjidaoW7C-bZD47awhP9-0E1h81J1qCQ"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "actor kind agent not allowed for delivery.observed",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "agent_cannot_observe_delivery"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [],
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:cad1c2c365f167234e0986b7cc27df9e1f0fdc54496bd837618c21bb1bc7e48f",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "yus__7mR7FndC9R5fqWmzn01FnpKy7icCPVQ3aQ-WBxErOnNmDW29FkNytbom_NqEMvONmEJQGeLAulL-YgbBQ"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "data missing reason",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "missing_data_field"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "git"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "initiative": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "title": "Imported story"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:e954eb6b4b99bfd42b5926c4703a5d3d4b10cdb3459a1c3b85919e4d06969015",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "KxZAjpXaEDoiW1Y0ihUtYeY8OlwWlxAflnVH-0LR0JxikZ2QKYl3yxJSFfBucMF5iolU1qnphHUAmifbEhK-DA"
+        },
+        "team": "tm_test",
+        "type": "task.created"
+      },
+      "expected_reason": "actor kind system not allowed for task.created",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "system_cannot_create_task"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600005,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [],
+          "reason": "Two heads",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:c18108b8377f74a180712ddf22646b995e04dd759dcb6cc1d5efae2ab10118f2",
+        "parents": [
+          "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+          "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "JjXxONMcMfzXToQHiu3dnJllQF5qzloKvU6K4uztS-xAxF_KJ_oVqGVPFU9LqZ3bbZxmvu24qS03bF7h3dqcCg"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "parents must be sorted and distinct",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+        "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+        "sha256:6251f3b504869e78473fa21c8ec3169ce0154098ee7a0887a405bbd448b9f9f0"
+      ],
+      "name": "parents_not_sorted"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ghost"
+        },
+        "data": {
+          "anchors": [],
+          "reason": "Unknown key",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:8fab49f9b5771bcee42858cc51f8c91b1aaaa559fb7e2d3cfb46791bb745d2be",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ghost",
+          "scheme": "ed25519",
+          "value": "90gQk4KYIODfHJrwQVB6LIyrhgWeXJHuKJKmT2TzXiUlp-ydRsPVMrSusZ0TxT5yFYjulSPutLe-YaahFvioDQ"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "unknown key",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "unknown_key"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ghost"
+        },
+        "data": {
+          "anchors": [],
+          "reason": "Unknown key",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:8fab49f9b5771bcee42858cc51f8c91b1aaaa559fb7e2d3cfb46791bb745d2be",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ghost",
+          "scheme": "ed25519",
+          "value": "90gQk4KYIODfHJrwQVB6LIyrhgWeXJHuKJKmT2TzXiUlp-ydRsPVMrSusZ0TxT5yFYjulSPutLe-YaahFvioDQ"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "waiting for parents",
+      "expected_status": "pending",
+      "known": [],
+      "name": "missing_parent_unknown_key_pending"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_laptop"
+        },
+        "data": {
+          "anchors": [],
+          "reason": "Key of a concurrent registration",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6837297f808fe16ebfc75a27c5f438e025b388e62a2349781352129c2774b723",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_laptop",
+          "scheme": "ed25519",
+          "value": "evQRATKLgBJfkWLGJSijZ1EmRWFgMVFSKIeWBKFHNOarqq10m_0h9-sVie8VKEaXLzGtJy88Ujc-ZTKyyOHsDw"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "unknown key",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+        "sha256:aee0a74b4623d6989f70fd145d64a96ca82c9302341345128bf0679126c54fe0"
+      ],
+      "name": "key_registered_concurrently"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600001,
+          "node": "n_luis_laptop"
+        },
+        "data": {
+          "anchors": [],
+          "reason": "Key registered by a parent",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:580526b220b92fba5661781f020b9d6b28ff949c9cd11dcf87ebd06464a2d697",
+        "parents": [
+          "sha256:aee0a74b4623d6989f70fd145d64a96ca82c9302341345128bf0679126c54fe0"
+        ],
+        "signature": {
+          "key": "k_luis_laptop",
+          "scheme": "ed25519",
+          "value": "7q_1EK17-2diFzeCXKbe_4Iuan3WBvw8E65Zg2QLKhBcb9PRJYz_RmgK4UEe-mHsxSvu-5ij4ppEteRrOhkbAQ"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7",
+        "sha256:aee0a74b4623d6989f70fd145d64a96ca82c9302341345128bf0679126c54fe0"
+      ],
+      "name": "key_registered_in_history"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [],
+          "result": "accepted",
+          "session": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:f8d2fed6ed4f24724a3fe69cea143a55a0d7f4f2a6e56fe9640fdc8b083a009c",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac_x25519",
+          "scheme": "ed25519",
+          "value": "zDtmq52vlCXFo5LrXyl2d7dEMnnrwMPy1Vjw9hgT8O1kfyMEypOC4AkhorIUGKt3jx9VtnwfsI1FmEWGdxgdBg"
+        },
+        "team": "tm_test",
+        "type": "attempt.recorded"
+      },
+      "expected_reason": "key class encryption cannot sign agent events",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "encryption_key_cannot_sign"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "origin": "https://app.agatha.example/sign"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:e6c10e5ba4a840a03d5421f3c8d695b268085b0ecfd196025bb6ae5babed13f3",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYkQ0eTdNQlBPQjVEUGpzMWZRWlpfMUNiemhwcjhrNlEwMi0wREJ2MFQyUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQD_lG6liRsxER0wVo3tLcdNOj4qClDsJGoaLXUEibE-GgIgHHdVPBX49Yf1wCbrCpCYVqMttJpBuYMJSJMwzQPTYyU"
+        },
+        "team": "tm_test",
+        "type": "team.origin_added"
+      },
+      "expected_reason": "data invalid: origin: must be http:// or https://, a lowercase host and an optional port",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "origin_with_path"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "origin": "https://App.agatha.example"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:c5e532a047191ee86830ffed2666a8e8961041eae0488db21e8b286ffd6b4223",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVFhLY204djVmRzFNb0tPNllYRFY5MFhrMlVrZ3AzcFRldVRWZHl4UkxLbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQCQqgF5NdNcjzw2eaR6bPUPdgYDfnFuvrq6fCKCcRfq0gIhALug5iYOjSjdYn8rr_WRheh0emETphgUvFng-TY2xP0_"
+        },
+        "team": "tm_test",
+        "type": "team.origin_added"
+      },
+      "expected_reason": "data invalid: origin: must be http:// or https://, a lowercase host and an optional port",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "origin_with_uppercase_host"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "rp_id": "https://agatha.example"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:0407bce9f58e542b7845c14f784fb0865a540c4d490a726bcff0366d1c4d51b8",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid1BOdUZMb1ZWQzdsV2Y3QmVWMUh2SEtZRzdLWkJObmdrSnZUTDF6aEpxRSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQDMC8YFTdaUoFfArEmoX_Xiz2KrxTYEPaKXfdar2xT2TAIgKQgHifvQ_ywz-TyfCGNjJfJSMxbFZhvNne3ysHMGzsQ"
+        },
+        "team": "tm_test",
+        "type": "team.rp_id_added"
+      },
+      "expected_reason": "data invalid: rp_id: must be a lowercase domain name with at least two labels, no scheme or port",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "rp_id_with_scheme"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "rp_id": "agatha.example:443"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:dc17942171ce84ac66b16bd7a1fe2344f4e796c118366bd5d2f96f0fd884ec9d",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiS1BDVzd4eXRsODNxMU00NFh5YThwZVduN0IwLU5EUi16cDdvdG93bVQ4NCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIE--xNe1WgOBIAlchZ88AHR2j-_Y-RafIU-JMvhgYYahAiEAyC-Ow3G9RWkZlLZtOVS6ylvi7Egs9bWmhCNQCmIZfQ4"
+        },
+        "team": "tm_test",
+        "type": "team.rp_id_added"
+      },
+      "expected_reason": "data invalid: rp_id: must be a lowercase domain name with at least two labels, no scheme or port",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "rp_id_with_port"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "rp_id": "Agatha.example"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:1aeeec6a5a049da46de9ed533f9aa5e02e1f8a06763ed6fda61dc8cde95a8099",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZkhYVHJaejNQcy14N3dZQzh4X240NUxUbzFQRzRiXzZxOWx2TmFwb0daMCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIApWUqqeNK8Zp3KwY9rLQYSMg_u67Usat_8dzCXU26rnAiEA00aZuwe-EoXEQs9jGQsCJNl4VDHoWFg9pgcjTLfKc5c"
+        },
+        "team": "tm_test",
+        "type": "team.rp_id_added"
+      },
+      "expected_reason": "data invalid: rp_id: must be a lowercase domain name with at least two labels, no scheme or port",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "rp_id_uppercase"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "rp_id": "localhost"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:2be72d2ee26a6c73a0be7774ffa22f74dd05b241be0a6613263b416368f144bb",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiXzc1TkJvUVNlOVFfalpkZlZfS2E1NWFKZ0xsOTJNTnhySXduLVdXOVpMSSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQDcWCIFLuEPxdZw2qhK7ivi52RLhOQIR7tQ1sdS5kYp_AIgQR95BnvAacy_1cwefYMlgNpOm5Y09HgNMT6xmk_DwDE"
+        },
+        "team": "tm_test",
+        "type": "team.rp_id_added"
+      },
+      "expected_reason": "data invalid: rp_id: must be a lowercase domain name with at least two labels, no scheme or port",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "rp_id_single_label"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "initial_key": {
+            "key": "k_luis_passkey",
+            "public_key": "AAAA"
+          },
+          "name": "Acme",
+          "webauthn_origins": [
+            "http://localhost:7340"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:147f9322ad92b9b140a6925f8dc0f697f6458ef27c4e72c77a1a78a575410a3a",
+        "parents": [],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMFhSQy1ZNlplVVhyNGdpdlhSY19lZGJaTnpvLVFLRnNWWE8xYXBBckQ2byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIGmo9lk5i1ZGQrbbCAtJj-PqrsI0vfqfA7hndRyH3xlYAiEAwRTT9AMqjN4-Ko88YujbLkQAXRhfCb68SyIyf8fW9fU"
+        },
+        "team": "tm_test",
+        "type": "organization.created"
+      },
+      "expected_reason": "envelope invalid: team: must be org_ followed by lowercase letters, digits, _ or -",
+      "expected_status": "invalid",
+      "known": [],
+      "name": "organization_created_in_a_team_id"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "organization": "Acme",
+          "project_event": "sha256:4444444444444444444444444444444444444444444444444444444444444444"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:3e1b8f8c8fc69c65e6f80ae7b0ce67874e84977d69c696134169cfef7781919c",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiekpiU0xsWjNvU2xsUXZVNDYyR09XTzF4Z1pTSkY3Ui1pcGNjWlQyMTZvcyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQDaZIdq5YlarwOuzQnSPIR0y7aLz7gI7WT3vf2Gl3XxpQIhAMEKo0KaocGGjd0UHz5oktMDZqJ4XbEhhfNwqMlxQQZs"
+        },
+        "team": "tm_test",
+        "type": "team.organization_set"
+      },
+      "expected_reason": "data invalid: organization: must be org_ followed by lowercase letters, digits, _ or -",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "organization_set_malformed_organization"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "organization": "org_acme",
+          "project_event": "project 1"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6e32350503b8b3c8644e33fb655c5bb101cbdfff21c5bc3b6f83911816df9a4e",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWVhCU3cwTUxoOTVWSE9wUG5CTHFEMVlPcmlMMDdKTUVTOU56R3dDSlBuOCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCIEIkDgcC4eN0cS_ZwGCb9aYMKKnj1u6Mg6hKlEHH1hNSAiA7C3xx0jOvFHkM3dH7bttjbOlLlCcp7oqr7yRmDvelHA"
+        },
+        "team": "tm_test",
+        "type": "team.organization_set"
+      },
+      "expected_reason": "data invalid: project_event: must be an event id",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "organization_set_project_event_not_an_id"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "log": "payments-log",
+          "name": "Payments",
+          "project": "tm_payments",
+          "repos": [
+            "github.com/org/web",
+            "github.com/org/api"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:664e53fed41305fc76bbfdf32c3275de9a9f556f5c1d2eec97b9cd7b2ef8f600",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiRXBrRjVCQkIyeUdqQVQ3Nng3MmdmeE1GOWVqRkZmSkk1TFdhcl9KX3h1VSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIEM-TpIj1Rl-HGMH_4IYf1iQi8fR1jPYaYwV4pJPwWl_AiEA11QCQb2nq2ZH4hb_uE5wCCxurKJDEGqBaf6Rrv3D6rQ"
+        },
+        "team": "tm_test",
+        "type": "project.created"
+      },
+      "expected_reason": "data invalid: repos: must be sorted and without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "project_repos_not_sorted"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "log": "payments-log",
+          "name": "Payments",
+          "project": "tm_payments",
+          "repos": []
+        },
+        "format": "agatha/v0",
+        "id": "sha256:1120293c41809ab0f837f379be8f808f2483bf67cdd71f461c993e75506aebf7",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWGZsRFlSUG05MUJKSHVJS0VGcGl0emVfTTJUaS11azhZNTV2STFZZll1MCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQDOQKTBCDRC0YH0-tJ1Ta_g-MJPfDh4LJ6K1uUrczcm2QIhANvCKICVfmfdVz5peBdjr3zItU4Y748NvbMeEkosBxhj"
+        },
+        "team": "tm_test",
+        "type": "project.created"
+      },
+      "expected_reason": "data invalid: repos: must be a non-empty list of repos",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "project_without_repos"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "name": "Ana",
+          "person": "p_ana",
+          "replicates": {
+            "event": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+            "organization": "org_acme",
+            "project": "tm_payments"
+          }
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6f9bcc67981f9bf1eaa3e2401af76bdb840f99e9108a200f4f7cdbb07f5b0593",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiNThWdGYyLTU5aC05eXNzREI5Vm9iT08yZU50dDQyb1RsX1pCWF9IcWVISSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCIGdCcOIbYRqMgzX4lVEJJhXDXZh3EfWZHEkFmbgRyfZqAiBcqGmUIeQJK87Rr_PzjLSiVfFICdX2ZZ7cAkATU9vwaA"
+        },
+        "team": "tm_test",
+        "type": "person.added"
+      },
+      "expected_reason": "data invalid: replicates: must be an object with exactly organization and event",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "replica_with_another_field"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600001,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "person": "p_ana",
+          "replicates": {
+            "event": "sha256:abc",
+            "organization": "org_acme"
+          },
+          "role": "dev",
+          "scope": "team"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:028b989d8fab66a12416215a282e11b293ecc0a206fa4dbfb17923a595df8b88",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSWFZYmJuOWVpdVNncTE2MmZ1UWlKV3AwWU45RDl1REp1UUlXalBHMXVYUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIFPV6cbFTZcjAOs3dp2xko5tctjFfT3AQ3ax8SEzwz63AiEA0JsqBepY6if924KxXsAVrJGp-L8F_Kfdp6hMjhMr70Y"
+        },
+        "team": "tm_test",
+        "type": "role.granted"
+      },
+      "expected_reason": "data invalid: replicates: event must be an event id",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "replica_of_a_malformed_event_id"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "from": "core/**",
+            "kind": "must_not_depend",
+            "to": "node/**"
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6c9abf86301193a8fe4ee96d9d4aec4443cbde3ff83bf8212e9fd0f1aec55e51",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "VMRdjSHHb2wRanFkYPzS1JpX2HNoROxO4aQMpxNKuCMz_4iItqsUIuR73v4Y3HfrEJC1JrBn59WlZoXgw-KqDw"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_rule"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "kind": "coverage",
+            "minimum": "80%"
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:66722ae6c764258cde34840a95ef3e07f276541663d7947d21050bfc15358735",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "i6s7oFdOvDneBj0JZQruCPDMUTodRutHlyiLbub3t0HTHUHNm90F4MQf6fL4lHtj-a8XeN1PENwiVU6FpJNBDg"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_unknown_rule_kind"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            {
+              "id": "strict",
+              "rule": {
+                "from": "core/**",
+                "kind": "must_not_depend",
+                "to": "node/**"
+              },
+              "title": "Core never imports the node"
+            },
+            {
+              "id": "layers",
+              "rule": {
+                "kind": "layers",
+                "order": [
+                  "web/**",
+                  "node/**",
+                  "core/**"
+                ]
+              },
+              "title": "Layers"
+            },
+            {
+              "id": "none",
+              "title": "No rule"
+            }
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6af354237c5f6c337973fbd67a4f205a3862d6460e5556d86b4fcacc42b007a3",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "Ggnp6QIbgqhewmE1cN6_7oRtxnCht-mGYmM1I7lClvZvyaSD5oW0l7OZ4CMfD97GfdAw3xWiQ4BfKAx-TizdDw"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_rules_on_alternatives"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "from": "core/**",
+            "kind": "must_not_depend"
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:a21e92e6acda7fa948de95f70b8ec98848a2bb33490f3076dea8e955f870c846",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "BVSdZtIgC0ncjaVO48xV0tl4lHJZFpz3XmI26UiIRiTw_LemXFws3rxOYTOBmCM5ZumV-Jo8WMNNlqJC8Pg7Cw"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "data invalid: rule: to is missing",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_malformed_rule"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "kind": "threshold",
+            "metric": "error",
+            "op": "=<",
+            "source": "semgrep",
+            "value": 0
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:7062e236f81833bfbe3fe42657a824c1f23f79c89d33dc24e7c87f0a29f443b7",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "xAEetyHD4ISjXCrjMoMP0O1C1d7w7lPfH6U_v2adOmfekXKU5Vi4NvefFQIoJLuGvDwVzBEKRiTZLuFW2qtDCg"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "data invalid: rule: op must be one of <, <=, ==, !=, >=, >",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_malformed_threshold"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "allow",
+            {
+              "id": "layers",
+              "rule": {
+                "kind": "layers",
+                "order": []
+              },
+              "title": "Layers"
+            }
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:1e1bff48c910faf1a934486813fad742fd72101244b5078eda57a2a6fa06452d",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "2hq_Y3Bqb5Hyd56JpF_Fk7J4XPBboZ33STEN3qpvEm3JgqokOIUG_RUy_T_d6T6ffwrFvUB7_18RXYEKtYigCQ"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "data invalid: alternatives.1.rule: order must be a non-empty list of non-empty strings",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "alternative_with_malformed_rule"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "allow",
+            {
+              "id": "layers",
+              "rule": {
+                "kind": "layers",
+                "order": [
+                  "web/**",
+                  "node/**",
+                  "core/**"
+                ]
+              },
+              "title": "Layers"
+            }
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "from": "core/**",
+            "kind": "must_not_depend",
+            "to": "node/**"
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:9fcc90eaf03dc7443250790686a2fd0fbd5b1cdeb31e5a535688706329a5ef0d",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "sll01j4ror-ARrNKR8UJrL8CPC2qz1xr5VhTyh1vE-TofwfGym8rFyficjqrFywDGkRfcqhSa4sTFVpDkxXqCA"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "data invalid: alternatives.1.rule: not with data.rule, the rule of every alternative",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_both_rule_forms"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "Revert the merge after its point"
+          ],
+          "anchors": [
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            }
+          ],
+          "recommended": 0,
+          "returns_to": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+          "scope": "team",
+          "subject": "Return to the database decision"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:27cd66ac51d9763653206bc877afc875498ca0443cf59d91cb01c6a50e4dd34e",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "G8rUC0vDmnplYkgeS0AHLv2pTn9H_aD4CldPK3SuXMtKGWzAb7upHid7LazP3cIv_bqgAfpGY--cTCYQJFjEBw"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_returning_to_a_decision"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "Revert the merge after its point"
+          ],
+          "anchors": [
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            }
+          ],
+          "recommended": 0,
+          "returns_to": "sha256:3333",
+          "scope": "team",
+          "subject": "Return to the database decision"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:c746357d6b75794616cb0eaf098a208cce281683ffc32cff030839a739ba07f3",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "1e_v9WIiolOtmmWY2FoA9-0E_w5-R7dcVwkofzgBlyb-O-17Ed9OvuUxFs27TQ174HuRLF29_YE1EAS5yb8jCQ"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "data invalid: returns_to: must be an event id",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_returning_to_a_malformed_id"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "evidence_kind": "ci",
+            "kind": "requires_evidence",
+            "result": "success",
+            "workflow": "CI"
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:9dcc89a99c4615816f563cc3098d6a585c988e3fc59e2cb3e79c031176a944c7",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "NbE9yc4SAJ9vlKYsOjGpsF5xHdEUllqRUfcGBI_wHKRGbCUsHeBiqW91I__4RALbOgcVdVxXsne8GyY5XzPvDw"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_workflow_rule"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "evidence_kind": "ci",
+            "kind": "requires_evidence",
+            "result": "success",
+            "workflow": ""
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:d62734c3393e78a012af88fa278803a0285fe2207c01735911e1fe9b73d7bc2e",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "2Rt2fJdH0Fh3xazHH_0zWmkDUsRHEuy-6A3RBgn7miwgH0Y45HVc_IYY4gMs3BR_p8LINsjQCtdZsn18806HDg"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "data invalid: rule: workflow must be a non-empty string",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_malformed_workflow"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "alternatives": [
+            "enforce",
+            "allow"
+          ],
+          "anchors": [],
+          "recommended": 0,
+          "rule": {
+            "kind": "threshold",
+            "metric": "new.error",
+            "op": "==",
+            "source": "semgrep",
+            "value": 0
+          },
+          "scope": "team",
+          "subject": "Core stays independent of the node"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:8ae4b395cbc05f8163586f7610bfa52d820e7c5361ce81973b2dbe28fa97cf52",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "ZoSMvyZDjx5jqFFJEyTYflsEmyOD2s0oHG6CsfbwdEuBbVx5218XEhrznDMIN7nhYepkdOTtkPHWN2ALqUgtCg"
+        },
+        "team": "tm_test",
+        "type": "decision.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "decision_with_new_errors_threshold"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [
+            {
+              "commit": "cccccccccccccccccccccccccccccccccccccccc",
+              "kind": "file",
+              "line": 16,
+              "path": "app/handlers.py",
+              "repo": "github.com/org/api"
+            },
+            {
+              "commit": "cccccccccccccccccccccccccccccccccccccccc",
+              "kind": "symbol",
+              "line": 3,
+              "repo": "github.com/org/api",
+              "symbol": "scip-python python api 1.0 app/handlers/run()."
+            }
+          ],
+          "reason": "Shell call in a handler",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:8d2f284344dcd19350949f8aed6c1896b851796ce3467e65da02c680ddb30a6d",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "WTVTeZp-sQRoINOWD-5pMqYAJCI4uBmx2bEEUQ_WCHPVCFRgWX99wQfSn37LTGFOUutAlD7SH2aCPb0wN4n2Bg"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "anchors_with_lines"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [
+            {
+              "commit": "cccccccccccccccccccccccccccccccccccccccc",
+              "kind": "file",
+              "line": 0,
+              "path": "app/handlers.py",
+              "repo": "github.com/org/api"
+            }
+          ],
+          "reason": "Shell call in a handler",
+          "severity": 1
+        },
+        "format": "agatha/v0",
+        "id": "sha256:8c5d7d88998af58a91766a86de405f3fba4b8f48617513c5fa29edb82ed03be9",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "8FTqI98HzEJ622iN2IjrsX_i9fuqTnmY8X0SFKAH7k-pxRd6VYPJWbCEFvlpBAriLYp4sR-Mu35sPuhX5YJkBg"
+        },
+        "team": "tm_test",
+        "type": "signal.raised"
+      },
+      "expected_reason": "data invalid: anchors.0: line must be an integer of at least 1",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "file_anchor_with_line_zero"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "kind": "review",
+          "refs": [
+            {
+              "commit": "cccccccccccccccccccccccccccccccccccccccc",
+              "kind": "file",
+              "path": "app/handlers.py",
+              "repo": "github.com/org/api"
+            },
+            {
+              "commit": "cccccccccccccccccccccccccccccccccccccccc",
+              "kind": "symbol",
+              "line": 0,
+              "repo": "github.com/org/api",
+              "symbol": "scip-python python api 1.0 app/handlers/run()."
+            }
+          ],
+          "result": "changes requested"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:011d6091172814b361dd312257f6816e9828ff54473159f2927374f5612d8ad9",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "P5uDAumZwSjQxXrq4qTTwYIyTHgd6pKWHnmZpPi7ldhPNJxaolR-d5V3dRRTYbjmGb7vTMe6VUZ5eHFxf5S9Cg"
+        },
+        "team": "tm_test",
+        "type": "evidence.recorded"
+      },
+      "expected_reason": "data invalid: refs.1: line must be an integer of at least 1",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "evidence_ref_with_line_zero"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            }
+          ],
+          "kind": "pr_merged",
+          "merge_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "merged_at": "2026-10-26T10:04:00Z",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:165d7b96470fe43f463d2a0f2c55e05fee2000eae5bb7bac262f4a419162ff27",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "6nv6pzU7QwiuVPIwpQAguZfFusfPUAUDKhV8UY2r_sNgrqJzHJ4DHF8_cg2qDBqj4_747Lj9DI7Nkehbd1QJAg"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "merge_with_merged_at"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            }
+          ],
+          "kind": "pr_merged",
+          "merge_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "merged_at": "2026-10-26T10:04:00+00:00",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:e6cfb6cb37c75e6a9b5836b95d1a771f1eb9adfa149cc9f51bb6ec5f3b27f65b",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "jD1R0yQybXFBHC3YnRFupMDeMQikdif5v-Y58z0q8DuQ4VsQV1x34YAYhHUndM-3v-GyuN2uSQyOXws2Xb5rDg"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "data invalid: merged_at: must be a UTC time YYYY-MM-DDTHH:MM:SSZ",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "merge_with_merged_at_of_another_form"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            }
+          ],
+          "kind": "pr_merged",
+          "merge_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "merged_at": "2026-02-29T10:04:00Z",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:0c0efd0d57d207cfcd96196e37fb36a9febff4fa4603fbff2066849a2a969eaa",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "x7bFmOUbyk6I1HU9d0okpVm-P0xhzjE_FheMBj1JLDgPO-8b_ywo3vmLlpMYU7NkPbOo10KXzX5IY-LyTsKVAg"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "data invalid: merged_at: must be a UTC time YYYY-MM-DDTHH:MM:SSZ",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "merge_with_impossible_merged_at"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            },
+            {
+              "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "kind": "file",
+              "path": "app/a.py",
+              "repo": "github.com/org/api"
+            },
+            {
+              "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "kind": "file",
+              "path": "app/b.py",
+              "repo": "github.com/org/api"
+            }
+          ],
+          "changed_files": 3,
+          "kind": "pr_merged",
+          "merge_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:039a07db7c18c6d09531c5b4e5417914089732b1333f24ce9ffa897c6396756c",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "OUU-48V0FtjhmFCtLpZHaiFhyRX2xn7Srh5E_cg16XVOgtpTASiayWF40FYMkmyCT8G1ii1A5W0TrOd12iYRDA"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "merge_with_changed_files"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            },
+            {
+              "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "kind": "file",
+              "path": "app/a.py",
+              "repo": "github.com/org/api"
+            },
+            {
+              "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "kind": "file",
+              "path": "app/b.py",
+              "repo": "github.com/org/api"
+            }
+          ],
+          "changed_files": -1,
+          "kind": "pr_merged",
+          "merge_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:dad9f26279408006bcb7f7439fc24fcd207ade0986a164770526bea193948217",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "TJidUfxlOuSWL90PklEw3YVxXbPX_5wtNHGc5lNRzolm_Z6F4lbQyNzSlBb6dYQr2oiOMieXLQosikM19m0iBQ"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "data invalid: changed_files: must be an integer of at least 0",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "merge_with_negative_changed_files"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            },
+            {
+              "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "kind": "file",
+              "path": "app/a.py",
+              "repo": "github.com/org/api"
+            },
+            {
+              "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "kind": "file",
+              "path": "app/b.py",
+              "repo": "github.com/org/api"
+            }
+          ],
+          "changed_files": "2",
+          "kind": "pr_merged",
+          "merge_commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "ref": 482,
+          "repo": "github.com/org/api"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:ac74d8c800b2c5fd3bc70cbeb48dd7dc680bcf457a3defd106801ebc850dae14",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "88GrCYDKt5KxdGkqJjZtfs3-nGQJDNtuHznKKMBDOSWo-BtE8YfpxvaoU6kQZhaJuWxx-yjKuhF2rV8nhx7jCQ"
+        },
+        "team": "tm_test",
+        "type": "delivery.observed"
+      },
+      "expected_reason": "data invalid: changed_files: must be an integer of at least 0",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "merge_with_changed_files_not_an_integer"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "kind": "review",
+          "ref": "482/80",
+          "refs": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            }
+          ],
+          "repo": "github.com/org/api",
+          "result": "approved",
+          "reviewer": "octocat"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:4b422cf30657881649952bd6dfb5211a721ad88403a6f08d1fdb0f6d234d47e0",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "MEJ2bGJvfco5nNYOB9JpcGpO4kgSqImrw5kQesI3WqLreWR_o9K1Qi9BVKo96QzwI8P3MSrRNwFI4qcYyzDRDA"
+        },
+        "team": "tm_test",
+        "type": "evidence.recorded"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "review_with_reviewer"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "github"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "kind": "review",
+          "ref": "482/80",
+          "refs": [
+            {
+              "kind": "pr",
+              "number": 482,
+              "repo": "github.com/org/api"
+            },
+            {
+              "kind": "commit",
+              "repo": "github.com/org/api",
+              "sha": "dddddddddddddddddddddddddddddddddddddddd"
+            }
+          ],
+          "repo": "github.com/org/api",
+          "result": "approved",
+          "reviewer": ""
+        },
+        "format": "agatha/v0",
+        "id": "sha256:de9ba69394a68fe2b578159ec85021068263c41539ee43402055f2813af2f88d",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "d1XWygEFPCbq0KkZHZQZyJXsa2J2IJ8frHdD4up9WOhaMLpLKt-JMPAeeyugqaTKsNcChz69WMI7dDSLMAetDA"
+        },
+        "team": "tm_test",
+        "type": "evidence.recorded"
+      },
+      "expected_reason": "data invalid: reviewer: must be a non-empty string",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "review_with_empty_reviewer"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "shortcut"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "implements": [
+            "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+            "sha256:4444444444444444444444444444444444444444444444444444444444444444"
+          ],
+          "initiative": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "title": "Retry failed charges"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:293da9c09f14c8a6d1b5be6c05f6f9f65c4b6a54860ffef0488af23ccd6e3b36",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "geoj4ywaN9DFDolAcElURo6Z7VTlU6Q8V0aNRnIXorHzQs9btbzGm3xFBs2EbyK7Jat8iQ51hf9cxQajGwzyBA"
+        },
+        "team": "tm_test",
+        "type": "task.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "system_task_proposal"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "implements": [
+            "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+            "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+          ],
+          "initiative": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "title": "Retry failed charges"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:7d629907108d1afd5e20aa86db92d28b5de068f53081cc8de2f138d223e6d703",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "OZ7-mOirzVrJA6YoyEv8Ml1IoZi3RDs0dnCNsjy5g8BgYw7h7QW4bxjXAjDJ1g1Wj6IJPH31F6UEXS4mot5SCQ"
+        },
+        "team": "tm_test",
+        "type": "task.proposed"
+      },
+      "expected_reason": "data invalid: implements: must be sorted and without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "task_proposal_implements_not_sorted"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "shortcut"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "changes": {
+            "title": "Retry charges"
+          },
+          "task": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:040df558f9eefe2ca166fd76df30f8a96084168e63bbe207a2924ae0e581d9c4",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "r0XmCutc5vUnhFYbkax_vDjaEMT9PI8rAi9CkbRhoXCQUHpiz0qgIvn5_4WdaHSfAKMR_z__xdT6aSVLqVPxAA"
+        },
+        "team": "tm_test",
+        "type": "task.updated"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "task_updated_by_system"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "shortcut"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "changes": {},
+          "task": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:88df8b6ed5a23b061508ac5af2a51efb9eee710be415a83ef7b7530c3e071323",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "YTBwTC9BMriq5sA3q6Z_gzcn5bvfVlQqYGerlrEig7IJnfxQLNNfT0_zjpfaMWJyonNdYIs3VUMERyUQAWi-BA"
+        },
+        "team": "tm_test",
+        "type": "task.updated"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "task_updated_brief_only"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "shortcut"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "changes": {
+            "priority": 1
+          },
+          "task": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:4ed699dc2160ce547b7bf2f99db9244523b0dc7557c4a03b6f028fce83e40635",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "RVT2RcfYOnm0aOXwDdLyn2k4Xby4Wtur_I74EhnTBMLDBtzMwFXRmI7VPKyGllLubmEsXCx4vVYU6wuApr02DA"
+        },
+        "team": "tm_test",
+        "type": "task.updated"
+      },
+      "expected_reason": "data invalid: changes: unknown field priority",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "task_updated_unknown_change"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "shortcut"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "changes": {
+            "title": ""
+          },
+          "task": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:21741665c5e46c253e7850051202910534d376b6c17430228fac3a245b058ec6",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "tMyU33AnVlGktHhMjfE4KUyISvlIAUsiB8sXru5FU-oidC_McxE0sjFLHnXos26yoNGZIQwuilzqlktUYBXNAA"
+        },
+        "team": "tm_test",
+        "type": "task.updated"
+      },
+      "expected_reason": "data invalid: changes: title must be a non-empty string",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "task_updated_empty_title"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "shortcut"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "changes": {
+            "implements": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+          },
+          "task": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:5be90b754e499af363c34c9bbc5b2738a6389adcb65b81ca1b875ff669bbee04",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "8npwZuS-Ps7n_wg7zu9YXMR_zBjwnJOsYYHnnE5Wrl_f885ZLLAlxGkAUpeNBgAqVAsBNZOW9cVNOp6gyAu_Cw"
+        },
+        "team": "tm_test",
+        "type": "task.updated"
+      },
+      "expected_reason": "data invalid: changes: implements must be a list of event ids",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "task_updated_implements_not_a_list"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "anchors": [
+            {
+              "id": 123,
+              "kind": "tracker",
+              "system": "shortcut",
+              "type": "story"
+            }
+          ],
+          "changes": {},
+          "task": "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:fbad2cf2ff890a94408bf6fb882442f7dcec5452d08c38ac662bd446e275f015",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "R5AXgSdDytGBjt0l7NqrsYL9I8iM5uYKiFjKC5yL7ctiIK9Ct-w3SYrKHZpo8ZG3Sgt84-W0Mwlhic4EuUAMBw"
+        },
+        "team": "tm_test",
+        "type": "task.updated"
+      },
+      "expected_reason": "actor kind agent not allowed for task.updated",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "agent_cannot_update_task"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "agatha"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "basis": {
+            "algorithm": "queue/1",
+            "events": [
+              "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+            ]
+          },
+          "person": "p_ana",
+          "tasks": [
+            "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:06b7c0e0779298906e4f05572ea0197e44cdb9d084a65f1ac8ac377162f181f2",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "3HG1RV1boG8GdQYhiGX7vvRnMEXqi53ZjbLOFJmE2UST4YY_I307LTJKG_jIKOBYOwTefiORgwzRGhsqbYmRBw"
+        },
+        "team": "tm_test",
+        "type": "queue.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_proposal"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "agatha"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "basis": {
+            "algorithm": "queue/1",
+            "events": [
+              "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+            ]
+          },
+          "person": "p_ana",
+          "tasks": []
+        },
+        "format": "agatha/v0",
+        "id": "sha256:7b6cf628700b6a1f9c586c85d179da51a6c68e1bdcf115bff87315b580227d94",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "ck-gVzBbQaHkL0QzdiFCQbh4lICE_cntMr52Fs6isgbCI7yGTvE2FtRQxa41SHJQJWDwpq8c2O8e0OiKedZ3AA"
+        },
+        "team": "tm_test",
+        "type": "queue.proposed"
+      },
+      "expected_reason": "",
+      "expected_status": "valid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_proposal_without_tasks"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "agatha"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "basis": {
+            "algorithm": "queue/1",
+            "events": [
+              "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+            ]
+          },
+          "person": "p_ana",
+          "tasks": [
+            "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+            "sha256:5555555555555555555555555555555555555555555555555555555555555555"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:bfd4f48ed2e65748eed7e6df6b37a67c604b5c6624877f079899b3b3f54ba77d",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "JS2JWNARYBXojPmzN1giA7KKat9dNluNGoSyvyBU0_OZkeuszPXepnRA5wFAlraIdXx_8XPf2VephqGuIIbODA"
+        },
+        "team": "tm_test",
+        "type": "queue.proposed"
+      },
+      "expected_reason": "data invalid: tasks: must be without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_proposal_repeats_a_task"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "agatha"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "basis": {
+            "rule": "priority"
+          },
+          "person": "p_ana",
+          "tasks": [
+            "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:d61b8aaa93323dc42a07bea5a27f19cdf08c0452abf20dcf0f7fe121f6e0d4fb",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "xRIOauRcPBtwMbGzwIbM9lAikSzIBWSUsilloEy-bsUjZSu5j57QXDZx0k4f3u4aEiLzAn3XvJQOI3RxNXcADw"
+        },
+        "team": "tm_test",
+        "type": "queue.proposed"
+      },
+      "expected_reason": "data invalid: basis: algorithm must be a non-empty string",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_proposal_basis_without_algorithm"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "agatha"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "basis": {
+            "algorithm": "queue/1",
+            "events": []
+          },
+          "person": "p_ana",
+          "tasks": [
+            "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:3dc2f16cf865a750ff6befc0de3de15ed021d3ff0eff8bbafc498b3a155b2695",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "rqU88q2Fjo7Qgxlc4z-jYTx_E5CYURG4ZS9lhQ0tB3yo70O6vDbkEYZS2f5YwWDlf4-KOKJhQKsBJ7mI83ZvCw"
+        },
+        "team": "tm_test",
+        "type": "queue.proposed"
+      },
+      "expected_reason": "data invalid: basis: events must be a non-empty list of event ids",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_proposal_basis_without_events"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "system",
+          "node": "n_ci",
+          "source": "agatha"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_ci"
+        },
+        "data": {
+          "basis": {
+            "algorithm": "queue/1",
+            "events": [
+              "sha256:eb7fbc287353f7fdb46337e6346f2f5b493015504eab6e985839b14502a5254f",
+              "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+            ]
+          },
+          "person": "p_ana",
+          "tasks": [
+            "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:109ba64473c9ca3c8af6323aa9c2fb92e7c5bb29d5ccbee449acd9b0319e6703",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_ci",
+          "scheme": "ed25519",
+          "value": "5OtmnSCzdJ5mjlmukRnlvqKSDdN1uSkiO9tmHXw-tghQI5ZucFF5ncVuZUcsq39PMaSUUyJOkCtKhGmwym_dCg"
+        },
+        "team": "tm_test",
+        "type": "queue.proposed"
+      },
+      "expected_reason": "data invalid: basis: events must be sorted and without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_proposal_basis_not_sorted"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600002,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposal": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+          "tasks": [
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+            "sha256:6666666666666666666666666666666666666666666666666666666666666666"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:b483ae88d4194723b149fb92744802f7b5268c6c24349b4ba52b78d7cc1874c5",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVzFqWkF1ZFBqZlZKX0w4Q012QlNnNGJvd1dGZFp2NElxUkxOX0dQM0xSOCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIBjPelRON9rKU1xa_nzzsyvihV0Xz-7l3aCE-SLaj6U3AiEA8nG5PP4lKUvejEpB2xVDJ7dnm9FZcs8Ere7lWWcYqbM"
+        },
+        "team": "tm_test",
+        "type": "queue.confirmed"
+      },
+      "expected_reason": "data invalid: tasks: must be without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "queue_confirmation_repeats_a_task"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "agent",
+          "person": "p_luis",
+          "tool": "claude-code"
+        },
+        "clock": {
+          "c": 1,
+          "ms": 1792569600000,
+          "node": "n_luis_mac"
+        },
+        "data": {
+          "proposal": "sha256:7777777777777777777777777777777777777777777777777777777777777777"
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6f02f7527bf61b8445d21d02f8fcebd90d01541e55d5d91cde14e4ce80db1646",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "9SOWozFw-QKxaEA5fCUStUfQVFk_6VUdUm_1jaandXZF4A3dz_RNp2S5Eh6H3oxehq90OAkz0zer2Ckfy-JDAA"
+        },
+        "team": "tm_test",
+        "type": "proposal.dismissed"
+      },
+      "expected_reason": "actor kind agent not allowed for proposal.dismissed",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "agent_cannot_dismiss_proposal"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+            "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+            "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:223b7408d38e49b726bec405f61594b5b002134ff3fcb76bfe152cc975a09d46",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMS0ySEF1T2VmVmFyLVRvblRYUmJFaGNDUVcwelJtWkNpRDh0M3JLZy1idyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQDzEl-It4mIbQcKHKDH0_nlh4MgCIhupGwiqWsLjbCk3QIgYJjxWuVSbNo_snNJlFndqDNvdT6jyrKUcvgu2Ug35Kg"
+        },
+        "team": "tm_test",
+        "type": "dependency.confirmed"
+      },
+      "expected_reason": "waiting for parents",
+      "expected_status": "pending",
+      "known": [],
+      "name": "dependency_confirmation_of_a_list"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+            "sha256:9999999999999999999999999999999999999999999999999999999999999999"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:2733ee9bca6ca58f7d6f8bffa2b9d83d6cb83763d57612f7814ab18c07904771",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWUx0NFExTl9HYm93MmR3b0VUeVhkeDJ5bkRNYUtNOEx2NWItRE11amdMbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCIG7HN83W7WajHvo5vgnhruMmQf26liAZY2HQ0TIFa0MwAiASjMgQVitCNX_G3fZUWQVc9zdLNwWuSxqe3J-Ko0BdDw"
+        },
+        "team": "tm_test",
+        "type": "proposal.dismissed"
+      },
+      "expected_reason": "waiting for parents",
+      "expected_status": "pending",
+      "known": [],
+      "name": "dismissal_of_a_list"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:1a58d817c47c3cfad9381f0af40273a74eaf09a619e9151fa68926ea8265dc69",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZ0ozQ2JINGFKRkxhYUw4VmMxeTJ1dnBWRlE3a2VTelM4MVFodWNjLWh2ZyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIA9xZVvIPTMa335REGVtDE3mslpSFxasYGNd8JBt2cP7AiEAm6nMmMmKg8nvrB2uiU8p0CrP648ocGBAAwQtRPcoeAc"
+        },
+        "team": "tm_test",
+        "type": "dependency.confirmed"
+      },
+      "expected_reason": "data invalid: proposals: must be sorted and without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "proposal_list_not_sorted"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+            "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+            "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:6f55bdb4e47156cc38a12175b6b48621f78f7ae1c3c5a7e68f1f046b2aefbce9",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoib0FvM3JBNExxUnhNVnk3TjFveFRsYnI1STNkczBMazZ0Rkl1VE5uUGFzQSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQDysJnvCA4JDtVZ6Dd2PqH-l_qjR95N-QkRji5EObDocQIhAJHollN7t7yV7GvoO8PFC5lHtqglDmg6mI6YdrwNjzvr"
+        },
+        "team": "tm_test",
+        "type": "proposal.dismissed"
+      },
+      "expected_reason": "data invalid: proposals: must be sorted and without repeats",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "proposal_list_repeats_an_id"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:82b59732bfe4cd2a0afad3759f552c12cb3885d6c636c605445989afdf8126f7",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiOXJnaUNIYVNGMmVqQWJkZmdwX21tU3Q1a3FfRTRrTjVaQW42U2xrRGk4YyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQDIBR-vg7l7lXe0B_36n3JRjgGTBFFbxh8QD9gWZszsbQIhAJV9bs6V6KIxnbJlBTkX_yTaCq8fVKWLit0E6S3QmQQ_"
+        },
+        "team": "tm_test",
+        "type": "dependency.confirmed"
+      },
+      "expected_reason": "data invalid: proposals: must hold 2 to 256 event ids",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "proposal_list_of_one"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:0188d35bc9dd73d12a269928fb74500dcde07482cefe351abdf07e31ea9225c9",
+            "sha256:01f30456454fbc3f64a70f45d22c3763a153c1333e766fa4879d5a9356868e8a",
+            "sha256:021e24d4dcda6c214cd271e25cc6874359fa550d9def5f63a1575422b9cb68a8",
+            "sha256:03264d22f1f2bf2164157211ee65d732736a691c2bd2aa0987583c6004121e0b",
+            "sha256:0466f4e1d20cc2c581e94be9e147ca96fb75813af1c60acb603552149904b3ea",
+            "sha256:046fd717f4ee6a5dd6b02778a2e5d7f6f60ff8ac49470c0778b477c08e233653",
+            "sha256:0476106e47a43c6f7ad46a2ae739c787f83b2e0007e5af8d56017314844b15ba",
+            "sha256:059d058e2ba1624d14b1ae656de46f1615ea09075cdc00a61be7e0340f5c477a",
+            "sha256:05e4fc990309cf8c698f82ca278db0cfefc03ce6b1df1da28722ff3c7d981850",
+            "sha256:0848856ab12e0dd05c50fb325547a53ca7a79e61c153934d0c8807e100b83d12",
+            "sha256:084a894ac4899c955a4e2ee772bf68b2e3a49fa1905ce51d0f1e377a1d62cf65",
+            "sha256:097b171fced11a4f631f3e63678f8930c710bb831baeaa935196a53d48e7b76d",
+            "sha256:098588286c853984355bdf2a0f87d5fd6ed088f2a6cd8339eeb8241515f2723c",
+            "sha256:0a7a112ffed85f78f0afaf49be703fbfee28b3b3ffe572a0e18916bb53f224e5",
+            "sha256:0a988dafd84175b74bb5a0580074589f742dd5155bd4d50301578ea3860062c6",
+            "sha256:0bdfede95354c6202cb10dc11ae378fe99d9a83ef0214e9157dc2eadd327d802",
+            "sha256:0f2b8f015ab2e9e889a834973be974c280d62c2424e9eee1138559a09718ffee",
+            "sha256:11d0a8967009cbcdf468f09e5b09e73e7119b528c35a0e0b23f2ae052786b8fa",
+            "sha256:131539ed77c062e3f2c666a552a88bc1bb12ef9c90b1fe8d0c8c9a97dde06eeb",
+            "sha256:1321b03223d5311f5ac740ee3cc6db77263ac78c14b7dafa31a721ee18fde01d",
+            "sha256:1386c1e89cb123869c7c0e912fc06e2deae8283927bbb8e8cddbb751f3105157",
+            "sha256:1421344d4f9668bee9026cd2ddf2d1a52ba785895778c97e16760fcebcdb5049",
+            "sha256:1439fe9d38ed81b6e2ad7fa93de62e6d5dc804785cf1278d1d8d6b7b7a6de8ef",
+            "sha256:1479283bde201d52db525fdfb2eb3b2e3acab881555336d5959343b147f07fb9",
+            "sha256:16eb5f5e34f9cfeced06d642e21ef7c48891487d69da41b5b07fddd0a2d2990d",
+            "sha256:181f7a353f3ea08c6d35f2321cc1a46dd73f3e81e693a477ee1d4ccda3329e52",
+            "sha256:190b8700e3418b8480ef4845e861dff1a239521d995c63c2fd5d93f6d1187aec",
+            "sha256:197e7d94dd6de7734c788857f6c6e66a57aa1a9057b0efcce170e0525abac33c",
+            "sha256:1a55926b847182ccb103ca04e22f4f32efcee2b62052a77e48163e17fa112bf4",
+            "sha256:1b991dd26bf9e541d94533be07a1b6b6b6e4b612c98f785a5f1fefbfb3f0cd56",
+            "sha256:1bd51258d9bd941de5de04781c8ddfa0bbaea2951abcb2685fa5046792433f8d",
+            "sha256:1ca55068acad264d3191e057cc5b0e2e539ddc8271d5ee10518e93dc24a8248a",
+            "sha256:1dd42de9287c1b6a96c617376c0df6b8304485783ed0b4803f1aac0f119471a5",
+            "sha256:1ded45faa2c8e6ce40fec72f53f7c0b15c3865508164334e677b115c68815b5c",
+            "sha256:1e54fcd78bfd52c0b5775610d3a0703cf1b9985d573e678af2929333a40423b4",
+            "sha256:208615cc96662fa30866de750c2865e707192c320ca2e870465cb91491e98418",
+            "sha256:2140a20e862d1d41ac2eaa2e2427179e24af3dac1f0a130d8d40b7143a0daa52",
+            "sha256:21425da57c66c7f34b8ad6251726f1725e5aa441198c82d59a3818ea16f297d4",
+            "sha256:215ddd5567ca2590efd4ea109b4e56cbe591e2676fbf54a9262692c539166da6",
+            "sha256:2394b19674184005bbca7f293d8b41dcb48213aef5853d6fe5e710d45e0f9a29",
+            "sha256:23a02f4eb40ea5c0e9adcb0fbfb8eec9dfc85dc4daeb677f39296fea483b62d1",
+            "sha256:23bb6b0e3acae79fd776cc2a6e55aba3b8676231fe1e74014c73d27ddbb139d3",
+            "sha256:25f3f69f19380224dfcd54746ad09db877c36a382f01b492efc17e9222fadf5a",
+            "sha256:274bb0b8e5495f83256413b4ca289b61c6a79e65220c72a1bdebc474fee6d2e3",
+            "sha256:28625f7be5ef9bf930ca1a99cdc99892e060d129e64a3671d204b92dae84f706",
+            "sha256:2933461f2c8bf7c62c3479ff735b400e360141b7123be9b5724e0915867608e9",
+            "sha256:2ac775eae1a6ead6a8577b3424f81ac76b4e1cf36cb97f04c4718cc5c89cfb95",
+            "sha256:2b13192438512404c512151cd73230fa71aebd7a07e921ec36976b42b2423a8e",
+            "sha256:2bfd14f43d17fc7cea24e0917a8879b4b2f880b8baeec1b9d90fbaad655e71bd",
+            "sha256:2c051cdbb8e8d2603fbb2b58b45423553857f91aaabadc4b104ed0da6562d162",
+            "sha256:2f031b1a4bd8913de47611bc200bf9ba6e3ef1f7d0dce6818b824b7506ca39a8",
+            "sha256:2f4aa79050f577ac3c0ce1c7741074be260041c4b32a4e14b8a7b86a61534d20",
+            "sha256:2f87d4975412c5834fcd24ae39b6dfa4cfa823848ed31648de40592e924e2825",
+            "sha256:31ff47623b315c4595a7c342605dd5b6ccc09a7a6e5cc74560a20b1b0cb5dd76",
+            "sha256:357ac74d755923029513ebe2592c219c0cbab51d77f626eeb0b41663693bd4b4",
+            "sha256:363379742f80b51bdb9206579af7754911543079b9399cb3fc315fb199f476e8",
+            "sha256:36d49d75e1890ca1ae5490179f585eda0881d8163791368fcbde3ba2d2909875",
+            "sha256:37a2612482be82ffde108b19a0976120e65f17d6924db9c08e12bbb104a7e0eb",
+            "sha256:37a78680171a914cd5d1bc64bb75c8c33cff1816d8d6731910c14ee887e12284",
+            "sha256:38e447c7da99ccf2608efff48f3b552827b1056e10bb8cb888738b80ee69c732",
+            "sha256:38ef1d242abd4c4071e303ca65b5483313671715d7bfff4043ae3a46a40d4291",
+            "sha256:39e78fb5e5843ba8d9e900619957764d73fab3e39244bf0c8b2641527b9f0c25",
+            "sha256:3b107716f46f5d3ae86ee23cb2901db15e18a8f890b77099fa4e57d9c7fa3458",
+            "sha256:3b179292664d33c3e3deaaa8187c36d22dd6313df23515b51b35534a0b5d05ae",
+            "sha256:3d413d8f72d0a4849c2db90c6adb453d5f2290068499f11a9e3a163d5d92b7b7",
+            "sha256:3f16a27c32ca38d9fba317c2e9cbd64e2ef9e6298783fa9f32b0ee746acbfda5",
+            "sha256:3f39ec9d8aa7c48412f853938efb9baf2ecaf0d8e3d99bd78044572348a46bae",
+            "sha256:3ff6698e101869f36e088516c6c0ca6495c40c0abdae72f6e4d124610dace7b0",
+            "sha256:3ff99c74adf9f1603010656ab2bc4c3f50c2a66e34ef8fd7d9858efa83251aa9",
+            "sha256:409b0bdeb5bbd208e086dfee0df2eb76d55421ea8b809e26b84f9a510803891f",
+            "sha256:412b8919469c122e28c7c0253456ae6632b6b1d21b2e073a2d2d3fa3c9d510ef",
+            "sha256:421d9e12626941c0c3b209601547c33479a75b5a0a748885dc80a723fb40b78a",
+            "sha256:4292e73ddfa62ddc5c07652681a34e5993d1ca3db53128fbfcb2695fdda669ab",
+            "sha256:429d9bd0c655b21a287e64eedce3966c8519c037a1e176dc75aec8de692e2d86",
+            "sha256:42b340e3c6be757e6405d83b1a4f92959dfbdda85ce664b2479240ceb2ec850e",
+            "sha256:438213d5a75a61db12ec92b04323d2e316eb9b40b2827a67b889e34da0c8ef31",
+            "sha256:44b4fc9cdbb26b7952f5642c1afb73b6eb7533953aa9238cf69cc710ddb6509d",
+            "sha256:466ad17b0d8c761a024ab041cf8861caf97dbdfe6c102e193ecf784f85bd2ac1",
+            "sha256:46dc0448655b51f98a0c3e3d7652ee4fafe88f9616c1a99c53e733fcc07d64e3",
+            "sha256:47be4ac5a4037bf89b3e7681587afbf75c3d2ea6167953e8700d73adeaed5a3f",
+            "sha256:485d9cac9eef786bc0f0484036057e723b3b3a8c1f272865cbcf2c88f1f4aadf",
+            "sha256:494ee598bfd761306736aa2d7c8f85b4473700f3f3b94b866a4ccfe1b7ca42ef",
+            "sha256:4bfb331e6c511bd89154ead2d3470244faaa4becdd998ad0bf8ee75251920831",
+            "sha256:4cec039a6d16bc7ec1fd8c840924015ac8a71c1add1d5fb9029e6ee5b4efec2f",
+            "sha256:4e0730f238f81de137ff27d89ec3bcc3ebadf95107661387df82043c4ec25475",
+            "sha256:4e81c2ff8a22f729483713debb2bab9c2655637de168056601bc2bcf05532cba",
+            "sha256:5035df12ff41c21cfaa7e664fd3f3aa28b1c6f7492573bc3038b13ce45cc04bd",
+            "sha256:50f950367df518772cb5475dc5f2ec2072f978d7dc222ff61e120b689cb69415",
+            "sha256:5225483f3bc4c736e9acada2d913f9bfb0915c6c3bfb568c9f7724a5982a41b4",
+            "sha256:54efa2cc59eb9c04cc1d342d26b90739cdc1ee6e98a9691280956a79badb3c0b",
+            "sha256:553a8318cd4d560910471dbe3f872505345e98bb48dd528f5babb601b62802cd",
+            "sha256:55c7313153038e404883e62978ef6f060ed4fd95ab862e8dcddf004723a07012",
+            "sha256:5787c4d9d8a22db4f33498de941b2fe867d1c46ffbb529ff7a0f11264043ae12",
+            "sha256:584d3909673350d71d4db4e4df3378f2abb6b03804ea85f217c2f33084c031a6",
+            "sha256:59463b5b734b8fd57991beff973f24278cbf0a77b2d81edaeb9dd2b4fa0e1d2c",
+            "sha256:5a4b2e4368e460847526b4f446362913d1c8608347fb720606bba669f7820b97",
+            "sha256:5a4cece10cde7f0d87e982674019563f1bab6ead25920c7c03811ff50083bdd6",
+            "sha256:5b240f344a73bda0222966acc6fea76bc8efdaff3b12fa1ad1ff70e1aea6eb80",
+            "sha256:5b8a6982da0586ced173ee81997e2b40a77fe5480b4ec07d1e044e975471adaa",
+            "sha256:5b9e8b1e42c2cff92928df0e2a5f13cc3df5f6a367237e70e4207251b7f76a3f",
+            "sha256:5e024e6c112e558a3e1e915b78a822de47b30eb08665c558b0ca71879bcecfcd",
+            "sha256:5e24d75a7604fcac3f5ea17fd50ed88fc89e56718d50e562ebaceab3ea124ef4",
+            "sha256:5fe3afa2c8ba5686b9ebed05a80554004f771bf8fd51a3caa5d099952615f640",
+            "sha256:60a9b9b16e1cbe24ecaa000ea0f745e15d2385eee74bed3950726d8e961c2e7c",
+            "sha256:619ca201bcee62f6ab95187f872cbee3d6321b01c8778a34c8f2cbf499b648b3",
+            "sha256:61dfe804b1f73ffb4529f3c5043c005e083c64d3a045260f64ef25c1e3855c38",
+            "sha256:63884d7c4440ba0f9b8b60fd7601272a3fe161f263d3be67e614c8deeb973999",
+            "sha256:63b243c7786b060a0af0163905c6a5967ff705eee24a0626cbbd89db246d6b92",
+            "sha256:6400154b3d8d484b952a438a3ff7f6d0f4db096fcf351c2ba2ceb10dde83855e",
+            "sha256:65366c6f814e9a03d0b0a28f3de4619300b4db2ffe082ebc05f28da565a71522",
+            "sha256:662603c558e2ad772b8f807ea6cfbd20a2ad9a816c526f2bcb5159546cd4ce8d",
+            "sha256:667f703144211336cc96332afa514fe3a8724696963d5c14018ba8e95edeb769",
+            "sha256:673baab087cabd3cf9bdf55acc1e91108a62dd3e453cca8fe1366b352dbd5c1a",
+            "sha256:67fc41ead5d18046b67727d283460eb1f754f761cfafe933c7778fd1382a1b1d",
+            "sha256:68255a88402236ef1854af06f24bd9a4919dca2d0678231afadf8b7580dde042",
+            "sha256:68fe203fcf697ca381a97d4cc68a0d1cb627e97e6191f2444c7d66eac306632f",
+            "sha256:698ae838ca4f6a3bdd970601693d426a5497cb918faf88e8d68888ba5ec63c19",
+            "sha256:69be12181abd7009df33c46c13301a1669f0ed34798b3805a84369c00a36915e",
+            "sha256:6b5160a2a985adf6f3996e3d8ab554fc3acbf7b8d5b6cbc2cc372875896a885b",
+            "sha256:6caf899d67cf6d60680d8645cc09837f8d48c4d85ba0f8a4f112428fd03c358d",
+            "sha256:6cd17a6735a3d137f05839d9eca83ace40ccf93586825f62a148686003ac7788",
+            "sha256:6cd815846ae62bfd2f7ab326af11312a37b37532f472f2ab2ad67dff857362b9",
+            "sha256:6d9d8fc2b9eb6e8327d0b3dae4e3ff71f4fca30d923be1dde6dbb1ff7afc79e8",
+            "sha256:6dc4aba15e8fab271c29a736c8216382c2401a9fc63d6dc5d4d1c26cfb342a41",
+            "sha256:6e1833e85b439c167f8bd177306af17115a82d3866dd5a6aabf1ae1ee60b7f13",
+            "sha256:706a4bf2c3084203f1c9eae57c2c06efd3c7b98b6471bb1fca5a90d789aec3ab",
+            "sha256:71a435164f51d47afe5e4dbe82b34ca588d6776712ffb5fdc882c0887de6e500",
+            "sha256:72a84bfd2f0d81022d401fc42689f1d4ebc0276bf88c3066dc5b2017cd39eef9",
+            "sha256:751b426c3783dde730fbb920391de681b5110ab16f5f460dc393f85ac25670ad",
+            "sha256:755553636159bc212956e0558297265f78944775884f52254644c89e9a94354e",
+            "sha256:75f9a5067bc1f34bafc43676d8cb3cbfc1c53ebbbe963fc3fa02887765fc2aa2",
+            "sha256:77a8c66063683fd561daed561cdfe47d392cde7267cd49387e17c13fc1ac13fe",
+            "sha256:78e629c92dd3d2d83954a8ea8d607938a69a1c5e828a7e406abcd6ccb1fd0de0",
+            "sha256:78f8646ce8bf258e50adab8d1c6fafa6a01b53bc41d2d356233e83e547f75340",
+            "sha256:79f2e1c1fd32b1320316e8aec9711edf276182f19e560780b265d085a54b8bed",
+            "sha256:7d45a3d72b37a4521d21bd209c85a5b3ea147fa1dfe976604a10d5cae9076cee",
+            "sha256:7da28ae57e5db2a366bd4bce979fad81ddd9c74b7824f7e939789b8383eeb7d0",
+            "sha256:7dcc80768cb5fed093b29f9aabb6806fbaffee04d60679d52df084e44e517c9f",
+            "sha256:7e2a9ddd754e12840ab1d3a47820d48429a736e1d2776ba14120f7da21d5d73c",
+            "sha256:7e5a05f9620b2e2d0b67fbeeea685302adcd38cfeb5d03219207394f3d243e48",
+            "sha256:7ef27a5935b5f34d32fdb7c7a3e233a1eb6b8855fbd9dc68485a90516a1715bd",
+            "sha256:7f23ddb56d242763555a08300e65d8b13ea634b994cf503609da75aa859f101f",
+            "sha256:8084b6b0a00e6893aae4e9320f8afc4c25189fa15c81d15697eb1abbcf09e199",
+            "sha256:84a871c2e2ae1aa4f5240316583d031b723bf0ca56c9d97827a350b57c10a07a",
+            "sha256:8617b40a0c0725773b7046aeacbb8943ad00f36545c08351133ce271093dcc2a",
+            "sha256:87cfe41991033f969add6447c6baccfab17999270605f1056618a73651a788be",
+            "sha256:880bc0991fd8c7472cb36ce2f4130f00ac888a3b40d52b0d0ce1aea79856fa03",
+            "sha256:889110e27b309917316a7b3c0a200e6d074cb94cb537cd30d0e0bec905a2f14d",
+            "sha256:88c515bbf14337adabc092d609575ca222d6c4d90a73a1562ee8b35e6b9f38e8",
+            "sha256:8970d22c0391905db9aaee865680c794a08b331284ae8883c0e1c9ee2153b374",
+            "sha256:8a4fbd700496caa8a4e427a2330a21cd33efe586909e6e1e795da8efdb937abe",
+            "sha256:8ac56de22f1b5b47bd8a8ccb72e43b98e6ec6a4bf4e03e7f67bfc81418652073",
+            "sha256:8acabfd10d6f76d71fd047495ed80bfc6c414983d893baa8f64ddc0c6fd9d25b",
+            "sha256:8b7c796b95bc7bbbdcb04c0c06606e82a2f613ad902cc2a9a85147fdec1c0588",
+            "sha256:8c3731f74239f42d0e85d8152174d5381b2b42ea3bb9682478ed17f7ccc4174a",
+            "sha256:8d115d624ebcefbb40e95ff66791b50ade209a062cc30e28f56f776d5c3c31ec",
+            "sha256:8e328ce0e08a07a459f76628c35216e16f1d9d6a90c007b36f1554e9afab4d41",
+            "sha256:9077a8feecd3476548d19fca3a90095b28fe199b649c522f2850ca195abee7c9",
+            "sha256:91663cfa59cbde2625b4a2ec21a14c83c92da9d00d6eaf1da5359852f4c5c6e9",
+            "sha256:92897515dbfd9d79b38578ca8ce8e0694feead7a610f6652a46cf1a85074820b",
+            "sha256:9398fbd56c54b0b5df1fbee71588940bd359232c170861471d70e59152f73d7f",
+            "sha256:943528e1a4211a44f7d3bf7b7a1aceebd2b9ca52d2c28f0760354941b128e42b",
+            "sha256:946a7d964610736fec48e5a8475d559bf16c4cd2ff20e2111a03daee334d3e9b",
+            "sha256:949186dd649c0c453c09591c8ae965132f6894866a9fd0522dd4f0b1642d6eee",
+            "sha256:9554993c4e4a8ea59807c6ea0b4e05b455c10d7b8eb7116b0c5ae48e9f15d954",
+            "sha256:96eaa2192afb601f835d7c193e7092a65441043f366b56f6a3bfcde4d0d97be2",
+            "sha256:96f62636f92970da0fa84b0e50ed4ac11eaafe9ca9563b98cf41c8326c29c921",
+            "sha256:994c2b575f16793e25af2c164ec7d71aa9c663ee5d13c718f20dc05032081128",
+            "sha256:9988b70851dc129b6400817a13c4ad37258f358062ab4b3eaf638dba76f4ea6f",
+            "sha256:9b2d232eec5dda016e95eb201c48771cce89396ae58579fddc0f6844bbf24c6d",
+            "sha256:9cf9e32b204250467ff82677b10fb558832ee497397e768a0912440ee010a412",
+            "sha256:9d29da4ea2fa7c4e48b7e557a5ae2b83e9cd0e2107259162bb05e92c49525b8a",
+            "sha256:9f190b8ba1ea81633acde185aba4615119472cc12f0cef4e68805cc48f4e9853",
+            "sha256:a1cec1e28177ae94d0ab3905a7fea8ee4be16b44693d223b82b9ffaf6c77cc12",
+            "sha256:a3b374d8d883e5111097dcb9e2f110840c50ed9686a62add3e1bba061e625f1e",
+            "sha256:a502ff23ae2f836adfc36e8ef36c4bdafd268852ed81c4bc1eeedee1c9792476",
+            "sha256:a5e70673ce957d23a2822912a087045bd3e580a00bb45b49034a8c13ed554528",
+            "sha256:a5ee47063630487615849d7a681696203bd810c5384d56f15072b1558c113160",
+            "sha256:a65e8fbaf8c9975057822c4e4d71d891e05a38eab9ce07407547e55cd646e170",
+            "sha256:a7365a5e8cfebda272d80a715bfabff717fb3d18079e3cae6a626e8f183b3768",
+            "sha256:a9c911e3c8b204d4fa0046780a1a273a98de2856cb0793b7fdaea158d517b02a",
+            "sha256:ab10aac25fe3b4bf10066b85a2c023969893db0b15ae4e3f49e12416c7141ef4",
+            "sha256:ab111b6b00728e707dbb65c3fa606cf93d25589a4dce43cff31367ebb5eb0d89",
+            "sha256:ace578b949c53eabc17d319dff6203175214d17cc86756e3ae84cf26d7f3dea0",
+            "sha256:ade0bebbcdd770e830221a9ea5ea03aa975a54ba2b90f7077c3b5e0754faf3c8",
+            "sha256:ade7a16ac4923c1eb337d38c0d0f62e56e46a2c22d43943b7cbddf0d91e77b4e",
+            "sha256:af15e9441aa1e559347587a645b0803aafcaa28edbad34e8e24ece44b413f40f",
+            "sha256:b27f4f1526b7d7cd528d1cb0aef1f795c906d59cb633613751bf141f62610461",
+            "sha256:b300633032f2001b3ee950efc80290f4ad20b887fadc76c19af57774ad110354",
+            "sha256:b3584c1e2b676610d157bbbd9a87ffc7c71e9616eb9128d1c53d1276880f4000",
+            "sha256:b39022c4ed96525c42cd0e7ce55308533962a655f1c19d5dac2f03e9dd995b2c",
+            "sha256:b58ca296ac5da4376e59228918544ab68ed8dd1d50a5b0feda0dd1eeda084c7f",
+            "sha256:b61e2f4dc856678cb67470b4ae080879f99f8e4ffea4386498244562f68c5f43",
+            "sha256:b6937cf5384c5e30bb626a0e8f8bc073ccad08705ed312c451d17d476164174d",
+            "sha256:b7ec4606ebc4609ba1dbed05c8ddd34443537d6e9977e16fd70c8db47b495ada",
+            "sha256:b8c4031c194fb78e1427fb16ad04308ec8a10e1b65c9099212634b5259ad056a",
+            "sha256:b8ed6570e42361785c1ac0f8c9ea5aa733cbd9d62922cbb5f19c64c20856dfc9",
+            "sha256:b8ef22b494fa090aa2be74177dd3091cd2110edec0dd17550c46830b4aeffea6",
+            "sha256:b929a75f48ec944681feebe10927f6e7919fff9b47205786b2e6ec52e68e6d21",
+            "sha256:b9f08f6219068a27eae292fbc1b5910328f65bb65430241462cd08c508866309",
+            "sha256:bbdffcf8f5b4a235f28573538aa4fd0aad1fb61ad2b269bba051b9792a1fa84c",
+            "sha256:bcace674047222670f1796fce5f532d61d5638a86438e7815b9cc890cf924977",
+            "sha256:bdfad83f1eced062e7186afb53b8b3846495fd73c7a590dcd316737a94f61381",
+            "sha256:be3292c3b0a9eb6ef5053792d4250c6edecd34f212825b50f8fb0fa3be341cc0",
+            "sha256:c07b1dc0a4efa12682b7008722f432fc9fb944eb12a67677cf79146c16fafa6d",
+            "sha256:c30515a0cd2d8e8d9786474dc911154ffd639a375c3338a1de3036ff1b395705",
+            "sha256:c373d788bf27f97d49f80168e962b37ea8a5545689c0a6a83bab5c6eb4d11d2f",
+            "sha256:c4bc793c21013e84c0e7a5f871578863d8f2008736a66b76a0634f4a6fa2d8df",
+            "sha256:c596a8d4c78ecd2d72af82029013ff6e795f6d35d7d36dca90893dc7f84056b3",
+            "sha256:c64cb3ac1a465e027754a54c55e4087ecdab9855cc2b907ed46626ffd1662dec",
+            "sha256:c69d6fce1a7ffd3d21cd889d67b22401126c43d15756b0d70cf3a79765887322",
+            "sha256:c6d7b56653599bd6c6dd7722947240194bdfcfd537def3df433078d1a8cf34a5",
+            "sha256:c7ff1d88c6f2311d1f22a1ebc98e684e50a3b5ee5d86d7db9a33e16dd4522f67",
+            "sha256:c94ccc9e865d8f6e99f63736346751a344bf3298748be29b136dd1197db9ac53",
+            "sha256:c9c0d798c4979efe6c22150eaee3772d27d48fa336a13b7edfe564304d500ff4",
+            "sha256:cab88e4aeb199a116549202f9d0bff757ca1feeea1067bec558bbc5ecfb4abaf",
+            "sha256:ce8747f12b17bfbb3531fd7c9929be42da2949d7e440f0be5d9116d25a62594a",
+            "sha256:d04428391a6ee2de1ce82fb0c208eb6c868fb0ca327e52217dc065bb4652a055",
+            "sha256:d04e65e1d90c7e4aed5917423cb76e44b6cb082c608f6284f638bdf7ef8a1d35",
+            "sha256:d0a6e3c9753e5c8683fd4c71adeb609c5e9ee6842cc99bc17fd358984ce8b8fe",
+            "sha256:d14c11f69ff61640dcbd0e73a8e4d3b9945e5db4be2d68275987697060b07ef1",
+            "sha256:d35e1a27cc55dcc3f1d53a695698a6057c27405785cb404470f3ffe36f6d5440",
+            "sha256:d4d897bb8a06e02b3442e8ad0884d7779665411916534c1c40a5d290f9b58180",
+            "sha256:d9e94e1720ddc91a0ac8ef2fe3df9cfd26c119f081c87f3eb416d3c59307dcb8",
+            "sha256:da65ffccba1050feaa31c486a267784a5928a59d2eae3d937ef00ec687577d6d",
+            "sha256:da732a529017fc796d33fc7a819f9167897fb454d098081c119720854fffd663",
+            "sha256:de149e634f781c03cb516b3761d4fdb97650ad16fd47723803408019892dac19",
+            "sha256:de3203a59ab785894ca63b824ce28cd243eb94efdc6acc52a9151ace361610b8",
+            "sha256:df04f2dc76280ae9d446d312731c5eb87dee7f46976d674b736f273322d2925e",
+            "sha256:dfa5626db96ba79e28be41f533f52b56ebded5f70b6c1ae2a87e145b0a8e23d4",
+            "sha256:e07e5c5492a559aa00375d8b7a739cd56491b6d6835d8cf6ebe7881eff51df58",
+            "sha256:e0d7147e45cdf8aeda87a90817407d7a84d22307dbbd8536dacab38225094dfc",
+            "sha256:e1608a95ce05d6856ef57ac64cba4877823ea74f2a83ff1776ab05ba4c62ebb4",
+            "sha256:e24c1a8f958d62947533deb49f51ce39fc2f105a736b229427d62a2d49509848",
+            "sha256:e33d8bf7f55a93deaf57c09fffbf57cb762322df37eac1118ba33c20c71faa30",
+            "sha256:e5e36309bca31b4efc210458bcc7d7c52b26d03f6f7dc771a4e0fcc5cac56431",
+            "sha256:e64e6d1d0c83464af3a6cd4bc6fb31efce0ef9630b358608eef8991e4633a2a4",
+            "sha256:e68cf62afd204254e61c3839311114d270bb3ee7216e8303bdf2a5ee4d610ecc",
+            "sha256:e81c391b2014eb2ed188c7d05ab003867edf80162946bb1bd9039c9f4006bb9e",
+            "sha256:ed908b1d3368963e67c550f1d3ce980e5a411dbc84f2916654c1f13feae47403",
+            "sha256:f22890f14969183916f649ff5f6346cdf7f042a45597adc6c86538badb34bc89",
+            "sha256:f3013f933b9fb80ab6d995e7ad9da36f683837ba1d81e950c943d40111eac2f0",
+            "sha256:f3e0792e105e2bfe88e7b3bab5097b93a59a8c5b239fe3c6f87a8d0f72ab9032",
+            "sha256:f3f944741fbc83ccf8b60fa64c6848fca8242c6827c8682fc7805399535aeebe",
+            "sha256:f572abb6b9693be31a1f16e79a84918ce73b1c780990788a4438232e3b6b22e1",
+            "sha256:f5c29913b8831162f42fd1e909d11f5c79b69252e461a847b3654995ef84b901",
+            "sha256:f7d137c95bdff24adcfbec44a75dcf28ff8177f775830c6079086b6306a81f01",
+            "sha256:f8caaee5ddc2d1dd635ec7e9e4e2f6421da6236984d2a7e6291b368a2704b6a2",
+            "sha256:faf0ee658bec42e1c07d1c27750d3ba507e7f1b0c5ae06065dc1c18fe5514cba",
+            "sha256:fb3ee9e4717ae0ceaafc9f683ac8d9c54dff043352616e6fd99d362327d133fd",
+            "sha256:fbfed66d075bb4148456b3c3df002b4f1ded94dfcde10874d35731de7b3674af",
+            "sha256:fd317c6f4d79523f67e88accbdd95a6eb54c8b6997a26fb461204c2b78591557",
+            "sha256:fd5fcebe2278d3f7ce044376ebe2f17ff74062656bdd3e708980682c4b5d8067",
+            "sha256:fe128ff3f61829dc45d7318fdf18231b71ebcaef4e5d5b2cce3eb0c4f965a4a4",
+            "sha256:fe311e026833b0189cf80ddd41038cb997b57fe35c4861d0c7c8a492fd5c0909",
+            "sha256:fe93caa915efd9e64e354337782ad6bd37dce4185dcfa309d71cdeb13fb05bb6",
+            "sha256:fef0774d548c586e2e5c28a71f9d949e9659a36fdef5158cb0457ca68ba6ce0a"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:9cf2ac95e79f561b667a47194509de32ed379e27aa60849de6aed4e32acd3da7",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZF8xTjlOSkozWmNyejRib0ZfaU5sTk04Tm9YeFV5YV9rN2ZwZzZaRVdGbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEQCICYL_VSnUhMTwC4ifiiTFk3kk1GPamd8IyDMGTWnl1BxAiBcP9VdFT5_z3rGHPYQ2u2wvv_mIjFzdS28k7y9DX38MQ"
+        },
+        "team": "tm_test",
+        "type": "dependency.confirmed"
+      },
+      "expected_reason": "data invalid: proposals: must hold 2 to 256 event ids",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "proposal_list_of_257"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposals": [
+            "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+            "T-12"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:ab067a23edb8ba9693308b63c795a3618057eefcac642190661d381ca9b864c1",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiemFLbVZXWGlhQllQby1haGhKYmRvS2hSSVZfMkk1cmlaaEhBVXNyQnlEdyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIQCnER9FQc-XhYqUt2v1gAYGAgeUeo7bIsJKh_Yi-ZVCpgIgXSB6dcYSSSUepruZKwcVF8iVeM5QdT6_NXqbrz637ZU"
+        },
+        "team": "tm_test",
+        "type": "proposal.dismissed"
+      },
+      "expected_reason": "data invalid: proposals: must be a list of event ids",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "proposal_list_not_of_ids"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {
+          "proposal": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+          "proposals": [
+            "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+            "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          ]
+        },
+        "format": "agatha/v0",
+        "id": "sha256:03589f61c81eb867f172f36a09ed2dfb54029e8bf8bdb70d5a9042a5679a5ed8",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiaVpfa3REclE0aTdDeURSWUszVzVGSWF1VmUwNjUwSEZEYTlBM0ttSjlGRSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEUCIG7YlBaVtXCvdpiQNQ6AFuuoDl8eNtwKOareF1ySc4QjAiEAxyT5vt5REjH-9WQGXQqoJmlLNQUBGTurLanB1jLRnv8"
+        },
+        "team": "tm_test",
+        "type": "dependency.confirmed"
+      },
+      "expected_reason": "data invalid: proposal: only one of proposal, proposals",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "proposal_and_proposals"
+    },
+    {
+      "event": {
+        "actor": {
+          "kind": "person",
+          "person": "p_luis"
+        },
+        "clock": {
+          "c": 0,
+          "ms": 1792569600003,
+          "node": "n_luis_web"
+        },
+        "data": {},
+        "format": "agatha/v0",
+        "id": "sha256:6f749ad17edb9d871b80c8ab74aa79fcb4377ff714f6ed0599f7b30d078257c2",
+        "parents": [
+          "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+        ],
+        "signature": {
+          "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+          "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoieEE5U3NZRFJlanhyck05bzdqWU5rZ3hkTEVtOHFOVkM1R0VrVERoRlZQMCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+          "key": "k_luis_passkey",
+          "scheme": "webauthn-es256",
+          "value": "MEYCIQCrRiRe9ObQOHaelWzUWqU05sz_hSLEzLb1ZmiWkFwUZAIhAIUOMy5BfeZO8pl284QPxBN1wnX16JQ14AA7RGqxBi6R"
+        },
+        "team": "tm_test",
+        "type": "proposal.dismissed"
+      },
+      "expected_reason": "data missing proposal",
+      "expected_status": "invalid",
+      "known": [
+        "sha256:6e2e25a7941eaa5c4d4181a7914d7b6f4568bbd1a17aa215df4100fb6ee051e7"
+      ],
+      "name": "neither_proposal_nor_proposals"
+    }
+  ]
+}

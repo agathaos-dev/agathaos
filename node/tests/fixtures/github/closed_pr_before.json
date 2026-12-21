@@ -1,0 +1,138 @@
+{
+  "api_version": "2022-11-28",
+  "source": "see README.md",
+  "note": "acme/web PR #8 open, its commit carries the trailer.",
+  "interactions": [
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/web/pulls"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8",
+          "etag": "W/\"web-pulls-8-open\""
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/web/pulls/8",
+            "id": 1008,
+            "node_id": "PR_kwDOAAAB",
+            "html_url": "https://github.com/acme/web/pull/8",
+            "number": 8,
+            "state": "open",
+            "locked": false,
+            "title": "Retry banner",
+            "user": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "body": null,
+            "created_at": "2026-10-21T09:00:00Z",
+            "updated_at": "2026-10-21T09:00:00Z",
+            "closed_at": null,
+            "merged_at": null,
+            "merge_commit_sha": "0f6c3b1f2d8a9e4c7b5a3d1e9f8c7b6a5d4e3f21",
+            "draft": false,
+            "head": {
+              "label": "acme:retry-banner",
+              "ref": "retry-banner",
+              "sha": "7d2e4c6a8b0f1e3d5c7b9a1f3e5d7c9b1a3f5e70",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "base": {
+              "label": "acme:main",
+              "ref": "main",
+              "sha": "16298f66cf3b2fc5f6a8295867ec299aa0d0d237",
+              "user": {
+                "login": "acme",
+                "id": 9,
+                "node_id": "MDQ6VXNlcjE=",
+                "type": "User",
+                "site_admin": false
+              }
+            },
+            "author_association": "MEMBER",
+            "auto_merge": null
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "path": "/repos/acme/web/pulls/8/commits"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "body": [
+          {
+            "url": "https://api.github.com/repos/acme/web/commits/7d2e4c6a8b0f1e3d5c7b9a1f3e5d7c9b1a3f5e70",
+            "sha": "7d2e4c6a8b0f1e3d5c7b9a1f3e5d7c9b1a3f5e70",
+            "node_id": "C_kwDOAAAB",
+            "html_url": "https://github.com/acme/web/commit/7d2e4c6a8b0f1e3d5c7b9a1f3e5d7c9b1a3f5e70",
+            "commit": {
+              "url": "https://api.github.com/repos/acme/web/git/commits/7d2e4c6a8b0f1e3d5c7b9a1f3e5d7c9b1a3f5e70",
+              "author": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-21T08:55:00Z"
+              },
+              "committer": {
+                "name": "Ana Dev",
+                "email": "ana@example.com",
+                "date": "2026-10-21T08:55:00Z"
+              },
+              "message": "Show a retry banner\n\nAgatha-Session: {{session}}",
+              "tree": {
+                "url": "https://api.github.com/repos/acme/web/tree/83b933439f03cb465eb9f0b023247833bc814b9a",
+                "sha": "83b933439f03cb465eb9f0b023247833bc814b9a"
+              },
+              "comment_count": 0,
+              "verification": {
+                "verified": false,
+                "reason": "unsigned",
+                "signature": null,
+                "payload": null,
+                "verified_at": null
+              }
+            },
+            "author": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "committer": {
+              "login": "ana-dev",
+              "id": 2,
+              "node_id": "MDQ6VXNlcjE=",
+              "type": "User",
+              "site_admin": false
+            },
+            "parents": [
+              {
+                "url": "https://api.github.com/repos/acme/web/commits/aa1e056781fc285cb60fcee1bc86153bb011de14",
+                "sha": "aa1e056781fc285cb60fcee1bc86153bb011de14"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

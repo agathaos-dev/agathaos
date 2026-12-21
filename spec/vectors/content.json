@@ -1,0 +1,111 @@
+{
+  "blob": {
+    "aad": "agatha/v0:content:tm_test:ks_235c6264aebc11137a7410fbe5bd55e8",
+    "blob_hex": "804a2481d0d94a04978624d1dea0605bba2e95e6d5389c4e341b5412df1377eb268407a622fe39f1a733a5abacd32af19c2d8fc3355f88874e2e63a7d77b0a62fb283a6b085d76e329c5b482099d6797de5c06d49e0f8612c0f13d8c7148e3c6e9ceecfc716434a0093e2493b5ce3ef68137521e35d5e41e6eac8bf63798f34c380b7a9e2e3bfb1c",
+    "content": {
+      "cipher": "aes-256-gcm",
+      "hash": "sha256:eaf98cd628da15987998f6d9865d9b5be32468f6e33321f765c472aae829b1a3",
+      "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8"
+    },
+    "nonce_hex": "804a2481d0d94a04978624d1",
+    "path": "scopes/ks_235c6264aebc11137a7410fbe5bd55e8/blobs/eaf98cd628da15987998f6d9865d9b5be32468f6e33321f765c472aae829b1a3",
+    "plaintext": {
+      "kind": "session.summary",
+      "text": "Cobro con reintento: añadí backoff; descartado el reintento inmediato."
+    },
+    "plaintext_canonical": "{\"kind\":\"session.summary\",\"text\":\"Cobro con reintento: añadí backoff; descartado el reintento inmediato.\"}"
+  },
+  "blob_invalid": [
+    {
+      "blob_hex": "804a2481d0d94a04978624d1dea0605bba2e95e6d5389c4e341b5412df1377eb268407a622fe39f1a733a5abacd32af19c2d8fc3355f88874e2e63a7d77b0a62fb283a6b085d76e329c5b482099d6797de5c06d49e0f8612c0f13d8c7148e3c6e9ceecfc716434a0093e2493b5ce3ef68137521e35d5e41e6eac8bf63798f34c380b7a9e2e3bfb1d",
+      "content": {
+        "cipher": "aes-256-gcm",
+        "hash": "sha256:eaf98cd628da15987998f6d9865d9b5be32468f6e33321f765c472aae829b1a3",
+        "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8"
+      },
+      "error": "hash",
+      "name": "tampered_blob"
+    },
+    {
+      "blob_hex": "804a2481d0d94a04978624d1dea0605bba2e95e6d5389c4e341b5412df1377eb268407a622fe39f1a733a5abacd32af19c2d8fc3355f88874e2e63a7d77b0a62fb283a6b085d76e329c5b482099d6797de5c06d49e0f8612c0f13d8c7148e3c6e9ceecfc716434a0093e2493b5ce3ef68137521e35d5e41e6eac8bf63798f34c380b7a9e2e3bfb1d",
+      "content": {
+        "cipher": "aes-256-gcm",
+        "hash": "sha256:a62adfaa89f70bfc57f2abe49554f41e87dee3226088e17c8990337808e6e278",
+        "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8"
+      },
+      "error": "tag",
+      "name": "tampered_blob_with_its_hash"
+    },
+    {
+      "blob_hex": "804a2481d0d94a04978624d1dea0605bba2e95e6d5389c4e341b5412df1377eb268407a622fe39f1a733a5abacd32af19c2d8fc3355f88874e2e63a7d77b0a62fb283a6b085d76e329c5b482099d6797de5c06d49e0f8612c0f13d8c7148e3c6e9ceecfc716434a0093e2493b5ce3ef68137521e35d5e41e6eac8bf63798f34c380b7a9e2e3bfb1c",
+      "content": {
+        "cipher": "aes-256-gcm",
+        "hash": "sha256:eaf98cd628da15987998f6d9865d9b5be32468f6e33321f765c472aae829b1a3",
+        "key_scope": "ks_ffffffffffffffffffffffffffffffff"
+      },
+      "error": "tag",
+      "name": "blob_of_another_key_scope"
+    },
+    {
+      "blob_hex": "804a2481d0d94a04978624d1dea0605bba2e95e6d5389c4e341b5412df1377eb268407a622fe39f1a733a5abacd32af19c2d8fc3355f88874e2e63a7d77b0a62fb283a6b085d76e329c5b482099d6797de5c06d49e0f8612c0f13d8c7148e3c6e9ceecfc716434a0093e2493b5ce3ef68137521e35d5e41e6eac8bf63798f34c380b7a9e2e3bfb1c",
+      "content": {
+        "cipher": "chacha20-poly1305",
+        "hash": "sha256:eaf98cd628da15987998f6d9865d9b5be32468f6e33321f765c472aae829b1a3",
+        "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8"
+      },
+      "error": "cipher",
+      "name": "unknown_cipher"
+    }
+  ],
+  "description": "Separable content (SPEC sections 3 and 10). Blobs: AES-256-GCM, blob = nonce || ciphertext || tag, AAD = 'agatha/v0:content:<team>:<key_scope>'. Scope keys: HPKE base mode, DHKEM(X25519, HKDF-SHA256), HKDF-SHA256, AES-256-GCM, info = 'agatha/v0:scope-key:<team>:<scope>:<key_scope>:<recipient>'. Wrap records: ed25519 over 'agatha/v0:wrap:sha256:' + hex(SHA-256(canonical body)).",
+  "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8",
+  "scope": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+  "scope_key_hex": "115a27fd49a84abc6fb6ef9e33084cdfe784a9b87e298273767d18ac3a5b3f3d",
+  "team": "tm_test",
+  "wrap": {
+    "ephemeral_private_hex": "3af7c7a065d46527fc34f1899be3ef0777d8b619925cc90ed3b4da581632a271",
+    "info": "agatha/v0:scope-key:tm_test:sha256:1111111111111111111111111111111111111111111111111111111111111111:ks_235c6264aebc11137a7410fbe5bd55e8:k_ana_mac_x25519",
+    "message": "agatha/v0:wrap:sha256:087c7543ec35473bc399c4fdcb9b4401a307ddeb85936c56577570a290558802",
+    "path": "scopes/ks_235c6264aebc11137a7410fbe5bd55e8/wraps/k_ana_mac_x25519.json",
+    "recipient": "k_ana_mac_x25519",
+    "recipient_private_hex": "54625d9e935c2a1321144fd16f5950493e1abb9a0421dcb54eb01ef656396ca1",
+    "recipient_public_hex": "2fec377441f0859ae9a23d9cb2e51c6e3e47a9f38ebdaf414900db057f543d71",
+    "record": {
+      "format": "agatha/v0",
+      "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8",
+      "recipient": "k_ana_mac_x25519",
+      "scope": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "signature": {
+        "key": "k_luis_mac",
+        "scheme": "ed25519",
+        "value": "JRpuaID-oQy3CV9GrbxZ96h4VmVrzhSZd_Xq_xPhV_8KRSzsee2Y9YUl_2mRndHk9Z-ug0UfXagjzkR5SngXDA"
+      },
+      "team": "tm_test",
+      "wrapped": "LWlDPJkCR0rWzYSQskDuNzvq3uMq57OamSdZQSTG3RQ_zNqBtrr5MRwQ4rXwWqp4tNd9KDQcqYF4qg1D3ZFBgG2NRcMdHAe1oU5QJ5GAPgY"
+    },
+    "signer": {
+      "key": "k_luis_mac",
+      "public_key_hex": "1dea8b7d65215d794e42ec978d52eb7bf439694d378753ef7127b7941c816f07"
+    },
+    "wrapped_b64url": "LWlDPJkCR0rWzYSQskDuNzvq3uMq57OamSdZQSTG3RQ_zNqBtrr5MRwQ4rXwWqp4tNd9KDQcqYF4qg1D3ZFBgG2NRcMdHAe1oU5QJ5GAPgY"
+  },
+  "wrap_invalid": [
+    {
+      "info": "agatha/v0:scope-key:tm_test:sha256:1111111111111111111111111111111111111111111111111111111111111111:ks_235c6264aebc11137a7410fbe5bd55e8:k_luis_mac_x25519",
+      "name": "record_moved_to_another_recipient",
+      "record": {
+        "format": "agatha/v0",
+        "key_scope": "ks_235c6264aebc11137a7410fbe5bd55e8",
+        "recipient": "k_luis_mac_x25519",
+        "scope": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+        "signature": {
+          "key": "k_luis_mac",
+          "scheme": "ed25519",
+          "value": "JRpuaID-oQy3CV9GrbxZ96h4VmVrzhSZd_Xq_xPhV_8KRSzsee2Y9YUl_2mRndHk9Z-ug0UfXagjzkR5SngXDA"
+        },
+        "team": "tm_test",
+        "wrapped": "LWlDPJkCR0rWzYSQskDuNzvq3uMq57OamSdZQSTG3RQ_zNqBtrr5MRwQ4rXwWqp4tNd9KDQcqYF4qg1D3ZFBgG2NRcMdHAe1oU5QJ5GAPgY"
+      }
+    }
+  ]
+}

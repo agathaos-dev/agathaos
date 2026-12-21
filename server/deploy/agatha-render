@@ -1,0 +1,66 @@
+#!/bin/sh
+# Entry point of the Render image (server/Dockerfile, stage `render`;
+# docs/dogfood/hosted.md, decision record 0142). It starts as root, so it can
+# give Render's disk to the server's user, and runs everything else as uid 10001:
+#
+#   agatha-render serve               the server, plus the daily off-Render backup
+#   agatha-render agatha ARGS...      the node CLI (in `render ssh`, never plain agatha-server)
+#   agatha-render backup              one backup now (backup-render.sh)
+#   agatha-render restore-data STAMP IDENTITY
+#                                     put the backup's /data back; restart the service after
+set -eu
+
+data="${AGATHA_DATA:-/data}"
+
+as_agatha() {
+    if [ "$(id -u)" = 0 ]; then
+        exec setpriv --reuid=agatha --regid=agatha --init-groups env HOME=/home/agatha "$@"
+    fi
+    exec "$@"
+}
+
+own() {
+    # chown only what is not the server's yet: a large disk is walked once.
+    if [ "$(id -u)" = 0 ]; then
+        for dir in "$data" "${AGATHA_RUNTIME_DIR:-/run/agatha}"; do
+            mkdir -p "$dir"
+            find "$dir" ! -user agatha -exec chown -h agatha:agatha {} +
+        done
+        chmod 0700 "${AGATHA_RUNTIME_DIR:-/run/agatha}"
+    fi
+}
+
+backup_loop() {
+    # Wakes hourly and backs up when the last success is older than the interval,
+    # so frequent deploys (each restarts the container) never starve it.
+    interval="${AGATHA_BACKUP_INTERVAL:-86400}"
+    while sleep 3600; do
+        last="$(stat -c %Y "$data/backup-last" 2>/dev/null || echo 0)"
+        if [ $(( $(date +%s) - last )) -ge "$interval" ]; then
+            (as_agatha backup-render.sh) || echo "agatha-render: backup failed" >&2
+        fi
+    done
+}
+
+command="${1:-serve}"
+[ $# -gt 0 ] && shift
+case "$command" in
+    serve)
+        own
+        if [ -n "${AGATHA_BACKUP_REMOTE:-}" ]; then backup_loop & fi
+        as_agatha agatha-server serve "$@"
+        ;;
+    agatha)
+        as_agatha agatha-server agatha "$@"
+        ;;
+    backup)
+        as_agatha backup-render.sh
+        ;;
+    restore-data)
+        as_agatha backup-render.sh --restore-data "$@"
+        ;;
+    *)
+        echo "agatha-render: unknown command $command (serve, agatha, backup, restore-data)" >&2
+        exit 2
+        ;;
+esac

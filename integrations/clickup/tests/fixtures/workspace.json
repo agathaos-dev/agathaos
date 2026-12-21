@@ -1,0 +1,153 @@
+{
+  "synthetic": true,
+  "recorded_at": null,
+  "workspaces": [{"id": "9001", "name": "Agatha test"}],
+  "spaces": {
+    "9001": [{"id": "7001", "name": "Product"}]
+  },
+  "folders": {
+    "7001": [{"id": "6001", "name": "Roadmap"}]
+  },
+  "folder_lists": {
+    "6001": [{"id": "5001", "name": "Sprint 1"}]
+  },
+  "folderless_lists": {
+    "7001": [{"id": "5002", "name": "Inbox"}, {"id": "5003", "name": "Backlog"}]
+  },
+  "statuses": {
+    "5001": [
+      {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"},
+      {"status": "in progress", "type": "custom", "orderindex": 1, "color": "#4194f6"},
+      {"status": "complete", "type": "closed", "orderindex": 2, "color": "#6bc950"}
+    ],
+    "5002": [
+      {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"},
+      {"status": "complete", "type": "closed", "orderindex": 1, "color": "#6bc950"}
+    ],
+    "5003": [
+      {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"}
+    ]
+  },
+  "tags": {
+    "7001": [{"name": "backend"}, {"name": "web"}]
+  },
+  "members": {
+    "5001": [
+      {"id": 101, "username": "Ana Pérez", "email": "ana@example.com"},
+      {"id": 102, "username": "Bruno Lima", "email": "bruno@example.com"}
+    ],
+    "5002": [{"id": 101, "username": "Ana Pérez", "email": "ana@example.com"}],
+    "5003": []
+  },
+  "generated": {"list": "5003", "count": 130},
+  "tasks": [
+    {
+      "id": "86a1",
+      "custom_id": null,
+      "name": "Sign in with passkeys",
+      "markdown_description": "## Scope\n\nA person signs in with a passkey.\n\n- [ ] options\n- [ ] verify",
+      "description": "Scope\n\nA person signs in with a passkey.",
+      "status": {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"},
+      "date_updated": "1793700000000",
+      "date_closed": null,
+      "archived": false,
+      "parent": null,
+      "url": "https://app.clickup.com/t/86a1",
+      "list": {"id": "5001", "name": "Sprint 1"},
+      "folder": {"id": "6001", "name": "Roadmap"},
+      "space": {"id": "7001"},
+      "tags": [{"name": "backend"}],
+      "assignees": [{"id": 101, "username": "Ana Pérez", "email": "ana@example.com"}]
+    },
+    {
+      "id": "86a2",
+      "custom_id": null,
+      "name": "Board columns",
+      "markdown_description": "Columns by computed state.",
+      "description": "Columns by computed state.",
+      "status": {"status": "in progress", "type": "custom", "orderindex": 1, "color": "#4194f6"},
+      "date_updated": "1793700060000",
+      "date_closed": null,
+      "archived": false,
+      "parent": null,
+      "url": "https://app.clickup.com/t/86a2",
+      "list": {"id": "5001", "name": "Sprint 1"},
+      "folder": {"id": "6001", "name": "Roadmap"},
+      "space": {"id": "7001"},
+      "tags": [{"name": "web"}],
+      "assignees": [{"id": 102, "username": "Bruno Lima", "email": "bruno@example.com"}]
+    },
+    {
+      "id": "86a3",
+      "custom_id": null,
+      "name": "Old spike",
+      "markdown_description": "",
+      "description": "",
+      "status": {"status": "complete", "type": "closed", "orderindex": 2, "color": "#6bc950"},
+      "date_updated": "1793600000000",
+      "date_closed": "1793600000000",
+      "archived": false,
+      "parent": null,
+      "url": "https://app.clickup.com/t/86a3",
+      "list": {"id": "5001", "name": "Sprint 1"},
+      "folder": {"id": "6001", "name": "Roadmap"},
+      "space": {"id": "7001"},
+      "tags": [],
+      "assignees": []
+    },
+    {
+      "id": "86a4",
+      "custom_id": null,
+      "name": "Tests for passkey sign-in",
+      "markdown_description": "Unit and e2e.",
+      "description": "Unit and e2e.",
+      "status": {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"},
+      "date_updated": "1793700120000",
+      "date_closed": null,
+      "archived": false,
+      "parent": "86a1",
+      "url": "https://app.clickup.com/t/86a4",
+      "list": {"id": "5001", "name": "Sprint 1"},
+      "folder": {"id": "6001", "name": "Roadmap"},
+      "space": {"id": "7001"},
+      "tags": [{"name": "backend"}],
+      "assignees": [{"id": 101, "username": "Ana Pérez", "email": "ana@example.com"}]
+    },
+    {
+      "id": "86a5",
+      "custom_id": null,
+      "name": "Archived idea",
+      "markdown_description": "",
+      "description": "",
+      "status": {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"},
+      "date_updated": "1793500000000",
+      "date_closed": null,
+      "archived": true,
+      "parent": null,
+      "url": "https://app.clickup.com/t/86a5",
+      "list": {"id": "5001", "name": "Sprint 1"},
+      "folder": {"id": "6001", "name": "Roadmap"},
+      "space": {"id": "7001"},
+      "tags": [],
+      "assignees": []
+    },
+    {
+      "id": "86b1",
+      "custom_id": null,
+      "name": "Triage the inbox",
+      "markdown_description": "Weekly.",
+      "description": "Weekly.",
+      "status": {"status": "to do", "type": "open", "orderindex": 0, "color": "#d3d3d3"},
+      "date_updated": "1793700180000",
+      "date_closed": null,
+      "archived": false,
+      "parent": null,
+      "url": "https://app.clickup.com/t/86b1",
+      "list": {"id": "5002", "name": "Inbox"},
+      "folder": {"id": "6002", "name": "hidden", "hidden": true},
+      "space": {"id": "7001"},
+      "tags": [],
+      "assignees": [{"id": 101, "username": "Ana Pérez", "email": "ana@example.com"}]
+    }
+  ]
+}

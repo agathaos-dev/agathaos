@@ -1,0 +1,339 @@
+{
+  "synthetic": true,
+  "labels_semantics": "replace",
+  "stories": [
+    {
+      "entity_type": "story",
+      "id": 101,
+      "name": "Retry failed charges",
+      "description": "## Scope\nRetry a failed charge with backoff.\n\n## Acceptance\n- three retries at most\n- each retry is logged",
+      "epic_id": 500,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/101",
+      "labels": [
+        {
+          "entity_type": "label",
+          "id": 9001,
+          "name": "backend",
+          "color": "#1f6feb",
+          "archived": false
+        }
+      ],
+      "label_ids": [
+        9001
+      ],
+      "updated_at": "2026-10-25T14:00:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000001",
+      "iteration_id": 7,
+      "workflow_state_id": 500001,
+      "owner_ids": [
+        "6a0b1c2d-0000-4000-8000-0000000000a1"
+      ],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 102,
+      "name": "Show retry status to the customer",
+      "description": "The receipt page shows how many retries are left.",
+      "epic_id": 500,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/102",
+      "labels": [],
+      "label_ids": [],
+      "updated_at": "2026-10-25T14:05:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000001",
+      "iteration_id": 7,
+      "workflow_state_id": 500002,
+      "owner_ids": [
+        "6a0b1c2d-0000-4000-8000-0000000000b2"
+      ],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 103,
+      "name": "Spike: card networks' retry rules",
+      "description": "",
+      "epic_id": 500,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/103",
+      "labels": [
+        {
+          "entity_type": "label",
+          "id": 9002,
+          "name": "spike",
+          "color": "#d29922",
+          "archived": false
+        },
+        {
+          "entity_type": "label",
+          "id": 9003,
+          "name": "agatha:open",
+          "archived": false
+        }
+      ],
+      "label_ids": [
+        9002,
+        9003
+      ],
+      "updated_at": "2026-10-25T14:10:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000001",
+      "iteration_id": null,
+      "workflow_state_id": 500001,
+      "owner_ids": [],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 104,
+      "name": "Old idea, archived",
+      "description": "Dropped.",
+      "epic_id": 500,
+      "archived": true,
+      "app_url": "https://app.shortcut.com/agatha-test/story/104",
+      "labels": [],
+      "label_ids": [],
+      "updated_at": "2026-10-25T14:15:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000001",
+      "iteration_id": null,
+      "workflow_state_id": 500001,
+      "owner_ids": [],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 201,
+      "name": "A story of an epic nobody mapped",
+      "description": "Not imported.",
+      "epic_id": 600,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/201",
+      "labels": [],
+      "label_ids": [],
+      "updated_at": "2026-10-25T14:20:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000002",
+      "iteration_id": null,
+      "workflow_state_id": 500001,
+      "owner_ids": [],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 301,
+      "name": "Board columns by computed state",
+      "description": "Columns come from the projection, never typed by hand.",
+      "epic_id": null,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/301",
+      "labels": [
+        {
+          "entity_type": "label",
+          "id": 9004,
+          "name": "web",
+          "color": "#8957e5",
+          "archived": false
+        }
+      ],
+      "label_ids": [
+        9004
+      ],
+      "updated_at": "2026-10-25T15:00:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000002",
+      "iteration_id": 7,
+      "workflow_state_id": 500001,
+      "owner_ids": [
+        "6a0b1c2d-0000-4000-8000-0000000000a1"
+      ],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 302,
+      "name": "Keyboard shortcuts on the board",
+      "description": "",
+      "epic_id": null,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/302",
+      "labels": [
+        {
+          "entity_type": "label",
+          "id": 9004,
+          "name": "web",
+          "color": "#8957e5",
+          "archived": false
+        }
+      ],
+      "label_ids": [
+        9004
+      ],
+      "updated_at": "2026-10-25T15:05:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000002",
+      "iteration_id": 7,
+      "workflow_state_id": 500002,
+      "owner_ids": [
+        "6a0b1c2d-0000-4000-8000-0000000000b2"
+      ],
+      "completed": false
+    },
+    {
+      "entity_type": "story",
+      "id": 303,
+      "name": "Dark theme contrast fixes",
+      "description": "Every text passes WCAG AA.",
+      "epic_id": null,
+      "archived": false,
+      "app_url": "https://app.shortcut.com/agatha-test/story/303",
+      "labels": [],
+      "label_ids": [],
+      "updated_at": "2026-10-25T15:10:00Z",
+      "group_id": "5f0a1b2c-0000-4000-8000-000000000002",
+      "iteration_id": null,
+      "workflow_state_id": 500003,
+      "owner_ids": [
+        "6a0b1c2d-0000-4000-8000-0000000000a1"
+      ],
+      "completed": true
+    }
+  ],
+  "workspace": {
+    "member": {
+      "id": "6a0b1c2d-0000-4000-8000-0000000000ff",
+      "name": "Agatha bot",
+      "mention_name": "agatha",
+      "role": "member",
+      "is_owner": false,
+      "workspace2": {
+        "id": "5e00aaaa-0000-4000-8000-000000000000",
+        "name": "Agatha test",
+        "url_slug": "agatha-test"
+      }
+    },
+    "groups": [
+      {
+        "id": "5f0a1b2c-0000-4000-8000-000000000001",
+        "name": "Payments",
+        "mention_name": "payments",
+        "archived": false
+      },
+      {
+        "id": "5f0a1b2c-0000-4000-8000-000000000002",
+        "name": "Web",
+        "mention_name": "web",
+        "archived": false
+      }
+    ],
+    "epics": [
+      {
+        "id": 500,
+        "name": "Card retries",
+        "archived": false,
+        "completed": false,
+        "app_url": "https://app.shortcut.com/agatha-test/epic/500"
+      },
+      {
+        "id": 600,
+        "name": "Refunds",
+        "archived": false,
+        "completed": false,
+        "app_url": "https://app.shortcut.com/agatha-test/epic/600"
+      },
+      {
+        "id": 700,
+        "name": "Old launch",
+        "archived": true,
+        "completed": true,
+        "app_url": "https://app.shortcut.com/agatha-test/epic/700"
+      }
+    ],
+    "iterations": [
+      {
+        "id": 7,
+        "name": "Sprint 7",
+        "status": "started",
+        "start_date": "2026-10-20",
+        "end_date": "2026-11-03"
+      },
+      {
+        "id": 6,
+        "name": "Sprint 6",
+        "status": "done",
+        "start_date": "2026-10-06",
+        "end_date": "2026-10-19"
+      }
+    ],
+    "workflows": [
+      {
+        "id": 500000,
+        "name": "Engineering",
+        "team_id": 1,
+        "states": [
+          {
+            "id": 500001,
+            "name": "Backlog",
+            "type": "unstarted",
+            "position": 0
+          },
+          {
+            "id": 500002,
+            "name": "In Development",
+            "type": "started",
+            "position": 1
+          },
+          {
+            "id": 500003,
+            "name": "Done",
+            "type": "done",
+            "position": 2
+          }
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "entity_type": "label",
+        "id": 9001,
+        "name": "backend",
+        "archived": false
+      },
+      {
+        "entity_type": "label",
+        "id": 9002,
+        "name": "spike",
+        "archived": false
+      },
+      {
+        "entity_type": "label",
+        "id": 9004,
+        "name": "web",
+        "archived": false
+      },
+      {
+        "entity_type": "label",
+        "id": 9003,
+        "name": "agatha:open",
+        "archived": false
+      }
+    ],
+    "members": [
+      {
+        "id": "6a0b1c2d-0000-4000-8000-0000000000a1",
+        "disabled": false,
+        "profile": {
+          "name": "Ana Pérez",
+          "mention_name": "ana",
+          "deactivated": false
+        }
+      },
+      {
+        "id": "6a0b1c2d-0000-4000-8000-0000000000b2",
+        "disabled": false,
+        "profile": {
+          "name": "Bruno Lima",
+          "mention_name": "bruno",
+          "deactivated": false
+        }
+      }
+    ]
+  }
+}

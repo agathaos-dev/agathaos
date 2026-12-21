@@ -1,0 +1,144 @@
+project_root file:///repo
+tool agatha-scan scip-python 0.6.8
+document shop/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . shop/__init__:
+  symbol scip-python python . . shop/__init__:
+document shop/api/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.api`/__init__:
+  symbol scip-python python . . `shop.api`/__init__:
+document shop/api/orders.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.api.orders`/__init__:
+  2:5-2:27 roles=8 scip-python python . . `shop.services.ordering`/__init__:
+  2:35-2:40 roles=8 scip-python python . . `shop.services.ordering`/place().
+  5:4-5:14 roles=1 scip-python python . . `shop.api.orders`/post_order().
+  5:15-5:23 roles=1 scip-python python . . `shop.api.orders`/post_order().(order_id)
+  5:25-5:28 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  5:30-5:36 roles=1 scip-python python . . `shop.api.orders`/post_order().(amount)
+  5:38-5:41 roles=8 scip-python python python-stdlib 3.11 builtins/int#
+  5:46-5:49 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  6:11-6:16 roles=8 scip-python python . . `shop.services.ordering`/place().
+  6:17-6:25 roles=8 scip-python python . . `shop.api.orders`/post_order().(order_id)
+  6:27-6:33 roles=8 scip-python python . . `shop.api.orders`/post_order().(amount)
+  symbol scip-python python . . `shop.api.orders`/__init__:
+  symbol scip-python python . . `shop.api.orders`/post_order().
+  symbol scip-python python . . `shop.api.orders`/post_order().(amount)
+  symbol scip-python python . . `shop.api.orders`/post_order().(order_id)
+document shop/db/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.db`/__init__:
+  symbol scip-python python . . `shop.db`/__init__:
+document shop/db/connection.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.db.connection`/__init__:
+  3:4-3:11 roles=1 scip-python python . . `shop.db.connection`/connect().
+  3:12-3:15 roles=1 scip-python python . . `shop.db.connection`/connect().(url)
+  3:17-3:20 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  3:25-3:29 roles=8 scip-python python python-stdlib 3.11 builtins/dict#
+  3:30-3:33 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  3:35-3:38 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  4:19-4:22 roles=8 scip-python python . . `shop.db.connection`/connect().(url)
+  symbol scip-python python . . `shop.db.connection`/__init__:
+  symbol scip-python python . . `shop.db.connection`/connect().
+  symbol scip-python python . . `shop.db.connection`/connect().(url)
+document shop/domain/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.domain`/__init__:
+  symbol scip-python python . . `shop.domain`/__init__:
+document shop/domain/order.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.domain.order`/__init__:
+  3:6-3:11 roles=1 scip-python python . . `shop.domain.order`/Order#
+  4:8-4:16 roles=1 scip-python python . . `shop.domain.order`/Order#__init__().
+  4:17-4:21 roles=1 scip-python python . . `shop.domain.order`/Order#__init__().(self)
+  4:23-4:31 roles=1 scip-python python . . `shop.domain.order`/Order#__init__().(order_id)
+  4:33-4:36 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  4:38-4:44 roles=1 scip-python python . . `shop.domain.order`/Order#__init__().(amount)
+  4:46-4:49 roles=8 scip-python python python-stdlib 3.11 builtins/int#
+  5:8-5:12 roles=8 scip-python python . . `shop.domain.order`/Order#__init__().(self)
+  5:13-5:21 roles=1 scip-python python . . `shop.domain.order`/Order#order_id.
+  5:24-5:32 roles=8 scip-python python . . `shop.domain.order`/Order#__init__().(order_id)
+  6:8-6:12 roles=8 scip-python python . . `shop.domain.order`/Order#__init__().(self)
+  6:13-6:19 roles=1 scip-python python . . `shop.domain.order`/Order#amount.
+  6:22-6:28 roles=8 scip-python python . . `shop.domain.order`/Order#__init__().(amount)
+  symbol scip-python python . . `shop.domain.order`/Order#
+  symbol scip-python python . . `shop.domain.order`/Order#__init__().
+  symbol scip-python python . . `shop.domain.order`/Order#__init__().(amount)
+  symbol scip-python python . . `shop.domain.order`/Order#__init__().(order_id)
+  symbol scip-python python . . `shop.domain.order`/Order#__init__().(self)
+  symbol scip-python python . . `shop.domain.order`/Order#amount.
+  symbol scip-python python . . `shop.domain.order`/Order#order_id.
+  symbol scip-python python . . `shop.domain.order`/__init__:
+document shop/inventory/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.inventory`/__init__:
+  symbol scip-python python . . `shop.inventory`/__init__:
+document shop/inventory/stock.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.inventory.stock`/__init__:
+  3:4-3:11 roles=1 scip-python python . . `shop.inventory.stock`/reserve().
+  3:12-3:20 roles=1 scip-python python . . `shop.inventory.stock`/reserve().(order_id)
+  3:22-3:25 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  3:30-3:34 roles=8 scip-python python python-stdlib 3.11 builtins/bool#
+  4:11-4:19 roles=8 scip-python python . . `shop.inventory.stock`/reserve().(order_id)
+  symbol scip-python python . . `shop.inventory.stock`/__init__:
+  symbol scip-python python . . `shop.inventory.stock`/reserve().
+  symbol scip-python python . . `shop.inventory.stock`/reserve().(order_id)
+document shop/payments/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.payments`/__init__:
+  symbol scip-python python . . `shop.payments`/__init__:
+document shop/payments/charge.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.payments.charge`/__init__:
+  2:5-2:22 roles=8 scip-python python . . `shop.domain.order`/__init__:
+  2:30-2:35 roles=8 scip-python python . . `shop.domain.order`/Order#
+  5:4-5:10 roles=1 scip-python python . . `shop.payments.charge`/charge().
+  5:11-5:16 roles=1 scip-python python . . `shop.payments.charge`/charge().(order)
+  5:18-5:23 roles=8 scip-python python . . `shop.domain.order`/Order#
+  5:28-5:31 roles=8 scip-python python python-stdlib 3.11 builtins/int#
+  6:11-6:16 roles=8 scip-python python . . `shop.payments.charge`/charge().(order)
+  6:17-6:23 roles=8 scip-python python . . `shop.domain.order`/Order#amount.
+  symbol scip-python python . . `shop.payments.charge`/__init__:
+  symbol scip-python python . . `shop.payments.charge`/charge().
+  symbol scip-python python . . `shop.payments.charge`/charge().(order)
+document shop/repo/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.repo`/__init__:
+  symbol scip-python python . . `shop.repo`/__init__:
+document shop/repo/orders.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.repo.orders`/__init__:
+  2:5-2:23 roles=8 scip-python python . . `shop.db.connection`/__init__:
+  2:31-2:38 roles=8 scip-python python . . `shop.db.connection`/connect().
+  3:5-3:22 roles=8 scip-python python . . `shop.domain.order`/__init__:
+  3:30-3:35 roles=8 scip-python python . . `shop.domain.order`/Order#
+  6:4-6:8 roles=1 scip-python python . . `shop.repo.orders`/save().
+  6:9-6:14 roles=1 scip-python python . . `shop.repo.orders`/save().(order)
+  6:16-6:21 roles=8 scip-python python . . `shop.domain.order`/Order#
+  6:26-6:29 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  7:4-7:14 roles=1 local 0
+  7:17-7:24 roles=8 scip-python python . . `shop.db.connection`/connect().
+  8:11-8:21 roles=8 local 0
+  8:37-8:42 roles=8 scip-python python . . `shop.repo.orders`/save().(order)
+  8:43-8:51 roles=8 scip-python python . . `shop.domain.order`/Order#order_id.
+  symbol local 0
+  symbol scip-python python . . `shop.repo.orders`/__init__:
+  symbol scip-python python . . `shop.repo.orders`/save().
+  symbol scip-python python . . `shop.repo.orders`/save().(order)
+document shop/services/__init__.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.services`/__init__:
+  symbol scip-python python . . `shop.services`/__init__:
+document shop/services/ordering.py Python
+  0:0-0:0 roles=1 scip-python python . . `shop.services.ordering`/__init__:
+  2:5-2:22 roles=8 scip-python python . . `shop.domain.order`/__init__:
+  2:30-2:35 roles=8 scip-python python . . `shop.domain.order`/Order#
+  3:5-3:21 roles=8 scip-python python . . `shop.repo.orders`/__init__:
+  3:29-3:33 roles=8 scip-python python . . `shop.repo.orders`/save().
+  6:4-6:9 roles=1 scip-python python . . `shop.services.ordering`/place().
+  6:10-6:18 roles=1 scip-python python . . `shop.services.ordering`/place().(order_id)
+  6:20-6:23 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  6:25-6:31 roles=1 scip-python python . . `shop.services.ordering`/place().(amount)
+  6:33-6:36 roles=8 scip-python python python-stdlib 3.11 builtins/int#
+  6:41-6:44 roles=8 scip-python python python-stdlib 3.11 builtins/str#
+  7:11-7:15 roles=8 scip-python python . . `shop.repo.orders`/save().
+  7:16-7:21 roles=8 scip-python python . . `shop.domain.order`/Order#
+  7:22-7:30 roles=8 scip-python python . . `shop.services.ordering`/place().(order_id)
+  7:32-7:38 roles=8 scip-python python . . `shop.services.ordering`/place().(amount)
+  symbol scip-python python . . `shop.services.ordering`/__init__:
+  symbol scip-python python . . `shop.services.ordering`/place().
+  symbol scip-python python . . `shop.services.ordering`/place().(amount)
+  symbol scip-python python . . `shop.services.ordering`/place().(order_id)
+external scip-python python python-stdlib 3.11 builtins/bool#
+external scip-python python python-stdlib 3.11 builtins/dict#
+external scip-python python python-stdlib 3.11 builtins/int#
+external scip-python python python-stdlib 3.11 builtins/str#

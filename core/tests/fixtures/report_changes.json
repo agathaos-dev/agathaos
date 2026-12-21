@@ -1,0 +1,1273 @@
+{
+  "changes": [
+    {
+      "approvals": [
+        {
+          "decision": "sha256:777b202fab3ea438ae465bf1e4f47e518637868cadf5c32c7661821f42e6dd92",
+          "how": "decision.signed",
+          "person": "p_luis"
+        },
+        {
+          "evidence": "sha256:93af3959e7af1d5346506ca800a12e293473ff0ff0a8c93a45c837327795326b",
+          "how": "review",
+          "reviewer": "ana-gh"
+        },
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:32357ff232210f327352b994494924e087f7181e70674304abe9b735edff9011"
+        }
+      ],
+      "changed_files": 2,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:cf1ffe9770a75da0a88be7df1a0e33894c34e159e80d03d18db22d6ebe45ad31"
+          ],
+          "sha": "c101a"
+        },
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:cf1ffe9770a75da0a88be7df1a0e33894c34e159e80d03d18db22d6ebe45ad31"
+          ],
+          "sha": "c101b"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m101"
+        }
+      ],
+      "decisions": [
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:2f5d432becb318c6871d5c423bbf788cc5c90e55fe2fe1a98dfbd3ac163bf3fe",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-21T10:31:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Charges retry with backoff",
+          "why": [
+            "anchor"
+          ]
+        },
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:777b202fab3ea438ae465bf1e4f47e518637868cadf5c32c7661821f42e6dd92",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-21T10:43:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Use idempotency keys",
+          "why": [
+            "implements"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github"
+          },
+          "commits": [
+            "c101b"
+          ],
+          "evidence": "sha256:93af3959e7af1d5346506ca800a12e293473ff0ff0a8c93a45c837327795326b",
+          "kind": "review",
+          "recorded": "2026-10-22T11:40:00Z",
+          "ref": "101/1",
+          "result": "approved",
+          "reviewer": "ana-gh"
+        },
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m101"
+          ],
+          "evidence": "sha256:70aae73cd42b8cdc923d325ee0ea74321197401e3890a5e3d8198a51e05618ea",
+          "kind": "ci",
+          "recorded": "2026-10-22T12:01:00Z",
+          "ref": "9101/1",
+          "result": "success",
+          "workflow": "CI"
+        },
+        {
+          "by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "commits": [],
+          "evidence": "sha256:4f7489b356f97521dea6c3d77c60f175afd895b0defe7c92ab0ae58bb5d0f697",
+          "kind": "tests",
+          "recorded": "2026-10-22T12:30:00Z",
+          "result": "passed"
+        }
+      ],
+      "files": [
+        "app/charges.py",
+        "tests/test_charges.py"
+      ],
+      "files_state": "recorded",
+      "gates": [],
+      "people": [
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-22",
+        "merge_commit": "m101",
+        "merged_at": "2026-10-22T11:55:00Z",
+        "merged_at_source": "forge",
+        "number": 101,
+        "observed": "sha256:b36e97a5285122d3ad803d7e0bb0a22e6e56ff366a6b5d0a68d6a5a7b81bf885",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "ended": "2026-10-24T12:00:00Z",
+          "session": "sha256:cf1ffe9770a75da0a88be7df1a0e33894c34e159e80d03d18db22d6ebe45ad31",
+          "started": "2026-10-21T13:00:00Z",
+          "state": "ended",
+          "task": "sha256:32357ff232210f327352b994494924e087f7181e70674304abe9b735edff9011",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [
+            "sha256:777b202fab3ea438ae465bf1e4f47e518637868cadf5c32c7661821f42e6dd92"
+          ],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:32357ff232210f327352b994494924e087f7181e70674304abe9b735edff9011",
+          "title": "Retry failed charges"
+        }
+      ],
+      "tools": [
+        "claude-code"
+      ]
+    },
+    {
+      "approvals": [
+        {
+          "decision": "sha256:777b202fab3ea438ae465bf1e4f47e518637868cadf5c32c7661821f42e6dd92",
+          "how": "decision.signed",
+          "person": "p_luis"
+        },
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:32357ff232210f327352b994494924e087f7181e70674304abe9b735edff9011"
+        }
+      ],
+      "changed_files": 1,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:cf1ffe9770a75da0a88be7df1a0e33894c34e159e80d03d18db22d6ebe45ad31"
+          ],
+          "sha": "c102"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m102"
+        }
+      ],
+      "decisions": [
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:1c163ba71efc5070d7a85d82ed781e8aa7a6f9c4568a380ada8a469554aa0b7a",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-21T10:37:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "core must not depend on node",
+          "why": [
+            "gate"
+          ]
+        },
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:777b202fab3ea438ae465bf1e4f47e518637868cadf5c32c7661821f42e6dd92",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-21T10:43:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Use idempotency keys",
+          "why": [
+            "implements"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "commits": [],
+          "evidence": "sha256:4f7489b356f97521dea6c3d77c60f175afd895b0defe7c92ab0ae58bb5d0f697",
+          "kind": "tests",
+          "recorded": "2026-10-22T12:30:00Z",
+          "result": "passed"
+        },
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m102"
+          ],
+          "evidence": "sha256:80468b7884f8ab82ff2e7ba273ef29fcccb74d85b0b7081a32201ce12a0e9d08",
+          "kind": "ci",
+          "recorded": "2026-10-22T13:01:00Z",
+          "ref": "9102/1",
+          "result": "success",
+          "workflow": "CI"
+        }
+      ],
+      "files": [
+        "core/x.py"
+      ],
+      "files_state": "recorded",
+      "gates": [
+        {
+          "commit": "c102",
+          "evaluation": "sha256:877fc09f274d657f53aa59e75c2a94b83a4fdb16231e87527114e7895465c8bf",
+          "evaluator": "k_ci",
+          "gate": "sha256:6679f71a528017940454821327c6cceb78eb51f70b39f3048eb45d845be2fea8",
+          "point": "merge",
+          "result": "passed",
+          "rule_versions": [
+            "sha256:1c163ba71efc5070d7a85d82ed781e8aa7a6f9c4568a380ada8a469554aa0b7a"
+          ],
+          "target": "pr:github.com/acme/api#102",
+          "violations": 0
+        }
+      ],
+      "people": [
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-22",
+        "merge_commit": "m102",
+        "merged_at": "2026-10-22T12:55:00Z",
+        "merged_at_source": "forge",
+        "number": 102,
+        "observed": "sha256:74dcdf998eaa77c824874a1bee244df0fc1dfb53c78c29195ba845f293aeaee1",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "ended": "2026-10-24T12:00:00Z",
+          "session": "sha256:cf1ffe9770a75da0a88be7df1a0e33894c34e159e80d03d18db22d6ebe45ad31",
+          "started": "2026-10-21T13:00:00Z",
+          "state": "ended",
+          "task": "sha256:32357ff232210f327352b994494924e087f7181e70674304abe9b735edff9011",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [
+            "sha256:777b202fab3ea438ae465bf1e4f47e518637868cadf5c32c7661821f42e6dd92"
+          ],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:32357ff232210f327352b994494924e087f7181e70674304abe9b735edff9011",
+          "title": "Retry failed charges"
+        }
+      ],
+      "tools": [
+        "claude-code"
+      ]
+    },
+    {
+      "approvals": [
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:159a1bd3f3d6d8c7f577f35c9789550cc51d29ff2a1d75caf1472f107805ee5f"
+        }
+      ],
+      "changed_files": 1,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:6d315a6a4378a55ccddd8ef8815e6a011d4c859e5eb8658ba98e7e51f4559662"
+          ],
+          "sha": "c103"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m103"
+        }
+      ],
+      "decisions": [],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github"
+          },
+          "commits": [
+            "c103"
+          ],
+          "evidence": "sha256:94f2332c3d721de576fd8aa6b664cd9dfe681f5bd65ee6792d5419655eedbbc6",
+          "kind": "review",
+          "recorded": "2026-10-22T13:40:00Z",
+          "ref": "103/1",
+          "result": "commented",
+          "reviewer": "lu-gh"
+        },
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m103"
+          ],
+          "evidence": "sha256:433d995ebe9181d344afd7f85337a6aa1fd75b848968e06676ec183dba8c337f",
+          "kind": "ci",
+          "recorded": "2026-10-22T14:01:00Z",
+          "ref": "9103/1",
+          "result": "failure",
+          "workflow": "CI"
+        },
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "c103"
+          ],
+          "evidence": "sha256:16474839391f4efb94384cf7859559405e1e972452c6ebdde0f0a598e530833a",
+          "kind": "ci",
+          "recorded": "2026-10-22T14:06:00Z",
+          "ref": "9103/2",
+          "result": "success",
+          "workflow": "CI"
+        },
+        {
+          "by": {
+            "kind": "system",
+            "source": "sarif"
+          },
+          "commits": [
+            "c103"
+          ],
+          "counts": {
+            "error": 0,
+            "none": 0,
+            "note": 0,
+            "warning": 2
+          },
+          "evidence": "sha256:52644d0c92f651f7d3c95be29557b6097025033ab5a39e859bb83b48e197bbb4",
+          "kind": "analysis",
+          "new": 1,
+          "recorded": "2026-10-22T14:12:00Z",
+          "ref": "c103/sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "result": "warning",
+          "source": "semgrep"
+        }
+      ],
+      "files": [
+        "app/refunds.py"
+      ],
+      "files_state": "recorded",
+      "gates": [],
+      "people": [
+        "p_ana",
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-22",
+        "merge_commit": "m103",
+        "merged_at": "2026-10-22T13:55:00Z",
+        "merged_at_source": "forge",
+        "number": 103,
+        "observed": "sha256:f181a02921b0062c1402cd665077178c12c5f1165daed24c6d45b10d1045413a",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_ana",
+            "tool": "codex"
+          },
+          "session": "sha256:6d315a6a4378a55ccddd8ef8815e6a011d4c859e5eb8658ba98e7e51f4559662",
+          "started": "2026-10-21T13:06:00Z",
+          "state": "started",
+          "task": "sha256:159a1bd3f3d6d8c7f577f35c9789550cc51d29ff2a1d75caf1472f107805ee5f",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_ana",
+            "tool": "codex"
+          },
+          "state": "in_review",
+          "task": "sha256:159a1bd3f3d6d8c7f577f35c9789550cc51d29ff2a1d75caf1472f107805ee5f",
+          "title": "Refund flow"
+        }
+      ],
+      "tools": [
+        "codex"
+      ]
+    },
+    {
+      "approvals": [
+        {
+          "evidence": "sha256:eb8036a59c223c4300c27007e8179b82da79a4f4f8ee11b1d85264d4f530af4f",
+          "how": "review",
+          "reviewer": "lu-gh"
+        },
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:cbfba2456898e6b33221982303ed154f5216db0574fa1246c0bc95c736974149"
+        }
+      ],
+      "changed_files": 1,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:b5565c45602eff047073b1e7ac9e594545b98c38a29bf69114071415e72c523b"
+          ],
+          "sha": "w7"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m7"
+        }
+      ],
+      "decisions": [],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github"
+          },
+          "commits": [
+            "w7"
+          ],
+          "evidence": "sha256:a6d88d60a09487d4374a8ccf2b21e58a08e73f619edb041cdd1635e33e3907ea",
+          "kind": "review",
+          "recorded": "2026-10-22T14:40:00Z",
+          "ref": "7/1",
+          "result": "changes_requested",
+          "reviewer": "lu-gh"
+        },
+        {
+          "by": {
+            "kind": "system",
+            "source": "github"
+          },
+          "commits": [
+            "w7"
+          ],
+          "evidence": "sha256:eb8036a59c223c4300c27007e8179b82da79a4f4f8ee11b1d85264d4f530af4f",
+          "kind": "review",
+          "recorded": "2026-10-22T15:06:00Z",
+          "ref": "7/2",
+          "result": "approved",
+          "reviewer": "lu-gh"
+        }
+      ],
+      "files": [
+        "src/checkout.tsx"
+      ],
+      "files_state": "recorded",
+      "gates": [],
+      "people": [
+        "p_ana",
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-22",
+        "merge_commit": "m7",
+        "merged_at": "2026-10-22T14:55:00Z",
+        "merged_at_source": "forge",
+        "number": 7,
+        "observed": "sha256:7441c7a36fe9ea5ce9eb299da9eb7d8cbf22eb9bc320f2c0181324c7edf75159",
+        "repo": "github.com/acme/web"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "person",
+            "person": "p_ana"
+          },
+          "session": "sha256:b5565c45602eff047073b1e7ac9e594545b98c38a29bf69114071415e72c523b",
+          "started": "2026-10-21T13:12:00Z",
+          "state": "started",
+          "task": "sha256:cbfba2456898e6b33221982303ed154f5216db0574fa1246c0bc95c736974149",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:cbfba2456898e6b33221982303ed154f5216db0574fa1246c0bc95c736974149",
+          "title": "Web checkout"
+        }
+      ],
+      "tools": []
+    },
+    {
+      "approvals": [
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205"
+        }
+      ],
+      "changed_files": 3,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:619a25a6364ba700ba2223d016a1841909e099b6f1551d0cde01a96c2ba85fd3"
+          ],
+          "sha": "c104"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m104"
+        }
+      ],
+      "decisions": [
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:2f5d432becb318c6871d5c423bbf788cc5c90e55fe2fe1a98dfbd3ac163bf3fe",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-21T10:31:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Charges retry with backoff",
+          "why": [
+            "anchor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m104"
+          ],
+          "evidence": "sha256:9626d91433bad21b116a9c4063801158cea8282597bb4e56e15b3220e4b2aa1f",
+          "kind": "ci",
+          "recorded": "2026-10-22T16:01:00Z",
+          "ref": "9104/1",
+          "result": "failure",
+          "workflow": "CI"
+        }
+      ],
+      "files": [
+        "app/charges.py",
+        "docs/charges.md"
+      ],
+      "files_state": "truncated",
+      "gates": [
+        {
+          "commit": "m108",
+          "evaluation": "sha256:79ebe4866defe4c36bfd31ccc2a37f23e921ad7a4611fb71f40e8ef59bcfdcbd",
+          "evaluator": "k_ci",
+          "gate": "sha256:78e77eff0ea06c61f5eb4567f98e00e6bf2f2d345bc0efe00fc80b6b6b3ebde7",
+          "point": "close",
+          "result": "failed",
+          "rule_versions": [],
+          "target": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205",
+          "violations": 0
+        }
+      ],
+      "people": [
+        "p_ana",
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-22",
+        "merge_commit": "m104",
+        "merged_at": "2026-10-22T15:55:00Z",
+        "merged_at_source": "forge",
+        "number": 104,
+        "observed": "sha256:3d9d6168ae56b18bd4b5252eb896a549f28a6e2493867da787820e44787305a2",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_ana",
+            "tool": "copilot"
+          },
+          "session": "sha256:619a25a6364ba700ba2223d016a1841909e099b6f1551d0cde01a96c2ba85fd3",
+          "started": "2026-10-21T13:18:00Z",
+          "state": "started",
+          "task": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205",
+          "title": "Charge docs"
+        }
+      ],
+      "tools": [
+        "copilot"
+      ]
+    },
+    {
+      "approvals": [],
+      "changed_files": null,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [],
+          "sha": "c105"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m105"
+        }
+      ],
+      "decisions": [],
+      "evidence": [],
+      "files": null,
+      "files_state": "not_recorded",
+      "gates": [],
+      "people": [],
+      "pr": {
+        "day": "2026-10-22",
+        "merge_commit": "m105",
+        "merged_at": "2026-10-22T17:00:00Z",
+        "merged_at_source": "observed",
+        "number": 105,
+        "observed": "sha256:65c66ea4f12a645fc4214f04330ab8ce4f0291fa2b09ef595f893e73573cc2f9",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [],
+      "tasks": [],
+      "tools": []
+    },
+    {
+      "approvals": [
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:68029667a4b6f5052ba174992ebbf1ba54eaf160d44a1f48c490cdb3efdc8171"
+        }
+      ],
+      "changed_files": 1,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:c24fe4cebed6421b09158e29d929389b0ae6535757cab667b42e8ef3b7e4cc7a"
+          ],
+          "sha": "c106"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m106"
+        }
+      ],
+      "decisions": [
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:9ec53d1438c84a4dcca26da9ec964214831f07c14821eb2a3b2945f6be9c1887",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-22T18:01:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Move to the new ledger",
+          "why": [
+            "anchor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m106"
+          ],
+          "evidence": "sha256:0ab2eec506888afb9cd6d6db8d8b6841a1d85e4cc62a1047ff71d18c554f5bc3",
+          "kind": "ci",
+          "recorded": "2026-10-23T12:01:00Z",
+          "ref": "9106/1",
+          "result": "success",
+          "workflow": "CI"
+        }
+      ],
+      "files": [
+        "app/ledger.py"
+      ],
+      "files_state": "recorded",
+      "gates": [],
+      "people": [
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-23",
+        "merge_commit": "m106",
+        "merged_at": "2026-10-23T11:55:00Z",
+        "merged_at_source": "forge",
+        "number": 106,
+        "observed": "sha256:6ff9cb19fe3b017dbb5a1cb14ba4c694ac96d8a9fe98b8f24d1cd69f633e761e",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "session": "sha256:c24fe4cebed6421b09158e29d929389b0ae6535757cab667b42e8ef3b7e4cc7a",
+          "started": "2026-10-21T13:24:00Z",
+          "state": "started",
+          "task": "sha256:68029667a4b6f5052ba174992ebbf1ba54eaf160d44a1f48c490cdb3efdc8171",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:68029667a4b6f5052ba174992ebbf1ba54eaf160d44a1f48c490cdb3efdc8171",
+          "title": "Ledger migration"
+        }
+      ],
+      "tools": [
+        "claude-code"
+      ]
+    },
+    {
+      "approvals": [
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:68029667a4b6f5052ba174992ebbf1ba54eaf160d44a1f48c490cdb3efdc8171"
+        }
+      ],
+      "changed_files": 1,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:c24fe4cebed6421b09158e29d929389b0ae6535757cab667b42e8ef3b7e4cc7a"
+          ],
+          "sha": "c107"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m107"
+        }
+      ],
+      "decisions": [
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:9ec53d1438c84a4dcca26da9ec964214831f07c14821eb2a3b2945f6be9c1887",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-22T18:01:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Move to the new ledger",
+          "why": [
+            "anchor"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m107"
+          ],
+          "evidence": "sha256:07dc452f9306627b33aa54d499ea7d546c3ca588f8785a95810aa2f719d6fe6a",
+          "kind": "ci",
+          "recorded": "2026-10-23T13:01:00Z",
+          "ref": "9107/1",
+          "result": "success",
+          "workflow": "CI"
+        }
+      ],
+      "files": [
+        "app/ledger.py"
+      ],
+      "files_state": "recorded",
+      "gates": [],
+      "people": [
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-23",
+        "merge_commit": "m107",
+        "merged_at": "2026-10-23T12:55:00Z",
+        "merged_at_source": "forge",
+        "number": 107,
+        "observed": "sha256:eb904122440270411bdcd85c5732a7256a2aa4b8b11f4943ce77a98d612aa5cf",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "session": "sha256:c24fe4cebed6421b09158e29d929389b0ae6535757cab667b42e8ef3b7e4cc7a",
+          "started": "2026-10-21T13:24:00Z",
+          "state": "started",
+          "task": "sha256:68029667a4b6f5052ba174992ebbf1ba54eaf160d44a1f48c490cdb3efdc8171",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:68029667a4b6f5052ba174992ebbf1ba54eaf160d44a1f48c490cdb3efdc8171",
+          "title": "Ledger migration"
+        }
+      ],
+      "tools": [
+        "claude-code"
+      ]
+    },
+    {
+      "approvals": [
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:cbfba2456898e6b33221982303ed154f5216db0574fa1246c0bc95c736974149"
+        }
+      ],
+      "changed_files": 1,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:b5565c45602eff047073b1e7ac9e594545b98c38a29bf69114071415e72c523b"
+          ],
+          "sha": "w8"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m8"
+        }
+      ],
+      "decisions": [],
+      "evidence": [
+        {
+          "by": {
+            "kind": "system",
+            "source": "github-actions"
+          },
+          "commits": [
+            "m8"
+          ],
+          "evidence": "sha256:9a9540a89f50d34501e3f79adc8d42e0c18a53eb473cef98f05be0da2ebfe0d7",
+          "kind": "ci",
+          "recorded": "2026-10-23T15:01:00Z",
+          "ref": "98/1",
+          "result": "success",
+          "workflow": "CI"
+        }
+      ],
+      "files": [
+        "src/cart.tsx"
+      ],
+      "files_state": "recorded",
+      "gates": [],
+      "people": [
+        "p_ana",
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-23",
+        "merge_commit": "m8",
+        "merged_at": "2026-10-23T14:55:00Z",
+        "merged_at_source": "forge",
+        "number": 8,
+        "observed": "sha256:2ebba40c221276de2a8be9fce7238709512671595acb28ddb9d32596418889c1",
+        "repo": "github.com/acme/web"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "person",
+            "person": "p_ana"
+          },
+          "session": "sha256:b5565c45602eff047073b1e7ac9e594545b98c38a29bf69114071415e72c523b",
+          "started": "2026-10-21T13:12:00Z",
+          "state": "started",
+          "task": "sha256:cbfba2456898e6b33221982303ed154f5216db0574fa1246c0bc95c736974149",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:cbfba2456898e6b33221982303ed154f5216db0574fa1246c0bc95c736974149",
+          "title": "Web checkout"
+        }
+      ],
+      "tools": []
+    },
+    {
+      "approvals": [
+        {
+          "how": "task.created",
+          "person": "p_luis",
+          "task": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205"
+        }
+      ],
+      "changed_files": null,
+      "commits": [
+        {
+          "merge": false,
+          "sessions": [
+            "sha256:619a25a6364ba700ba2223d016a1841909e099b6f1551d0cde01a96c2ba85fd3"
+          ],
+          "sha": "c108"
+        },
+        {
+          "merge": true,
+          "sessions": [],
+          "sha": "m108"
+        }
+      ],
+      "decisions": [
+        {
+          "alternative": "Yes",
+          "choice": 0,
+          "decision": "sha256:d45129e43140926129e2e8964e72f428f0125b78a82921b4f093af95cd4f5650",
+          "proposed_by": {
+            "kind": "agent",
+            "person": "p_luis",
+            "tool": "claude-code"
+          },
+          "scope": "team",
+          "signed": "2026-10-23T14:01:00Z",
+          "signed_by": [
+            "p_luis"
+          ],
+          "state": "signed",
+          "subject": "Everything in the api",
+          "why": [
+            "anchor"
+          ]
+        }
+      ],
+      "evidence": [],
+      "files": null,
+      "files_state": "not_recorded",
+      "gates": [
+        {
+          "commit": "m108",
+          "evaluation": "sha256:79ebe4866defe4c36bfd31ccc2a37f23e921ad7a4611fb71f40e8ef59bcfdcbd",
+          "evaluator": "k_ci",
+          "gate": "sha256:78e77eff0ea06c61f5eb4567f98e00e6bf2f2d345bc0efe00fc80b6b6b3ebde7",
+          "point": "close",
+          "result": "failed",
+          "rule_versions": [],
+          "target": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205",
+          "violations": 0
+        }
+      ],
+      "people": [
+        "p_ana",
+        "p_luis"
+      ],
+      "pr": {
+        "day": "2026-10-23",
+        "merge_commit": "m108",
+        "merged_at": "2026-10-23T15:55:00Z",
+        "merged_at_source": "forge",
+        "number": 108,
+        "observed": "sha256:ae42140eab790b4f8c9790017c7dd9404da4bb6a6d227665841f87240af53417",
+        "repo": "github.com/acme/api"
+      },
+      "sessions": [
+        {
+          "actor": {
+            "kind": "agent",
+            "person": "p_ana",
+            "tool": "copilot"
+          },
+          "session": "sha256:619a25a6364ba700ba2223d016a1841909e099b6f1551d0cde01a96c2ba85fd3",
+          "started": "2026-10-21T13:18:00Z",
+          "state": "started",
+          "task": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205",
+          "via": [
+            "commit",
+            "task"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "created_by": "p_luis",
+          "implements": [],
+          "initiative": {
+            "id": "sha256:46dd9de116659c9744aa9446c224a671079c0ed7a9eb9f50acb8e3f23be85798",
+            "title": "Payments"
+          },
+          "state": "in_review",
+          "task": "sha256:6a01f8559dbe03e59dab28e755a67fd796c892664909a423e4a99710364be205",
+          "title": "Charge docs"
+        }
+      ],
+      "tools": [
+        "copilot"
+      ]
+    }
+  ],
+  "log": {
+    "at": "sha256:3d6c0cd2406e4bd4c2c696a2b98af82af97cd178e3f6388b1707b7ada10a304a",
+    "events": 89,
+    "invalid_by_authority": 0
+  },
+  "report": "changes",
+  "repos": null,
+  "summary": {
+    "answers": [
+      {
+        "answer": "Every change is a pull request merged on the forge; 10 of 10 are listed here. 2 of 10 have an approving review on the forge. 6 of 10 have a successful CI run on their commits, 2 of 10 recorded tests and 1 of 10 a static analysis. Gates evaluated 3 of 10: 1 of 10 passed every gate and 2 of 10 failed one.",
+        "item": "review",
+        "question": "How are changes reviewed?"
+      },
+      {
+        "answer": "7 of 10 changes involve an agent session (tools: claude-code (4), codex (1), copilot (2)). Each session works on a task a person created, and 10 of 11 commits name their session in an Agatha-Session trailer. Agents propose tasks and decisions but cannot sign decisions, confirm tasks or change roles and keys: those events are valid only when a person signs them with a passkey. 9 of 10 changes belong to a task and 1 of 10 are changes without a task.",
+        "item": "ai_control",
+        "question": "How are AI-generated changes controlled?"
+      },
+      {
+        "answer": "Approvers in this period: forge:ana-gh, forge:lu-gh, p_luis. 9 of 10 changes carry a person's approval in Agatha (the task's creation or a signature on a decision the task implements), 2 of 10 an approving review on the forge, and 1 of 10 none. 5 decisions in force governed these changes; each lists who signed it.",
+        "item": "approval",
+        "question": "Who approves changes?"
+      },
+      {
+        "answer": "In the team's Agatha log: an append-only log of signed events (ed25519 for nodes and agents, passkeys for persons), 89 events when this report was computed, 0 of them stored but flagged invalid by authority. CI runs, reviews and analyses are recorded as evidence events that name the forge's run, review or commit, so each can be checked at its source; `agatha verify` recomputes the state from the log.",
+        "item": "evidence",
+        "question": "Where is evidence kept?"
+      }
+    ],
+    "facts": {
+      "agent_tools": {
+        "claude-code": 4,
+        "codex": 1,
+        "copilot": 2
+      },
+      "approvers": [
+        "forge:ana-gh",
+        "forge:lu-gh",
+        "p_luis"
+      ],
+      "changes": 10,
+      "commits": 11,
+      "commits_with_session": 10,
+      "decisions": 5,
+      "gates_failed": 2,
+      "gates_passed": 1,
+      "merge_time_from_forge": 9,
+      "repos": [
+        "github.com/acme/api",
+        "github.com/acme/web"
+      ],
+      "with_agent_session": 7,
+      "with_analysis": 1,
+      "with_ci_failure_only": 1,
+      "with_ci_success": 6,
+      "with_files_recorded": 8,
+      "with_forge_approval": 2,
+      "with_person_approval": 9,
+      "with_task": 9,
+      "with_tests": 2,
+      "without_approval": 1,
+      "without_gate": 7,
+      "without_task": 1
+    }
+  },
+  "team": {
+    "id": "tm_test",
+    "name": "Test team"
+  },
+  "version": 1,
+  "window": {
+    "from": "2026-10-22",
+    "to": "2026-10-23",
+    "utc_offset": "-03:00"
+  }
+}

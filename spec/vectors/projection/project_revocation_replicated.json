@@ -1,0 +1,402 @@
+{
+  "checkpoints": [
+    {
+      "expect": {
+        "keys": {
+          "k_ana_passkey": {
+            "revoked_by": null
+          }
+        }
+      },
+      "until": "sha256:4b8a552c9b24232ef8bc16b65d4708a7a5b170f685b20548ea4b3cf044ba4731"
+    }
+  ],
+  "description": "The same person and passkey replicated into a second project of the organization; the organization's revocation of the passkey, replicated, refuses it there from then on, and keeps what it signed before.",
+  "events": [
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569601000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "initial_key": {
+          "key": "k_luis_passkey",
+          "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8"
+        },
+        "name": "KYC",
+        "organization": "org_acme",
+        "project_event": "sha256:a4f1fd52d639892895133cf41f0f138b0ad4b2623bcf8875e61934837a986ca4",
+        "webauthn_origins": [
+          "http://localhost:7340"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:826af864886b1f1f9fc9cba2dcfa2277ca6fcf23d7d958bdd21e36f89d3ddb45",
+      "parents": [],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWWRjODlIX0V0QU5MVm5yczlLZzM0RmE5ZnZheDU1bUhQWHFZLTUzZ3FNQSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIGLTW2nZWMKIO6lllzOGi3KNiXvwrV3RfUCTOi49pfyzAiAf4n7NaF5TgdWjKcM39WYJ2cduoZuTHR_P5sQElcSe1Q"
+      },
+      "team": "tm_kyc",
+      "type": "team.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569602000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "name": "Ana",
+        "person": "p_ana",
+        "replicates": {
+          "event": "sha256:31e1d874c16f4d9ef0f0b6cebb3ed99e0408c10fc57822190e00b59b66562fb0",
+          "organization": "org_acme"
+        }
+      },
+      "format": "agatha/v0",
+      "id": "sha256:5a9820f03a9611bb9ab69a9996becfbd5634f852b9d4a02bae32f13ba00c964b",
+      "parents": [
+        "sha256:826af864886b1f1f9fc9cba2dcfa2277ca6fcf23d7d958bdd21e36f89d3ddb45"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiU0VTRWc1azhmM2Q1Z2ZGa3lUSDMtLWRtbm4wZW5EdXFjNmdpSFdmVmZfbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQCi4OKNdYxlkk1FxE6ZdoWaGGvsokZIpoRy3Prrq7fqAAIgF7l3WvfYRopyQEtxWtaJ9NOudZoJ4t0yIxtpHIfY8Iw"
+      },
+      "team": "tm_kyc",
+      "type": "person.added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569603000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ana_passkey",
+        "key_class": "presence",
+        "person": "p_ana",
+        "public_key": "BKbDdpdSMP3h2JifKieHYAj_WhpUy1cVOMg0nvBuw0k72m9uaoAxeAuv5DyPyMm2UBR0CrgEuG-4URg0_REhnNk",
+        "replicates": {
+          "event": "sha256:a31022bebb32362d31025ed34539993fd97752a2a063da8445afd4e32309df17",
+          "organization": "org_acme"
+        }
+      },
+      "format": "agatha/v0",
+      "id": "sha256:df471f86e9bb1e64b376d6dde2c21c629f1b9638fcb6e62c939c49416e4794ca",
+      "parents": [
+        "sha256:5a9820f03a9611bb9ab69a9996becfbd5634f852b9d4a02bae32f13ba00c964b"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYjBnRndTZ0dhNmRhOEUtMUdpcGNnc2F4cWN1ZzRVeDc3dmhmRlpXS0RhSSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQD13vqA1Zgt_StWJ8uHaH5ZKylT1m8UBmfo39CEyo3i1QIhAL7WBAaEJ5IL0_uiJUTEfpFIKXKo0ch6cdcx_8uMuzhc"
+      },
+      "team": "tm_kyc",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569604000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_ana",
+        "role": "dev",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:d3de6d2e194dd8b461bb544c7829fe0c41c39ffbbe1b277af3ceb25f172ea422",
+      "parents": [
+        "sha256:df471f86e9bb1e64b376d6dde2c21c629f1b9638fcb6e62c939c49416e4794ca"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoibU53dHhnNnhVZ0xlcGZRQlI1cklFUFJGbWhpajJLbld2ODQzX2xuZjVxWSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCCTES6lvfXTnqqkvXsGSieC8_1jz03efCVcPF6UT9vkAIhAJuQP5QpHtGE4SFKkLMCkh7Qx2fWIshDfzFhYxEK3esA"
+      },
+      "team": "tm_kyc",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569605000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "name": "Bob",
+        "person": "p_bob",
+        "replicates": {
+          "event": "sha256:4f5b1aeee51caa49ee498b60ca0f9095caba1cff5bde7753863b3cecaaf86a3c",
+          "organization": "org_acme"
+        }
+      },
+      "format": "agatha/v0",
+      "id": "sha256:1ba7014b7d7c92f64e561d578cbe076bb26a21c8ca97abc89d661c8cae1e3aaf",
+      "parents": [
+        "sha256:d3de6d2e194dd8b461bb544c7829fe0c41c39ffbbe1b277af3ceb25f172ea422"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWHNZOFFuLWFrRXl3SlhIZktMTW41SzlkdFVrSXFWTXBNcHNYSUlHRzkwcyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDDLuFazincNwX_5A5iE06edDSLffTbWW0IyiVTjZoebgIhANTyREnGefzUF_Kx-rUkblfLcMvKNiwhbuu8_kfhQ9G0"
+      },
+      "team": "tm_kyc",
+      "type": "person.added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569606000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_bob_passkey",
+        "key_class": "presence",
+        "person": "p_bob",
+        "public_key": "BAA0mfxUMKNTK008jldujwEYJSBQx7Y_r3vFIVkDHj9oLaNVjQ1BvUmDkNkezPuFfSkUuxSmuhxtkBmVNl_fG0Y",
+        "replicates": {
+          "event": "sha256:543e21cd684a1d340c564d4af7d5874713de54806a071cb88605164bb3193228",
+          "organization": "org_acme"
+        }
+      },
+      "format": "agatha/v0",
+      "id": "sha256:f5056afbbbe00e05b0cdb70628d11c70113df104d148ee6b03503df8bce5f352",
+      "parents": [
+        "sha256:1ba7014b7d7c92f64e561d578cbe076bb26a21c8ca97abc89d661c8cae1e3aaf"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoicWN2NjFQRVVCa0ZtTXNXbmttREVmdkxVSE1pZmhpeVJPbkhnRmV3MnNhbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQDeX6DksiQ8w-XbO9cRHktMp4gJg3VDYWVqDw_ChE1fcgIgXzEnAkgz6KlpjIzR_06CiyGnYW8QHEquW9BUd8VHd9s"
+      },
+      "team": "tm_kyc",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569607000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_bob",
+        "replicates": {
+          "event": "sha256:0a112e0826190350c7a8ccc2ba1342742954138d2c63e64848f9d06085fd71ad",
+          "organization": "org_acme"
+        },
+        "role": "observer",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:ee6bd4407c8ad96ab7602c5ca1a9eaf8856209201184b2564bd8df6c884e571b",
+      "parents": [
+        "sha256:f5056afbbbe00e05b0cdb70628d11c70113df104d148ee6b03503df8bce5f352"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZGFpUUw1QU05UUg0SGxkZzRTd2otT2pIZG9FeTl3UW15dnVfLWR3R0w2MCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIH9ICdMWDHz6SkzCpjAiOvpdwF6qsAud0PMCWsxXRsi6AiEApws2xD_Z1ZQMHy2TIkyH2jlWfqCFE9y8HLoyAxa7f3w"
+      },
+      "team": "tm_kyc",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_ana"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569608000,
+        "node": "n_ana_web"
+      },
+      "data": {
+        "anchors": [],
+        "reason": "Before the revocation",
+        "severity": 1
+      },
+      "format": "agatha/v0",
+      "id": "sha256:4b8a552c9b24232ef8bc16b65d4708a7a5b170f685b20548ea4b3cf044ba4731",
+      "parents": [
+        "sha256:ee6bd4407c8ad96ab7602c5ca1a9eaf8856209201184b2564bd8df6c884e571b"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWVUyNzdVVzVyUnhUME5NdjAxaEtNOFJjSHBySVlRRC1EUEhIREZVYTgzayIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_ana_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIHLppGsGSJXkvEVmb3jrv0hBXy1rNw1-FqXpWHSBnV4wAiAOwEiEfjzMt2lVcn98Vi9y6FCxVvEHqmQMpraB-jSgLA"
+      },
+      "team": "tm_kyc",
+      "type": "signal.raised"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569609000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ana_passkey",
+        "replicates": {
+          "event": "sha256:51634efb7915f0c93688669843e27b5c2d1084b057c006a2570c429c9279c7f1",
+          "organization": "org_acme"
+        }
+      },
+      "format": "agatha/v0",
+      "id": "sha256:00686ecc66f6cb0dc1e1b0693198bc5f2c7f93878be8aaf14b90c29b3a527f03",
+      "parents": [
+        "sha256:4b8a552c9b24232ef8bc16b65d4708a7a5b170f685b20548ea4b3cf044ba4731"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZkN4M2pmbWM2dFZldEZ5YzBXZ1BTUEVsYW1tYV9BMkhvYUtkYXhielR3byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDHZYdTTifR3BFl69Pj-3UZm8toeJwh9dadkPggns8heAIhAIooRP9OJUY91Ycib_5JuNOKp3MQjqsZ8TQx6zW--1H6"
+      },
+      "team": "tm_kyc",
+      "type": "key.revoked"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_ana"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569610000,
+        "node": "n_ana_web"
+      },
+      "data": {
+        "anchors": [],
+        "reason": "After the revocation",
+        "severity": 1
+      },
+      "format": "agatha/v0",
+      "id": "sha256:f900e5f7ee7b3479c01d38d9279a52be5b68fdc24a724c68411270abd2b7faa0",
+      "parents": [
+        "sha256:00686ecc66f6cb0dc1e1b0693198bc5f2c7f93878be8aaf14b90c29b3a527f03"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQ3pFWi13aF84UEszVVBwWjg5TVVuZ19GSlV2OF92YlJmSlVSSXA1aFVKVSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_ana_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIGlfGLmbkXBVHFSKYsR-Lee0sqr24E7Me39Zm3nHyni8AiBreYwVq3SO_dD1vYwuwGUQ3mPOYK3iuCuv5o0t-SqLww"
+      },
+      "team": "tm_kyc",
+      "type": "signal.raised"
+    }
+  ],
+  "expect": {
+    "conflicts": [],
+    "invalid_by_authority": [
+      {
+        "event": "sha256:f900e5f7ee7b3479c01d38d9279a52be5b68fdc24a724c68411270abd2b7faa0",
+        "reason": "key_revoked"
+      }
+    ],
+    "keys": {
+      "k_ana_passkey": {
+        "person": "p_ana",
+        "revoked_by": "sha256:00686ecc66f6cb0dc1e1b0693198bc5f2c7f93878be8aaf14b90c29b3a527f03"
+      }
+    },
+    "replicas": {
+      "sha256:00686ecc66f6cb0dc1e1b0693198bc5f2c7f93878be8aaf14b90c29b3a527f03": {
+        "event": "sha256:51634efb7915f0c93688669843e27b5c2d1084b057c006a2570c429c9279c7f1",
+        "organization": "org_acme",
+        "type": "key.revoked"
+      },
+      "sha256:1ba7014b7d7c92f64e561d578cbe076bb26a21c8ca97abc89d661c8cae1e3aaf": {
+        "event": "sha256:4f5b1aeee51caa49ee498b60ca0f9095caba1cff5bde7753863b3cecaaf86a3c",
+        "organization": "org_acme",
+        "type": "person.added"
+      },
+      "sha256:5a9820f03a9611bb9ab69a9996becfbd5634f852b9d4a02bae32f13ba00c964b": {
+        "event": "sha256:31e1d874c16f4d9ef0f0b6cebb3ed99e0408c10fc57822190e00b59b66562fb0",
+        "organization": "org_acme",
+        "type": "person.added"
+      },
+      "sha256:df471f86e9bb1e64b376d6dde2c21c629f1b9638fcb6e62c939c49416e4794ca": {
+        "event": "sha256:a31022bebb32362d31025ed34539993fd97752a2a063da8445afd4e32309df17",
+        "organization": "org_acme",
+        "type": "key.registered"
+      },
+      "sha256:ee6bd4407c8ad96ab7602c5ca1a9eaf8856209201184b2564bd8df6c884e571b": {
+        "event": "sha256:0a112e0826190350c7a8ccc2ba1342742954138d2c63e64848f9d06085fd71ad",
+        "organization": "org_acme",
+        "type": "role.granted"
+      },
+      "sha256:f5056afbbbe00e05b0cdb70628d11c70113df104d148ee6b03503df8bce5f352": {
+        "event": "sha256:543e21cd684a1d340c564d4af7d5874713de54806a071cb88605164bb3193228",
+        "organization": "org_acme",
+        "type": "key.registered"
+      }
+    },
+    "signals": {
+      "sha256:4b8a552c9b24232ef8bc16b65d4708a7a5b170f685b20548ea4b3cf044ba4731": {
+        "state": "raised"
+      },
+      "sha256:f900e5f7ee7b3479c01d38d9279a52be5b68fdc24a724c68411270abd2b7faa0": null
+    },
+    "team": {
+      "organization": "org_acme",
+      "project_event": "sha256:a4f1fd52d639892895133cf41f0f138b0ad4b2623bcf8875e61934837a986ca4"
+    }
+  },
+  "name": "project_revocation_replicated"
+}

@@ -1,0 +1,166 @@
+{
+  "read_lines": {
+    "session_id": "{{claude_session}}",
+    "transcript_path": "/Users/dev/.claude/projects/acme-api/{{claude_session}}.jsonl",
+    "cwd": "{{cwd}}",
+    "prompt_id": "61068118-655c-422b-99f0-ee820b7ed394",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "{{cwd}}/notes.txt",
+      "offset": 2,
+      "limit": 2
+    },
+    "tool_response": {
+      "type": "text",
+      "file": {
+        "filePath": "notes.txt",
+        "content": "b\nc",
+        "numLines": 2,
+        "startLine": 2,
+        "totalLines": 7
+      }
+    },
+    "tool_use_id": "toolu_01MTNCzcAqHkfbp8fuc2cGyz",
+    "duration_ms": 9
+  },
+  "read": {
+    "session_id": "{{claude_session}}",
+    "transcript_path": "/Users/dev/.claude/projects/acme-api/{{claude_session}}.jsonl",
+    "cwd": "{{cwd}}",
+    "prompt_id": "61068118-655c-422b-99f0-ee820b7ed394",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Read",
+    "tool_input": {
+      "file_path": "{{cwd}}/docs/PHASES.md"
+    },
+    "tool_response": {
+      "type": "text",
+      "file": {
+        "filePath": "docs/PHASES.md",
+        "content": "# Phases\nphase 6\n",
+        "numLines": 3,
+        "startLine": 1,
+        "totalLines": 3
+      }
+    },
+    "tool_use_id": "toolu_01Hj8mcA3ywzkJSrkqNJhmtR",
+    "duration_ms": 2
+  },
+  "grep_path": {
+    "session_id": "{{claude_session}}",
+    "transcript_path": "/Users/dev/.claude/projects/acme-api/{{claude_session}}.jsonl",
+    "cwd": "{{cwd}}",
+    "prompt_id": "61068118-655c-422b-99f0-ee820b7ed394",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Grep",
+    "tool_input": {
+      "pattern": "TODO",
+      "path": "src"
+    },
+    "tool_response": {
+      "mode": "files_with_matches",
+      "filenames": [
+        "src/limiter.py"
+      ],
+      "numFiles": 1,
+      "totalFiles": 1
+    },
+    "tool_use_id": "toolu_01C7MmXwTAxrmi7LRq4fF6zM",
+    "duration_ms": 17
+  },
+  "grep_glob_content": {
+    "session_id": "{{claude_session}}",
+    "transcript_path": "/Users/dev/.claude/projects/acme-api/{{claude_session}}.jsonl",
+    "cwd": "{{cwd}}",
+    "prompt_id": "61068118-655c-422b-99f0-ee820b7ed394",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Grep",
+    "tool_input": {
+      "pattern": "phase",
+      "glob": "*.md",
+      "output_mode": "content"
+    },
+    "tool_response": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "docs/PHASES.md:2:phase 6",
+      "numLines": 1,
+      "totalLines": 1
+    },
+    "tool_use_id": "toolu_0196Ko552VjeLvzs8wMefqk1",
+    "duration_ms": 10
+  },
+  "glob": {
+    "session_id": "{{claude_session}}",
+    "transcript_path": "/Users/dev/.claude/projects/acme-api/{{claude_session}}.jsonl",
+    "cwd": "{{cwd}}",
+    "prompt_id": "61068118-655c-422b-99f0-ee820b7ed394",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Glob",
+    "tool_input": {
+      "pattern": "**/*.py"
+    },
+    "tool_response": {
+      "filenames": [
+        "src/limiter.py"
+      ],
+      "durationMs": 11,
+      "numFiles": 1,
+      "truncated": false,
+      "totalMatches": 1,
+      "countIsComplete": true
+    },
+    "tool_use_id": "toolu_01RDZfS1RajNGrUPPNnHqZ9E",
+    "duration_ms": 11
+  },
+  "glob_path": {
+    "session_id": "{{claude_session}}",
+    "transcript_path": "/Users/dev/.claude/projects/acme-api/{{claude_session}}.jsonl",
+    "cwd": "{{cwd}}",
+    "prompt_id": "61068118-655c-422b-99f0-ee820b7ed394",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUse",
+    "tool_name": "Glob",
+    "tool_input": {
+      "pattern": "*.md",
+      "path": "docs"
+    },
+    "tool_response": {
+      "filenames": [
+        "docs/PHASES.md"
+      ],
+      "durationMs": 8,
+      "numFiles": 1,
+      "truncated": false,
+      "totalMatches": 1,
+      "countIsComplete": true
+    },
+    "tool_use_id": "toolu_012NB88h6B4c8yPoPAUW2miX",
+    "duration_ms": 8
+  }
+}

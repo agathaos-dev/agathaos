@@ -1,0 +1,930 @@
+{
+  "checkpoints": [
+    {
+      "expect": {
+        "projects": {
+          "tm_kyc": {
+            "repos": [
+              "github.com/org/kyc",
+              "github.com/org/kyc-docs"
+            ]
+          }
+        }
+      },
+      "until": "sha256:6b062c3ab1c2d30fa6e1d1395682805a3adbe8ccf9ef49c26e30604ce22ce6cc"
+    }
+  ],
+  "description": "An organization log starts with organization.created; its creator holds admin at scope organization. Organization admins create projects with one or more repos, add and remove repos and archive projects; a project id is created once, a repo belongs to one active project, a project keeps at least one repo, and an archived project changes no more and frees its repos. Scope team, work events and replicas have no place in an organization log.",
+  "events": [
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569601000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "initial_key": {
+          "key": "k_luis_passkey",
+          "public_key": "BH28M2hIzU3tOaAtbwr_ZVOE2FkmoFCV85l4VtGffg2AlhZvvqf6Pnthmkcww6G0ktZgi0JxzwZEx4_Knyyf0b8"
+        },
+        "name": "Acme",
+        "webauthn_origins": [
+          "http://localhost:7340"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:15b91ad87261a392a015cb3e0ccabac6410d955b2e6549130bbbcf36acf779a3",
+      "parents": [],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiOV9tdHBlWGhNTjJWWVJpNmM5VTU3LUxESk9mX2RYcWNtTzhGV241ZWRpcyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDmUaZvdOTlGP-rE27EwMnlA6mkaqN30B84Wze48rWXiQIhALoqRWwZIn1DySPF5i4noNwqkTsK0_Dj0ZYFJMBgqgik"
+      },
+      "team": "org_acme",
+      "type": "organization.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569602000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "name": "Ana",
+        "person": "p_ana"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:31e1d874c16f4d9ef0f0b6cebb3ed99e0408c10fc57822190e00b59b66562fb0",
+      "parents": [
+        "sha256:15b91ad87261a392a015cb3e0ccabac6410d955b2e6549130bbbcf36acf779a3"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiUmFyZndwcEFEY3dxa1ZwMzNDdzloQjlMa2hiZXZZVTRNQkpNX3hlSzF0WSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCz8nwideDftqeZ5_Tm0oeIA61oyPTAFwPcV751Uxbn9AIhAM1ngWicFk176az8eo6ngpQj_HgbtYqRcSsCIEhIR0ZD"
+      },
+      "team": "org_acme",
+      "type": "person.added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569603000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ana_passkey",
+        "key_class": "presence",
+        "person": "p_ana",
+        "public_key": "BKbDdpdSMP3h2JifKieHYAj_WhpUy1cVOMg0nvBuw0k72m9uaoAxeAuv5DyPyMm2UBR0CrgEuG-4URg0_REhnNk"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:a31022bebb32362d31025ed34539993fd97752a2a063da8445afd4e32309df17",
+      "parents": [
+        "sha256:31e1d874c16f4d9ef0f0b6cebb3ed99e0408c10fc57822190e00b59b66562fb0"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoieC10OG5qdG1WcWhRc1hFY3pzck9MRHVPU3o0TFdtVHh0bU40Tkp3ZlE0byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDVpZEUYLcS8rFaSOd533WkaADFWYwht-mBj7KINmCKPwIhAL4sNjGCgYYzHllp4qjIwNBZ7w-iktnXFoopwhLOp4ZO"
+      },
+      "team": "org_acme",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569604000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "name": "Bob",
+        "person": "p_bob"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:4f5b1aeee51caa49ee498b60ca0f9095caba1cff5bde7753863b3cecaaf86a3c",
+      "parents": [
+        "sha256:a31022bebb32362d31025ed34539993fd97752a2a063da8445afd4e32309df17"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid3pXVkpNaFhjNk5CeldhMU9Pak5vRk5ITnd2Y2JPWHRsZm9LeVkyUHN1ayIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIApcVB-0NmUWbOl9ccv67h9tIXphkNmIyDvX5n_-mOEHAiEAqaVgUU1QI9pWhqQp72tPSw26pMchJ8e0q6JTqCh-4bc"
+      },
+      "team": "org_acme",
+      "type": "person.added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569605000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_bob_passkey",
+        "key_class": "presence",
+        "person": "p_bob",
+        "public_key": "BAA0mfxUMKNTK008jldujwEYJSBQx7Y_r3vFIVkDHj9oLaNVjQ1BvUmDkNkezPuFfSkUuxSmuhxtkBmVNl_fG0Y"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:543e21cd684a1d340c564d4af7d5874713de54806a071cb88605164bb3193228",
+      "parents": [
+        "sha256:4f5b1aeee51caa49ee498b60ca0f9095caba1cff5bde7753863b3cecaaf86a3c"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSFZYTndLQUxzRDdvVGM4WDB2aXZxa2FBNjFGaFQxUG1YY0lubFc4S2tiWSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIHuYVBiVY__hUCj2bY1fNbKYU1UmWoz63xpECZgVl_3gAiB0dfpDd33Xi2V08VonprgUUZix3k9Zt9KQpEZaOt-NaQ"
+      },
+      "team": "org_acme",
+      "type": "key.registered"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569606000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_bob",
+        "role": "observer",
+        "scope": "organization"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:0a112e0826190350c7a8ccc2ba1342742954138d2c63e64848f9d06085fd71ad",
+      "parents": [
+        "sha256:543e21cd684a1d340c564d4af7d5874713de54806a071cb88605164bb3193228"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoidzhWaVp4TzVqRGt2ZnltOVNMR2JZSTk2Y0E1T0IwV0Z5a3ZZam0xdHVWOCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCYGKW3p14VFR8NDVUopBJrA9rz04bPIi5QlcymmWXdYAIhALZntR3IKb0FthFYF8eQC-TUAVOkTqFevWNrth-gDPqd"
+      },
+      "team": "org_acme",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569607000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "log": "payments-log",
+        "name": "Payments",
+        "project": "tm_payments",
+        "repos": [
+          "github.com/org/api",
+          "github.com/org/web"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:f14c6a438584560e0256396330c2a474210045e9ebb35c27f7e9aae847d7978c",
+      "parents": [
+        "sha256:0a112e0826190350c7a8ccc2ba1342742954138d2c63e64848f9d06085fd71ad"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAABw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiaXdTa3otWms0SXZjelktT2RKM2huT2F1V2xsU3dIQWlZYTdGNlVtVXpIWSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIGZZrVABWZ_w7neJImSpd1dVzqY_mUW5cdEUB4WWWTdjAiEA3-WD_5V5p0VnMpGn81EQIBRsBFoMEZxcOH4X3DsoZvE"
+      },
+      "team": "org_acme",
+      "type": "project.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569608000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "log": "kyc-log",
+        "name": "KYC",
+        "project": "tm_kyc",
+        "repos": [
+          "github.com/org/kyc"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:a4f1fd52d639892895133cf41f0f138b0ad4b2623bcf8875e61934837a986ca4",
+      "parents": [
+        "sha256:f14c6a438584560e0256396330c2a474210045e9ebb35c27f7e9aae847d7978c"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQ3RtN3M0Q2tiUDRGTzBVQzU3UVhQbUpuOEp1Z1ZoNVJ1WURYVGptVDBlNCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQDOpCHnzYkg_OKfICRVTuHGF352PmWxnKjxX36AR85eRAIgchB6ASmj3Zl7v3MmrndgPjszLdjonZjQKTKG7di0l2A"
+      },
+      "team": "org_acme",
+      "type": "project.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569609000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "log": "kyc-2",
+        "name": "KYC again",
+        "project": "tm_kyc",
+        "repos": [
+          "github.com/org/kyc-docs"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:1acdea714511174c2977a432a87d8360f9ce4d575e76108236d783b892374e2f",
+      "parents": [
+        "sha256:a4f1fd52d639892895133cf41f0f138b0ad4b2623bcf8875e61934837a986ca4"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoic2dnZ1ZTb0Mzdmg0bVFyeTFsc0pXQ09OelU3bVdIeUtPaW5jTFpRUU5RbyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIHPewox_XIoP91FFXOEQcsorJInuCftyy0fZjC-R8wqAAiEAyV71_CtB8WfB6TBVRTMQRG9Scydsy_Dpfy4sntOh3IU"
+      },
+      "team": "org_acme",
+      "type": "project.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569610000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "log": "cards-log",
+        "name": "Cards",
+        "project": "tm_cards",
+        "repos": [
+          "github.com/org/api"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:0f8c513c1007f894d438facd18a1a3df7b2a4160e541db08fd1a91ee0cad32db",
+      "parents": [
+        "sha256:1acdea714511174c2977a432a87d8360f9ce4d575e76108236d783b892374e2f"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiNEV1bXNudG1vSXFHam9XVU9NTG91QmhCRVhkXzF4LXp2WW5yUlhqbEVoTSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIAVOPA-EbLxjz_W9lzkhX2t4HFoa8AuRF0fzwOuu9cklAiEA-MhnLGaP59_dwJUvYtRNMwzw4KyPdRQ7K2-z_7I5hwg"
+      },
+      "team": "org_acme",
+      "type": "project.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_bob"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569611000,
+        "node": "n_bob_web"
+      },
+      "data": {
+        "log": "cards-log",
+        "name": "Cards",
+        "project": "tm_cards",
+        "repos": [
+          "github.com/org/cards"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:c05dfe45ccfae9a0e16c8e6192f54a704c3ef2a4296525ea4a64b61044df00c1",
+      "parents": [
+        "sha256:0f8c513c1007f894d438facd18a1a3df7b2a4160e541db08fd1a91ee0cad32db"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAAQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoickFKakVvRTlmbUs4VnZBeDdrMkh1MVBTdFdsV1RlVE9HNUdkU0ZFQXRCUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_bob_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQDnZ9XW-EM45_V7bI923w8e73Y5_Ma6cdfnqXnnFILwOQIgc4VZjNOOPIcbNb3UFNtXqkVOC-SaIWYeDlZQKMetpfY"
+      },
+      "team": "org_acme",
+      "type": "project.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569612000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_kyc",
+        "repo": "github.com/org/kyc-docs"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:6b062c3ab1c2d30fa6e1d1395682805a3adbe8ccf9ef49c26e30604ce22ce6cc",
+      "parents": [
+        "sha256:c05dfe45ccfae9a0e16c8e6192f54a704c3ef2a4296525ea4a64b61044df00c1"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAACw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZTVrNVljYVJLRXJIdmFzWGdYem9rVUVmalZVUGZKem5PcmtLYmdoNXBZWSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCaR0srDk4kQjiG-lGTMwhWH4ouR8NwSa5z7Pll07-y8AIhAPj7z_n_WbMfW7zySgUKTiJayb5JPc3ke-ZzgPvWcySO"
+      },
+      "team": "org_acme",
+      "type": "project.repo_added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569613000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_kyc",
+        "repo": "github.com/org/kyc"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:71031713b94f04b1686c6e55b008b68b9032db89d8e4553f43ab5487b7d140c5",
+      "parents": [
+        "sha256:6b062c3ab1c2d30fa6e1d1395682805a3adbe8ccf9ef49c26e30604ce22ce6cc"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAADA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVV96S1FyX0U5U190b0ZXcVVQTmdxdDVmM3V0YlJJR3R5WkhTekhRZ0lNayIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIETnqbmkRxnIDhZihxwPLJr6sCX0qrJ4NlPfePgIq-UKAiEAxybANNppEIXM-W-f3CL3sNLcDAejkgJy1x8kdSGTD2A"
+      },
+      "team": "org_acme",
+      "type": "project.repo_added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569614000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_cards",
+        "repo": "github.com/org/cards"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:29decc2fe40f2d1eba89db7c8a07e7c810d0c5af0ebfd7b98d59c3a20e94d103",
+      "parents": [
+        "sha256:71031713b94f04b1686c6e55b008b68b9032db89d8e4553f43ab5487b7d140c5"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAADQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoibEdVMGFzcTZvLVRrZFdKbjhneU40NVFfanFYZURGOHpxaFZuLXl3RzNYYyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQD4_5q3ZUOR9k7L4sWc_wbyOJ0SA7dP1nRYM70ZmgzNjwIgXXHvpYnxwB9OvCmkSLbDkCMe_kCzihJFHET9by4dJqw"
+      },
+      "team": "org_acme",
+      "type": "project.repo_added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569615000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_payments",
+        "repo": "github.com/org/web"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:0d39697429180c082426429387933b6722f68181d26c1a9ebb489cd1232a0bb3",
+      "parents": [
+        "sha256:29decc2fe40f2d1eba89db7c8a07e7c810d0c5af0ebfd7b98d59c3a20e94d103"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAADg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiaUFOQ2I4YmR1TTNFaHM0dVdJamJDWERWc3NmYmhvMUJ4THBSTUVTM2ZkQSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCICCEA-j-yzCgRI8zRR6b1SjRd7s9r3aLAJVXF2jgHqk2AiEAiNal4WBRp_e7QMaBgukEnUpo4ubCr0Kd6H93us6V0c8"
+      },
+      "team": "org_acme",
+      "type": "project.repo_removed"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569616000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_payments",
+        "repo": "github.com/org/web"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:342b33af9b94445ef6878dc0dbfb425b9cf4742daa0623e7ab927fedcc07b837",
+      "parents": [
+        "sha256:0d39697429180c082426429387933b6722f68181d26c1a9ebb489cd1232a0bb3"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAADw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMU9fQW1ONTNGZ1ZuUG5zQzJEMlVQNUZEMFI4YXU1MDA4bFFYc3RlWENvMCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIFm34T2BYBk2clS8IS1Kz3s1lcNxEsJYWSDLTtOC8zQqAiAW0bOICRJ1DROvKDVJ-YDG-KivO_MUVzKPS_AMc7DSGg"
+      },
+      "team": "org_acme",
+      "type": "project.repo_removed"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569617000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_kyc",
+        "repo": "github.com/org/kyc-docs"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:55fc520817c36ac4d4601e6896fdd4235a3e57c01eebddc8598873371d91f1fb",
+      "parents": [
+        "sha256:342b33af9b94445ef6878dc0dbfb425b9cf4742daa0623e7ab927fedcc07b837"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAEA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSW1hVkhFTkRwSGkzcTlmYU5QZVFCSEJ2c1p1aDR2NVFjNVF1Y1hyWVRRcyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIC1TbyK17juhyLahxspaaWf9TZsm53kxORfgkGiP8xRuAiEA5XeNEMrc3Go0_DgnUjQH1uQ82V7enLCp0M3NIwMm78k"
+      },
+      "team": "org_acme",
+      "type": "project.repo_removed"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569618000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_kyc",
+        "repo": "github.com/org/kyc"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:28906d0921f2808826536c69a391fae1e763fe16ad79350d4de755d4f77d289d",
+      "parents": [
+        "sha256:55fc520817c36ac4d4601e6896fdd4235a3e57c01eebddc8598873371d91f1fb"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAEQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVEg0MjYxbHNGdlpMWmdIeUF3VGRsU0VXQUtMZEF3MXN4NFhKcVlXZXR4byIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIAyALOvkaAHDHt_3Q7I-y6MagmsOC44Ctl1mHRp8BDcCAiEAoOgnQjv3r2bOIGnqWeVkkaet13P4Hpu8ndgu8lUF_-c"
+      },
+      "team": "org_acme",
+      "type": "project.repo_removed"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569619000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_payments"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:33a3a2b3fac5fbc15b87b457913c17553fcd940642856f08661ab59b6fbc529e",
+      "parents": [
+        "sha256:28906d0921f2808826536c69a391fae1e763fe16ad79350d4de755d4f77d289d"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAEg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoidTdpdlJyb1A3U3VaUkwwdDIza3RHR1hSRnppQUUyV0lfQ2VYenJiejc1ZyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCICiFlPZe-W_3VkzhJyLFWo6IxgFSmU8OFhmLoTDraYGHAiAkcpFC2PFjt5dTsvDViAD3h0Yg-tqC2ScmF7a6wXrNyg"
+      },
+      "team": "org_acme",
+      "type": "project.archived"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569620000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_payments",
+        "repo": "github.com/org/web"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:f5697cc549a3720a893c222ef3a5e20a96d22d39d36030b04e4212f421440bac",
+      "parents": [
+        "sha256:33a3a2b3fac5fbc15b87b457913c17553fcd940642856f08661ab59b6fbc529e"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAEw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiLWkyNW9WWWxpMUVPMllYMFZvT0sycWJCT1JJdmxPdjE4TDFUQ2VIelBkVSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDM2dOmeXcni-LMBWPJ_xf_Pqs5oxlP7Oyxf9FESza0gwIhAPonBx4MjywgRqETPVFkc7VqtPUfdpX-vC9IkPQ3m1W_"
+      },
+      "team": "org_acme",
+      "type": "project.repo_added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569621000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "project": "tm_payments"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:ab77c4e274d73e6ea4beb6b33e54cb4cc23e1729d596c268e5123316f358c42a",
+      "parents": [
+        "sha256:f5697cc549a3720a893c222ef3a5e20a96d22d39d36030b04e4212f421440bac"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAFA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoibTBnU0h2dkJvLV96YlFQY3NZTEl5NmtqeUJjRWI0bzNKR1I3NnVyalM0cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQDmvktkEbfgK47DQqi9LHVj4TB_yaxLgFzrSWrmrvc_-QIhAOmZbi2AwotEOFRS0MdguoogytK4BbhCXEAgyo_CF3-7"
+      },
+      "team": "org_acme",
+      "type": "project.archived"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569622000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "log": "cards-log",
+        "name": "Cards",
+        "project": "tm_cards",
+        "repos": [
+          "github.com/org/api"
+        ]
+      },
+      "format": "agatha/v0",
+      "id": "sha256:00122b7935fa6b7ec7b554e0b3097d6e657a0d63340e3a7a72137974269a4f15",
+      "parents": [
+        "sha256:ab77c4e274d73e6ea4beb6b33e54cb4cc23e1729d596c268e5123316f358c42a"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAFQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiUE1YWTN2aHEyNGhSbmhxWFZLZ2N6UVJpTlhMQnhOd2MyN1l5Vjd4aWkzTSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCJhkOyI9ik6XfsY4WOopaLdadzkMRu68lCAmzSCQDg9wIhAI9Jg1jTXpjFflBjWvbo0-P1SKNAmYZYH01cwESrRCtm"
+      },
+      "team": "org_acme",
+      "type": "project.created"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569623000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "person": "p_ana",
+        "role": "dev",
+        "scope": "team"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:34624377ad627008305be5148b51c2c7c855e00d963c0a971cb769c3a4653d9a",
+      "parents": [
+        "sha256:00122b7935fa6b7ec7b554e0b3097d6e657a0d63340e3a7a72137974269a4f15"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAFg",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoibTZ1Wm9lS2NnR1puWDBqcjhqVWpnTE9KV1BxSmtzbjJoNWlHWFRCclJRUSIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEUCIQD0HVad3D6-Y3NRF0wbRASQuMbf_2qandI5ICMYkB6V-AIgJRWH--vZyZs2QaiYxcoly4EndSFftvK_em0TYOrcF0M"
+      },
+      "team": "org_acme",
+      "type": "role.granted"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569624000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "anchors": [],
+        "reason": "Posted to the organization log",
+        "severity": 1
+      },
+      "format": "agatha/v0",
+      "id": "sha256:a240c31bea33cf23940c09cf7e9da25640d0c570e64c604d1021dc2a4aa36b57",
+      "parents": [
+        "sha256:34624377ad627008305be5148b51c2c7c855e00d963c0a971cb769c3a4653d9a"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAFw",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiTE9USFpKR05INE5EMWRXQVUwMXNDaHIxOV9xUG9MX0NTR25sUm9zaXFNYyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCDw3PLFaWcBVQFbz0r7G_qRTvTr_SR2fhPUwxZwlf2PwIhAOI_R5DSACBsaqp3xb_sfCIFGwUhd3_jagVUvwKFnAay"
+      },
+      "team": "org_acme",
+      "type": "signal.raised"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569625000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "name": "Carla",
+        "person": "p_carla",
+        "replicates": {
+          "event": "sha256:31e1d874c16f4d9ef0f0b6cebb3ed99e0408c10fc57822190e00b59b66562fb0",
+          "organization": "org_acme"
+        }
+      },
+      "format": "agatha/v0",
+      "id": "sha256:4bc6245c403915eb2982ffd83ac02e466d5963fd8ad9e9ba3f160f74debf6dbe",
+      "parents": [
+        "sha256:a240c31bea33cf23940c09cf7e9da25640d0c570e64c604d1021dc2a4aa36b57"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAGA",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoieTF3eURIelNZYUhIVC1fYTJMaGFpWC1LVUc2aWU2eXAwcWFEZkhtQmU4cyIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEYCIQCMDhkKfsi3zOICUoN3pdqtIv64IBWVXHqU-D4-nM-vwAIhALvQM9ZwtD3WQKEaDLKURvYmySMgv_P8y_x334Aruump"
+      },
+      "team": "org_acme",
+      "type": "person.added"
+    },
+    {
+      "actor": {
+        "kind": "person",
+        "person": "p_luis"
+      },
+      "clock": {
+        "c": 0,
+        "ms": 1792569626000,
+        "node": "n_luis_web"
+      },
+      "data": {
+        "key": "k_ana_passkey"
+      },
+      "format": "agatha/v0",
+      "id": "sha256:51634efb7915f0c93688669843e27b5c2d1084b057c006a2570c429c9279c7f1",
+      "parents": [
+        "sha256:4bc6245c403915eb2982ffd83ac02e466d5963fd8ad9e9ba3f160f74debf6dbe"
+      ],
+      "signature": {
+        "authenticator": "SZYN5YgOjGh0NBcPZHZgW4_krrmihjLHmVzzuoMdl2MFAAAAGQ",
+        "client": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoic1JENWVxZDV2TVB4MEQ2bGU2WWVNbFhteXN1Q3VHUTZQa2tNQ1JFenVlMCIsIm9yaWdpbiI6Imh0dHA6Ly9sb2NhbGhvc3Q6NzM0MCIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+        "key": "k_luis_passkey",
+        "scheme": "webauthn-es256",
+        "value": "MEQCIHvWVHjONUI7v6jzogx1H2ZsmPicuYGhHNzYry5GDTZyAiAHSMGbSLxg0wxXB61WWDDzGnGHX_Iqsn6n1mmWXpeQ8w"
+      },
+      "team": "org_acme",
+      "type": "key.revoked"
+    }
+  ],
+  "expect": {
+    "conflicts": [],
+    "invalid_by_authority": [
+      {
+        "event": "sha256:0f8c513c1007f894d438facd18a1a3df7b2a4160e541db08fd1a91ee0cad32db",
+        "reason": "repo_exists"
+      },
+      {
+        "event": "sha256:1acdea714511174c2977a432a87d8360f9ce4d575e76108236d783b892374e2f",
+        "reason": "project_exists"
+      },
+      {
+        "event": "sha256:28906d0921f2808826536c69a391fae1e763fe16ad79350d4de755d4f77d289d",
+        "reason": "invalid_transition"
+      },
+      {
+        "event": "sha256:29decc2fe40f2d1eba89db7c8a07e7c810d0c5af0ebfd7b98d59c3a20e94d103",
+        "reason": "reference_unknown"
+      },
+      {
+        "event": "sha256:342b33af9b94445ef6878dc0dbfb425b9cf4742daa0623e7ab927fedcc07b837",
+        "reason": "invalid_transition"
+      },
+      {
+        "event": "sha256:34624377ad627008305be5148b51c2c7c855e00d963c0a971cb769c3a4653d9a",
+        "reason": "reference_unknown"
+      },
+      {
+        "event": "sha256:4bc6245c403915eb2982ffd83ac02e466d5963fd8ad9e9ba3f160f74debf6dbe",
+        "reason": "wrong_log"
+      },
+      {
+        "event": "sha256:71031713b94f04b1686c6e55b008b68b9032db89d8e4553f43ab5487b7d140c5",
+        "reason": "repo_exists"
+      },
+      {
+        "event": "sha256:a240c31bea33cf23940c09cf7e9da25640d0c570e64c604d1021dc2a4aa36b57",
+        "reason": "wrong_log"
+      },
+      {
+        "event": "sha256:ab77c4e274d73e6ea4beb6b33e54cb4cc23e1729d596c268e5123316f358c42a",
+        "reason": "invalid_transition"
+      },
+      {
+        "event": "sha256:c05dfe45ccfae9a0e16c8e6192f54a704c3ef2a4296525ea4a64b61044df00c1",
+        "reason": "role_missing"
+      },
+      {
+        "event": "sha256:f5697cc549a3720a893c222ef3a5e20a96d22d39d36030b04e4212f421440bac",
+        "reason": "invalid_transition"
+      }
+    ],
+    "keys": {
+      "k_ana_passkey": {
+        "person": "p_ana",
+        "revoked_by": "sha256:51634efb7915f0c93688669843e27b5c2d1084b057c006a2570c429c9279c7f1"
+      }
+    },
+    "organization": {
+      "created_by": "p_luis",
+      "event": "sha256:15b91ad87261a392a015cb3e0ccabac6410d955b2e6549130bbbcf36acf779a3",
+      "id": "org_acme",
+      "name": "Acme",
+      "webauthn_origins": [
+        "http://localhost:7340"
+      ]
+    },
+    "persons": {
+      "p_ana": {
+        "added_by": "sha256:31e1d874c16f4d9ef0f0b6cebb3ed99e0408c10fc57822190e00b59b66562fb0"
+      },
+      "p_carla": null
+    },
+    "projects": {
+      "tm_cards": {
+        "event": "sha256:00122b7935fa6b7ec7b554e0b3097d6e657a0d63340e3a7a72137974269a4f15",
+        "repos": [
+          "github.com/org/api"
+        ],
+        "state": "active"
+      },
+      "tm_kyc": {
+        "event": "sha256:a4f1fd52d639892895133cf41f0f138b0ad4b2623bcf8875e61934837a986ca4",
+        "log": "kyc-log",
+        "name": "KYC",
+        "repos": [
+          "github.com/org/kyc"
+        ],
+        "state": "active"
+      },
+      "tm_payments": {
+        "archived_by": "sha256:33a3a2b3fac5fbc15b87b457913c17553fcd940642856f08661ab59b6fbc529e",
+        "event": "sha256:f14c6a438584560e0256396330c2a474210045e9ebb35c27f7e9aae847d7978c",
+        "log": "payments-log",
+        "name": "Payments",
+        "repos": [
+          "github.com/org/api"
+        ],
+        "state": "archived"
+      }
+    },
+    "replicas": {},
+    "roles": {
+      "p_ana": null,
+      "p_bob": {
+        "organization": [
+          "observer"
+        ]
+      },
+      "p_luis": {
+        "organization": [
+          "admin"
+        ]
+      }
+    },
+    "signals": {},
+    "team": null
+  },
+  "name": "organization_log"
+}

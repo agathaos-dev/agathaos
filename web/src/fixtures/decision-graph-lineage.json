@@ -1,0 +1,568 @@
+{
+  "at": "sha256:f493aeeb8eb28f4983e466236d8ac9d0a7f5c20d77ae9563a74069d882b08e7c",
+  "decisions": [
+    {
+      "id": "sha256:dc9c4d962abcae0aec387d18c2fe35bda65569a54b71724de904a25b53f6d845",
+      "subject": "Event format",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792584000000,
+      "decided_at": 1792584600000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "spec/SPEC.md",
+        "spec/catalog.json"
+      ],
+      "area": "spec",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:d0c38f08d520044c9a18bdc566f8180f4d87f2c7de20b9ac34d7b820c1cf75c9",
+      "subject": "Store",
+      "state": "superseded",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792587600000,
+      "decided_at": 1792588200000,
+      "superseded_at": 1792845000000,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "core/store.py",
+        "core/projection.py",
+        "core/events.py",
+        "spec/SPEC.md"
+      ],
+      "area": "core",
+      "in_force": false,
+      "on_path": true
+    },
+    {
+      "id": "sha256:c97bbbe33a8283325a39c55bea23153521653367c67661eb7a8832ffea228cd3",
+      "subject": "Node API",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792670400000,
+      "decided_at": 1792671000000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "node/api.py",
+        "docs/specs/02-node.md"
+      ],
+      "area": "node",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:7e418ab6eb1566363948cc492196159a445b9aa941bf594af06945ad9cecca8c",
+      "subject": "Projection order",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792674000000,
+      "decided_at": 1792674600000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "core/projection.py",
+        "spec/SPEC.md"
+      ],
+      "area": "core",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:70bbeeaab6695b7c5c0ecd6f62c3d0c5288bdbd86ef42eb6e454fc7ad74c6067",
+      "subject": "Web inbox",
+      "state": "proposed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792756800000,
+      "decided_at": null,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": null,
+      "chosen": null,
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "web/Inbox.tsx",
+        "node/api.py",
+        "node/inbox.py"
+      ],
+      "area": "node",
+      "in_force": false,
+      "on_path": false
+    },
+    {
+      "id": "sha256:4f0c7b3f10c81137366080806ec0bf262868603516a2580f066ea3d341480ffb",
+      "subject": "Node guide",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792760400000,
+      "decided_at": 1792761000000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "docs/specs/02-node.md",
+        "docs/README.md"
+      ],
+      "area": "docs",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+      "subject": "Store v2",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792843200000,
+      "decided_at": 1792846800000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "core/store.py",
+        "core/projection.py",
+        "core/events.py"
+      ],
+      "area": "core",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:9e1795f99184c259ce70b7caa7fccfde4134ab14edddedf39a4bf0318a38c0f3",
+      "subject": "Drop the cache",
+      "state": "rejected",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792850400000,
+      "decided_at": 1792854000000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": null,
+      "chosen": null,
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "core/store.py"
+      ],
+      "area": "core",
+      "in_force": false,
+      "on_path": false
+    },
+    {
+      "id": "sha256:8bd54cca3c4b8c135da918e984a2a443b813c35793833b8009f938d20d15d7a8",
+      "subject": "Tune the store",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792929600000,
+      "decided_at": 1792930200000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "core/store.py",
+        "README.md"
+      ],
+      "area": "core",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:33f7c73b86865c952e94fd14cdfd777f19321b21c4a643a974d029f141fe8a4f",
+      "subject": "Workspace layout",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792933200000,
+      "decided_at": 1792933800000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "pyproject.toml",
+        "spec/SPEC.md"
+      ],
+      "area": "(root)",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:e030e79d52371baafc2df5047f2625882688f6e1ffd3eba44a500a99a684e38d",
+      "subject": "Spec wording",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1792936800000,
+      "decided_at": 1792937400000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "spec/SPEC.md"
+      ],
+      "area": "spec",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:79e956e45069edef4c2c25dbcb9dbfa6c0ee6ce3503ab0853ab597259f30e0e8",
+      "subject": "Board",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1793016000000,
+      "decided_at": 1793016600000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [
+        "web/Board.tsx",
+        "node/board.py"
+      ],
+      "area": "web",
+      "in_force": true,
+      "on_path": true
+    },
+    {
+      "id": "sha256:52369802353f7a257d2db323b3f5ff228d3de6569b39536c4c8851d2017c252b",
+      "subject": "Weekly releases",
+      "state": "signed",
+      "scope": "team",
+      "proposed_by": {
+        "kind": "agent",
+        "person": "p_luis",
+        "tool": "claude-code"
+      },
+      "proposed_at": 1793019600000,
+      "decided_at": 1793020200000,
+      "superseded_at": null,
+      "alternatives": [
+        "Yes",
+        "No"
+      ],
+      "recommended": 0,
+      "choice": 0,
+      "chosen": "Yes",
+      "initiatives": [],
+      "implemented_by": [],
+      "implementation": null,
+      "merges": [],
+      "point": null,
+      "returns_to": null,
+      "reverted_by": [],
+      "files": [],
+      "area": "other",
+      "in_force": true,
+      "on_path": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+      "to": "sha256:d0c38f08d520044c9a18bdc566f8180f4d87f2c7de20b9ac34d7b820c1cf75c9",
+      "kind": "supersedes"
+    },
+    {
+      "from": "sha256:7e418ab6eb1566363948cc492196159a445b9aa941bf594af06945ad9cecca8c",
+      "to": "sha256:d0c38f08d520044c9a18bdc566f8180f4d87f2c7de20b9ac34d7b820c1cf75c9",
+      "kind": "builds_on",
+      "files": [
+        "core/projection.py"
+      ]
+    },
+    {
+      "from": "sha256:70bbeeaab6695b7c5c0ecd6f62c3d0c5288bdbd86ef42eb6e454fc7ad74c6067",
+      "to": "sha256:c97bbbe33a8283325a39c55bea23153521653367c67661eb7a8832ffea228cd3",
+      "kind": "builds_on",
+      "files": [
+        "node/api.py"
+      ]
+    },
+    {
+      "from": "sha256:4f0c7b3f10c81137366080806ec0bf262868603516a2580f066ea3d341480ffb",
+      "to": "sha256:c97bbbe33a8283325a39c55bea23153521653367c67661eb7a8832ffea228cd3",
+      "kind": "builds_on",
+      "files": [
+        "docs/specs/02-node.md"
+      ]
+    },
+    {
+      "from": "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+      "to": "sha256:d0c38f08d520044c9a18bdc566f8180f4d87f2c7de20b9ac34d7b820c1cf75c9",
+      "kind": "builds_on",
+      "files": [
+        "core/store.py",
+        "core/events.py"
+      ]
+    },
+    {
+      "from": "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+      "to": "sha256:7e418ab6eb1566363948cc492196159a445b9aa941bf594af06945ad9cecca8c",
+      "kind": "builds_on",
+      "files": [
+        "core/projection.py"
+      ]
+    },
+    {
+      "from": "sha256:9e1795f99184c259ce70b7caa7fccfde4134ab14edddedf39a4bf0318a38c0f3",
+      "to": "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+      "kind": "builds_on",
+      "files": [
+        "core/store.py"
+      ]
+    },
+    {
+      "from": "sha256:8bd54cca3c4b8c135da918e984a2a443b813c35793833b8009f938d20d15d7a8",
+      "to": "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+      "kind": "builds_on",
+      "files": [
+        "core/store.py"
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "spec",
+      "decisions": 2
+    },
+    {
+      "id": "core",
+      "decisions": 5
+    },
+    {
+      "id": "node",
+      "decisions": 2
+    },
+    {
+      "id": "docs",
+      "decisions": 1
+    },
+    {
+      "id": "(root)",
+      "decisions": 1
+    },
+    {
+      "id": "web",
+      "decisions": 1
+    },
+    {
+      "id": "other",
+      "decisions": 1
+    }
+  ],
+  "present": [
+    "sha256:dc9c4d962abcae0aec387d18c2fe35bda65569a54b71724de904a25b53f6d845",
+    "sha256:c97bbbe33a8283325a39c55bea23153521653367c67661eb7a8832ffea228cd3",
+    "sha256:7e418ab6eb1566363948cc492196159a445b9aa941bf594af06945ad9cecca8c",
+    "sha256:4f0c7b3f10c81137366080806ec0bf262868603516a2580f066ea3d341480ffb",
+    "sha256:791fdc0a58d2d8de6624800430aa117f67bd6529d906ead20587341abb3031d9",
+    "sha256:8bd54cca3c4b8c135da918e984a2a443b813c35793833b8009f938d20d15d7a8",
+    "sha256:33f7c73b86865c952e94fd14cdfd777f19321b21c4a643a974d029f141fe8a4f",
+    "sha256:e030e79d52371baafc2df5047f2625882688f6e1ffd3eba44a500a99a684e38d",
+    "sha256:79e956e45069edef4c2c25dbcb9dbfa6c0ee6ce3503ab0853ab597259f30e0e8",
+    "sha256:52369802353f7a257d2db323b3f5ff228d3de6569b39536c4c8851d2017c252b"
+  ],
+  "timeline": [],
+  "initiatives": {},
+  "tasks": {}
+}

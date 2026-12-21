@@ -1,0 +1,34 @@
+file src/api/orders.ts TypeScript
+file src/db/connection.ts TypeScript
+file src/domain/order.ts TypeScript
+file src/inventory/stock.ts TypeScript
+file src/payments/charge.ts TypeScript
+file src/repo/orders.ts TypeScript
+file src/services/ordering.ts TypeScript
+edge src/api/orders.ts -> src/services/ordering.ts (3)
+edge src/payments/charge.ts -> src/domain/order.ts (4)
+edge src/repo/orders.ts -> src/db/connection.ts (4)
+edge src/repo/orders.ts -> src/domain/order.ts (4)
+edge src/services/ordering.ts -> src/domain/order.ts (3)
+edge src/services/ordering.ts -> src/repo/orders.ts (3)
+symbol src/api/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/ [src/services/ordering.ts] (1)
+symbol src/api/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place(). [src/services/ordering.ts] (1)
+symbol src/api/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/api/`orders.ts`/postOrder(). -> scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place(). [src/services/ordering.ts] (1)
+symbol src/payments/charge.ts: scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/ [src/domain/order.ts] (1)
+symbol src/payments/charge.ts: scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order# [src/domain/order.ts] (1)
+symbol src/payments/charge.ts: scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge(). -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order# [src/domain/order.ts] (1)
+symbol src/payments/charge.ts: scip-typescript npm fixture-shop 0.0.0 src/payments/`charge.ts`/charge(). -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(amount) [src/domain/order.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/ [src/db/connection.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect(). [src/db/connection.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/ [src/domain/order.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order# [src/domain/order.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save(). -> scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect(). [src/db/connection.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save(). -> scip-typescript npm fixture-shop 0.0.0 src/db/`connection.ts`/connect().typeLiteral0:url. [src/db/connection.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save(). -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order# [src/domain/order.ts] (1)
+symbol src/repo/orders.ts: scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save(). -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`().(orderId) [src/domain/order.ts] (1)
+symbol src/services/ordering.ts: scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/ [src/domain/order.ts] (1)
+symbol src/services/ordering.ts: scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order# [src/domain/order.ts] (1)
+symbol src/services/ordering.ts: scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/ [src/repo/orders.ts] (1)
+symbol src/services/ordering.ts: scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/ -> scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save(). [src/repo/orders.ts] (1)
+symbol src/services/ordering.ts: scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place(). -> scip-typescript npm fixture-shop 0.0.0 src/domain/`order.ts`/Order#`<constructor>`(). [src/domain/order.ts] (1)
+symbol src/services/ordering.ts: scip-typescript npm fixture-shop 0.0.0 src/services/`ordering.ts`/place(). -> scip-typescript npm fixture-shop 0.0.0 src/repo/`orders.ts`/save(). [src/repo/orders.ts] (1)

@@ -1,0 +1,133 @@
+{
+  "claude_version": "2.1.292 (Claude Code)",
+  "interactions": [
+    {
+      "cwd": "main",
+      "argv": [
+        "mcp",
+        "add",
+        "--scope",
+        "local",
+        "agatha",
+        "--",
+        "/opt/agatha",
+        "mcp",
+        "--tool",
+        "claude-code"
+      ],
+      "exit": 0,
+      "stdout": "Added stdio MCP server agatha with command: /opt/agatha mcp --tool claude-code to local config\nFile modified: {{config_dir}}/.claude.json [project: {{main}}]\n",
+      "stderr": "",
+      "mcpServers_by_project": {
+        "{{main}}": {
+          "agatha": {
+            "type": "stdio",
+            "command": "/opt/agatha",
+            "args": [
+              "mcp",
+              "--tool",
+              "claude-code"
+            ],
+            "env": {}
+          }
+        }
+      }
+    },
+    {
+      "cwd": "main",
+      "argv": [
+        "mcp",
+        "add",
+        "--scope",
+        "local",
+        "agatha",
+        "--",
+        "/opt/agatha",
+        "mcp",
+        "--tool",
+        "claude-code"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "MCP server agatha already exists in local config\n",
+      "mcpServers_by_project": {
+        "{{main}}": {
+          "agatha": {
+            "type": "stdio",
+            "command": "/opt/agatha",
+            "args": [
+              "mcp",
+              "--tool",
+              "claude-code"
+            ],
+            "env": {}
+          }
+        }
+      }
+    },
+    {
+      "cwd": "main",
+      "argv": [
+        "mcp",
+        "remove",
+        "--scope",
+        "local",
+        "agatha"
+      ],
+      "exit": 0,
+      "stdout": "Removed MCP server agatha from local config\nFile modified: {{config_dir}}/.claude.json [project: {{main}}]\n",
+      "stderr": "",
+      "mcpServers_by_project": {
+        "{{main}}": {}
+      }
+    },
+    {
+      "cwd": "main",
+      "argv": [
+        "mcp",
+        "remove",
+        "--scope",
+        "local",
+        "agatha"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "No MCP server named \"agatha\" in local scope\n",
+      "mcpServers_by_project": {
+        "{{main}}": {}
+      }
+    },
+    {
+      "cwd": "worktree",
+      "argv": [
+        "mcp",
+        "add",
+        "--scope",
+        "local",
+        "agatha",
+        "--",
+        "/opt/agatha",
+        "mcp",
+        "--tool",
+        "claude-code"
+      ],
+      "exit": 0,
+      "stdout": "Added stdio MCP server agatha with command: /opt/agatha mcp --tool claude-code to local config\nFile modified: {{config_dir}}/.claude.json [project: {{worktree}}]\n",
+      "stderr": "",
+      "mcpServers_by_project": {
+        "{{main}}": {
+          "agatha": {
+            "type": "stdio",
+            "command": "/opt/agatha",
+            "args": [
+              "mcp",
+              "--tool",
+              "claude-code"
+            ],
+            "env": {}
+          }
+        }
+      }
+    }
+  ]
+}

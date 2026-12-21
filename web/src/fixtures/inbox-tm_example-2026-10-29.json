@@ -1,0 +1,306 @@
+{
+ "person": "p_luis",
+ "at": null,
+ "items": [
+  {
+   "anchors": [
+    {
+     "commit": "66849e1bae7963f524e465fa4a63e8c81d6b421b",
+     "kind": "file",
+     "path": ".github/workflows",
+     "repo": "github.com/agathaos-dev/agathaos"
+    }
+   ],
+   "evidence": [],
+   "kind": "signal",
+   "ms": 1793155620407,
+   "opened_by": "sha256:2cf37b5f5727bbf10339b70eb2cf4c4348118abbe45c7fee4ef93c98e8df941b",
+   "scope": "team",
+   "severity": 3,
+   "subject": "sha256:2cf37b5f5727bbf10339b70eb2cf4c4348118abbe45c7fee4ef93c98e8df941b",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "raised_by": {
+     "kind": "agent",
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "reason": "CI on GitHub Actions is blocked by billing. Every job of PR #65 (R3, task sha256:fcc13c69…) failed in 3 s with \"The job was not started because recent account payments have failed or your spending limit needs to be increased\". PRs cannot be merged until Luis fixes Billing & plans on GitHub. Affects #65 and C2's PR.",
+    "scope": "team",
+    "severity": 3,
+    "state": "raised"
+   },
+   "drafts": []
+  },
+  {
+   "anchors": [
+    {
+     "commit": "5d745c218ae60220dff1b96f617e1a70af60f4eb",
+     "kind": "file",
+     "path": "integrations/shortcut/src/agatha_shortcut/client.py",
+     "repo": "github.com/agathaos-dev/agathaos"
+    },
+    {
+     "commit": "5d745c218ae60220dff1b96f617e1a70af60f4eb",
+     "kind": "file",
+     "path": "integrations/shortcut/tests/fixtures/workspace.json",
+     "repo": "github.com/agathaos-dev/agathaos"
+    },
+    {
+     "commit": "5d745c218ae60220dff1b96f617e1a70af60f4eb",
+     "kind": "file",
+     "path": "node/src/agatha_node/shortcut.py",
+     "repo": "github.com/agathaos-dev/agathaos"
+    }
+   ],
+   "evidence": [],
+   "kind": "signal",
+   "ms": 1793134066671,
+   "opened_by": "sha256:1f1eb2afcc07c27fd2a919291c92fc2a39193f4d1c7440ad07c59c04865abbb0",
+   "scope": "team",
+   "severity": 2,
+   "subject": "sha256:1f1eb2afcc07c27fd2a919291c92fc2a39193f4d1c7440ad07c59c04865abbb0",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "raised_by": {
+     "kind": "agent",
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "reason": "T8 Shortcut connector: still unconfirmed whether `PUT /api/v3/stories/{id}` with `labels` replaces or adds to a story's labels. The v3 OpenAPI description (checked 2026-10-27) only says `labels` is \"An array of labels attached to the story\" (CreateLabelParams, `name` required); there is no labels_add/labels_remove. The connector does not rely on either: it GETs the story, sends the whole set (team labels + one `agatha:<state>`), and checks the story the PUT answers with; if the old `agatha:` label stays (add semantics), it reports it once and does not retry until the state changes. Tests pin both behaviors. What is missing: a recording from Luis's test Shortcut workspace (token stored with `agatha shortcut token`, never in chat), which would settle this and replace the doc-shaped fixtures in integrations/shortcut/tests/fixtures. Also unconfirmed from the docs: whether `labels: [{name}]` reuses an existing workspace label of that name, and whether `POST /stories/search` (no pagination parameters documented) caps its results.",
+    "scope": "team",
+    "severity": 2,
+    "state": "raised"
+   },
+   "drafts": []
+  },
+  {
+   "anchors": [],
+   "evidence": [],
+   "kind": "task_proposal",
+   "ms": 1792804146772,
+   "opened_by": "sha256:c97b63c9e3cd8fa508dc327393d524d5f9f8e427a68197a35c37f5e105500a40",
+   "scope": "sha256:4ff05c56a8b145d9e56e1066e373993f59351ff869692c24e295dc5fbb6ccb21",
+   "severity": 0,
+   "subject": "sha256:c97b63c9e3cd8fa508dc327393d524d5f9f8e427a68197a35c37f5e105500a40",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "implements": [],
+    "initiative": "sha256:4ff05c56a8b145d9e56e1066e373993f59351ff869692c24e295dc5fbb6ccb21",
+    "proposed_by": {
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "state": "proposed",
+    "title": "Sign from a second computer: a node learns a passkey registered through another node",
+    "tracker": []
+   },
+   "actions": [
+    "proposal.dismissed",
+    "task.created"
+   ],
+   "task_titles": {},
+   "scope_title": "Phase 4 — decisions, inbox, passkeys",
+   "drafts": []
+  },
+  {
+   "anchors": [
+    {
+     "commit": "66a56ba6ab7515984565ccc7ff43ab1a2ff8cb86",
+     "kind": "file",
+     "path": "spec/SPEC.md",
+     "repo": "github.com/agathaos-dev/agathaos"
+    },
+    {
+     "commit": "66a56ba6ab7515984565ccc7ff43ab1a2ff8cb86",
+     "kind": "file",
+     "path": "docs/ARCHITECTURE.md",
+     "repo": "github.com/agathaos-dev/agathaos"
+    }
+   ],
+   "evidence": [],
+   "kind": "decision",
+   "ms": 1793074418981,
+   "opened_by": "sha256:3c2247829e1c55102ea3b7070812e9259509229947cf01fcca918bf2987d6a20",
+   "scope": "team",
+   "severity": 0,
+   "subject": "sha256:3c2247829e1c55102ea3b7070812e9259509229947cf01fcca918bf2987d6a20",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "alternatives": [
+     "A. Keep agents signing with their person's node key; sessions tell instances apart",
+     "B. An ephemeral ed25519 key per session, registered by the node and expiring with the session",
+     "C. Short-lived certificates issued by the hosted server, bound to person, tool and session (workload identity)"
+    ],
+    "content": {
+     "hash": "sha256:61da649d5d64a5d3f63f341f5badcad36e8902c49d553bd3dba2b53ef6298fd3",
+     "key_scope": "ks_d407305582b9c392f558647b04c7dff8",
+     "suppressed": false
+    },
+    "history": [],
+    "implemented_by": [],
+    "proposed_by": {
+     "kind": "agent",
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "recommended": 2,
+    "replaces": [],
+    "scope": "team",
+    "state": "proposed",
+    "subject": "Cryptographic identity of an agent session, beyond its person's node key (future version)",
+    "supersedes": {}
+   },
+   "drafts": []
+  },
+  {
+   "anchors": [
+    {
+     "commit": "66a56ba6ab7515984565ccc7ff43ab1a2ff8cb86",
+     "kind": "file",
+     "path": "spec/SPEC.md",
+     "repo": "github.com/agathaos-dev/agathaos"
+    },
+    {
+     "commit": "66a56ba6ab7515984565ccc7ff43ab1a2ff8cb86",
+     "kind": "file",
+     "path": "docs/ARCHITECTURE.md",
+     "repo": "github.com/agathaos-dev/agathaos"
+    }
+   ],
+   "evidence": [],
+   "kind": "decision",
+   "ms": 1793074427576,
+   "opened_by": "sha256:b5998ba51e9fd90f57a1bdeb4237220f33bf95cc7859cf5f7247691915f3ced0",
+   "scope": "team",
+   "severity": 0,
+   "subject": "sha256:b5998ba51e9fd90f57a1bdeb4237220f33bf95cc7859cf5f7247691915f3ced0",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "alternatives": [
+     "A. No brake in Agatha; stopping agents is left to their tool and their person",
+     "B. A halt signed by a person (team.halted / team.resumed, admin or decider in scope): sessions and proposals refused, agent hooks block tool calls",
+     "C. B, and every strict gate fails while halted, so the GitHub Action blocks merges"
+    ],
+    "content": {
+     "hash": "sha256:05a6f2c6cd5c72a700cfe03f3ae8dbc1378f9b77a774e94204a2fa59e0cd09f4",
+     "key_scope": "ks_d407305582b9c392f558647b04c7dff8",
+     "suppressed": false
+    },
+    "history": [],
+    "implemented_by": [],
+    "proposed_by": {
+     "kind": "agent",
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "recommended": 2,
+    "replaces": [],
+    "scope": "team",
+    "state": "proposed",
+    "subject": "Team brake: stopping the agents of a team or initiative (future version)",
+    "supersedes": {}
+   },
+   "drafts": []
+  },
+  {
+   "anchors": [
+    {
+     "commit": "5d745c218ae60220dff1b96f617e1a70af60f4eb",
+     "kind": "file",
+     "path": "docs/specs/06-web-queues-connectors-report.md",
+     "repo": "github.com/agathaos-dev/agathaos"
+    },
+    {
+     "commit": "5d745c218ae60220dff1b96f617e1a70af60f4eb",
+     "kind": "file",
+     "path": "node/src/agatha_node/shortcut.py",
+     "repo": "github.com/agathaos-dev/agathaos"
+    }
+   ],
+   "evidence": [],
+   "kind": "decision",
+   "ms": 1793134066855,
+   "opened_by": "sha256:276437cf5a757cd7714fe8ddbd0cf4a5e356776be4723dc1dc6c9731331d5c49",
+   "scope": "sha256:48254ab5778edab54a8d14800dd5ec670dd68e10b09c764780f2ecec11adf67b",
+   "severity": 0,
+   "subject": "sha256:276437cf5a757cd7714fe8ddbd0cf4a5e356776be4723dc1dc6c9731331d5c49",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "alternatives": [
+     "Only the label: Agatha writes nothing else to Shortcut; the task's tracker anchor already links Agatha to the story",
+     "Also an external link on the story (UpdateStory `external_links`) to http://localhost:7340/t/{team}/tasks/{id}",
+     "Put the link in the label's description"
+    ],
+    "content": {
+     "hash": "sha256:494b8c4ba18a779ed14435073aadd8c1930dbee8675c1de26f6b169b99ad0b4b",
+     "key_scope": "ks_cc7012a5d654bef14c83ae8dedb41722",
+     "suppressed": false
+    },
+    "history": [],
+    "implemented_by": [],
+    "proposed_by": {
+     "kind": "agent",
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "recommended": 0,
+    "replaces": [],
+    "scope": "sha256:48254ab5778edab54a8d14800dd5ec670dd68e10b09c764780f2ecec11adf67b",
+    "state": "proposed",
+    "subject": "Shortcut connector: the link from a story to its Agatha task view — write it on the story, or only the label",
+    "supersedes": {}
+   },
+   "scope_title": "Phase 6 — the future in Agatha, Board, queues, Shortcut, change report",
+   "drafts": []
+  },
+  {
+   "anchors": [],
+   "evidence": [],
+   "kind": "task_proposal",
+   "ms": 1793218175172,
+   "opened_by": "sha256:e16589e8d8727d041f3d18a6ccc04ca90d963568d72969656a8c161f8512e8b5",
+   "scope": "sha256:726f992f13f8530b241fa5f5c36c4d6a937e5834478f40e6c11dc5c8f5567c26",
+   "severity": 0,
+   "subject": "sha256:e16589e8d8727d041f3d18a6ccc04ca90d963568d72969656a8c161f8512e8b5",
+   "to": [
+    "p_luis"
+   ],
+   "entity": {
+    "content": {
+     "hash": "sha256:308d389d7d403d4b276f167546c5f9ee67ee4e3e20c49a4fefecbd411ba65d0a",
+     "key_scope": "ks_62fc2e953851cc1532e9608db55353ce",
+     "suppressed": false
+    },
+    "implements": [],
+    "initiative": "sha256:726f992f13f8530b241fa5f5c36c4d6a937e5834478f40e6c11dc5c8f5567c26",
+    "proposed_by": {
+     "person": "p_luis",
+     "tool": "claude-code"
+    },
+    "state": "proposed",
+    "title": "Spec after the hosted MVP: open core, organizations and projects, managed service, Codex hooks, phases",
+    "tracker": []
+   },
+   "actions": [
+    "proposal.dismissed",
+    "task.created"
+   ],
+   "task_titles": {},
+   "scope_title": "Hosted MVP (phase 8 slice): sign at a domain, server node, deploy",
+   "drafts": []
+  }
+ ]
+}

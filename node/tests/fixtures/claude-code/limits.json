@@ -1,0 +1,24 @@
+{
+  "read": "2026-10-26",
+  "client": "Claude Code documentation as published on 2026-10-26 (local CLI and desktop bundle 2.1.308)",
+  "hooks": {
+    "url": "https://code.claude.com/docs/en/hooks",
+    "section": "JSON output; Add context for Claude",
+    "additional_context_max_chars": 10000,
+    "measured": "each string on its own: additionalContext, systemMessage, initialUserMessage and plain stdout",
+    "over_limit": "saved to a file in the session directory; Claude gets the file path and a preview of the first 2,000 characters, and is not asked to read the file",
+    "preview_chars": 2000,
+    "configurable": false
+  },
+  "mcp": {
+    "url": "https://code.claude.com/docs/en/mcp",
+    "section": "MCP output limits and warnings",
+    "warning_tokens": 10000,
+    "default_max_tokens": 25000,
+    "max_tokens_env": "MAX_MCP_OUTPUT_TOKENS",
+    "text_result_max_chars": 50000,
+    "over_limit": "a successful text result longer than 50,000 characters, or over the token limit, is saved to a file in the session's tool-results directory and replaced with a message naming the file",
+    "per_tool_override": "_meta[\"anthropic/maxResultSizeChars\"] in tools/list, up to 500,000 characters",
+    "error_result": "error text longer than about 11,000 characters keeps its first and last 5,000 characters"
+  }
+}
