@@ -2,7 +2,7 @@
 // task → back keeps the same document (a marker set on `window` survives, which
 // a page load would clear), the sidebar never leaves the DOM, the new page's
 // heading takes the focus, and back restores where the Board was scrolled.
-// Create, at the top of the sidebar (P15.25), opens its page the same way.
+// Create, at the top of the sidebar, opens its page the same way.
 
 import { waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it } from "vitest";
@@ -12,7 +12,7 @@ import { close, open } from "./harness";
 import { TEAM } from "./fixtures";
 import { VIEWS, type Routes } from "./views";
 
-// The project the Board shows is the one chosen last in this browser (P15.25).
+// The project the Board shows is the one chosen last in this browser.
 beforeEach(() => window.localStorage.setItem("agatha.project", TEAM));
 afterEach(() => {
   window.localStorage.removeItem("agatha.project");

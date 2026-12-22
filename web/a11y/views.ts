@@ -133,9 +133,9 @@ function signedIn(items: unknown[] = [], info: NodeInfo = INFO): Routes {
       ? { ...PASSWORD_PROVIDERS, "GET /api/account/password": { username: "luis", can_set: true } }
       : { "GET /api/login/providers": reply(404, { detail: "not hosted" }) }),
     "GET /api/onboarding": { hosted: false, steps: [], current: null },
-    // The navigation reads what the person may sign, to show Team to admins (P15.16).
+    // The navigation reads what the person may sign, to show Team to admins.
     ...Object.fromEntries(info.teams.filter((team) => MEMBERS[team] !== undefined).map((team) => [`GET /api/t/${team}/members`, MEMBERS[team]])),
-    // And each project's board, to show Create to a person who may create (P15.25).
+    // And each project's board, to show Create to a person who may create.
     ...Object.fromEntries(info.teams.map((team) => [`GET /api/t/${team}/board`, team === TEAM ? BOARD_VIEW : { at: null, initiatives: [] }])),
     ...inbox(ORG, []),
     ...inbox(TEAM, items),
@@ -144,7 +144,7 @@ function signedIn(items: unknown[] = [], info: NodeInfo = INFO): Routes {
 
 const encoded = encodeURIComponent;
 
-// Invitations by email and a first passkey (P15.13, node/src/agatha_node/invites.py).
+// Invitations by email and a first passkey (node/src/agatha_node/invites.py).
 const HOSTED_SIGNED_IN: NodeInfo = { ...HOSTED_INFO, persons: { [TEAM]: PERSON } };
 const EMAIL_INVITATIONS = [
   { id: "ei_1", team: TEAM, person: "p_ana", email: "ana@example.com", invited_by: PERSON, issued_ms: 1792569600000, expires_ms: 1793174400000, used_ms: null, state: "sent" },
@@ -210,7 +210,7 @@ const en = translator("en");
 const FINISHED = en("start.finished").slice(0, 20);
 const HOSTED = en("start.hosted").slice(0, 20);
 
-// Get started at each step of the first run (P15.5), and on a hosted node.
+// Get started at each step of the first run, and on a hosted node.
 // The last item is a text that shows the step loaded ("Get started" alone is
 // also the navigation link).
 const START: [string, Onboarding, NodeInfo, string][] = [
@@ -237,7 +237,7 @@ export const VIEWS: View[] = [
   },
   {
     name: "task",
-    // Opened from a Board card, with a filter: the back link and Board marked (P15.19).
+    // Opened from a Board card, with a filter: the back link and Board marked.
     path: `/t/${TEAM}/tasks/${encoded(TASK)}?from=${encodeURIComponent("/board?q=task")}`,
     routes: { ...signedIn(), [`GET /api/t/${TEAM}/tasks/${TASK}`]: TASK_VIEW },
     ready: "Built the timeline",
@@ -367,7 +367,7 @@ export const VIEWS: View[] = [
     ready: "The why: a goal",
   },
   // With two projects the Work views show a selector, a label holding a select
-  // (P15.25 fix): it stays one row, `[project ▾] / Title`.
+  //: it stays one row, `[project ▾] / Title`.
   {
     name: "board, two projects",
     path: `/board?project=${TEAM}`,

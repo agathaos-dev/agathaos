@@ -1,6 +1,6 @@
 // First passkeys waiting for this admin (decision 9fbbca7d): one inbox item per
 // passkey a person invited by email created, "<person> registered a passkey on
-// <device>", with its fingerprint words (P15.23), the ones the person's invitation
+// <device>", with its fingerprint words, the ones the person's invitation
 // page shows. Approving signs the `key.registered` draft the
 // node made for this admin, with one passkey assertion. The invitation went to the
 // invited address, so nobody reads the fingerprint aloud; it stays visible.

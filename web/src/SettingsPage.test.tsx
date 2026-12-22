@@ -253,7 +253,7 @@ function show(
 
 const SERVER = "p_agatha_server";
 const FINGERPRINT = "0a1b 2c3d 4e5f 6a7b 8c9d";
-const PHRASE = "angle earth sniff sudden blouse zebra cliff trade"; // what people compare (P15.23)
+const PHRASE = "angle earth sniff sudden blouse zebra cliff trade"; // what people compare
 
 const CREATION = {
   rp: { id: "localhost", name: "Agatha" },
@@ -326,7 +326,7 @@ describe("SettingsPage", () => {
     expect(luis.getByText("you")).toBeTruthy();
     const roles = luis.getAllByTestId("role").map((r) => r.textContent);
     expect(roles).toEqual(["admin whole projectRevoke", "dev whole projectRevoke"]);
-    // Your own passkeys are in My account only (P15.21); your computers stay here.
+    // Your own passkeys are in My account only; your computers stay here.
     const keys = luis.getAllByTestId("key");
     expect(keys.map((k) => k.dataset.class)).toEqual(["node"]);
     expect(within(keys[0]!).getByText("n_luis_mac · this computer · active")).toBeTruthy();
@@ -512,7 +512,7 @@ describe("SettingsPage", () => {
         keys: m.keys.map((k) => ({ ...k, actions: [] })),
       })),
     };
-    // Team is for a person who runs it (P15.17): no member, no form, no button.
+    // Team is for a person who runs it: no member, no form, no button.
     show(view);
     expect(await screen.findByTestId("admin-only")).toBeTruthy();
     expect(screen.queryByTestId("member")).toBeNull();
@@ -527,7 +527,7 @@ describe("SettingsPage", () => {
       { id: id("8"), short: "88888888", type: "person.added", data: {}, person: "p_cruz" },
     ];
     // Members counts the drafts about members and links to Drafts instead of
-    // listing them again (P15.21); the newcomers' drafts are on Drafts only.
+    // listing them again; the newcomers' drafts are on Drafts only.
     show({ ...VIEW, drafts });
     await screen.findAllByTestId("member");
     const [waiting] = screen.getAllByTestId("waiting");
@@ -767,7 +767,7 @@ describe("SettingsPage", () => {
   });
 });
 
-describe("My account and the admin sections (P15.16, P15.17, P15.21)", () => {
+describe("My account and the admin sections", () => {
   it("keeps My account personal: devices, profile and your passkeys, no members and no team changes", async () => {
     show(VIEW, { section: "account" });
     expect(await screen.findByRole("heading", { level: 1, name: "My account" })).toBeTruthy();
@@ -1085,7 +1085,7 @@ describe("the theme cards of Appearance (decision 0181)", () => {
   });
 });
 
-describe("Setup and Appearance (P15.17, P15.21)", () => {
+describe("Setup and Appearance", () => {
   afterEach(cleanup);
 
   it("shows Setup read-only once, with the commands that set each part up folded as help", async () => {

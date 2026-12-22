@@ -100,7 +100,7 @@ interface Call {
   body: unknown;
 }
 
-// Whether the node answered the members view that names the team's people (P15.22).
+// Whether the node answered the members view that names the team's people.
 let named = false;
 
 // A node that answers the inbox routes; `onDraft` answers POST /drafts.
@@ -593,7 +593,7 @@ describe("inbox view", () => {
     expect(screen.getByRole("heading", { name: "Bandeja de entrada" })).toBeTruthy();
   });
 
-  it("names a next step when the inbox is empty: Next and queue (P15.24)", async () => {
+  it("names a next step when the inbox is empty: Next and queue", async () => {
     show([]);
     await screen.findByTestId("empty");
     const next = screen.getByTestId("empty-next");
@@ -603,7 +603,7 @@ describe("inbox view", () => {
     expect(within(next).getByRole("link", { name: "Next and queue" }).getAttribute("href")).toBe("/board?view=queue");
   });
 
-  it("confirms the viewer's own queue in one place: it links to Next and queue (P15.24)", async () => {
+  it("confirms the viewer's own queue in one place: it links to Next and queue", async () => {
     const own = { ...QUEUE_ITEM, entity: { person: "p_luis", tasks: [TASK] }, actions: ["proposal.dismissed", "queue.confirmed"] };
     const { calls } = show([own]);
     const [card] = await cards();
@@ -636,7 +636,7 @@ describe("inbox view", () => {
 const BATCH_A = item({ ...DECISION_ITEM, subject: id("a"), entity: { ...DECISION_ITEM.entity, subject: "Keep drafts in SQLite" } });
 const BATCH_B = item({ ...DECISION_ITEM, subject: id("b"), entity: { ...DECISION_ITEM.entity, subject: "Core stays alone" } });
 
-describe("the project filter (P15.25 fix)", () => {
+describe("the project filter", () => {
   it("offers projects by name, never the organization's log, whose items still show", async () => {
     const logs = { org_acme: "Acme", tm_api: "Acme API", tm_web: "Acme Web" };
     const teams = Object.keys(logs);
@@ -1075,7 +1075,7 @@ describe("inbox presentation", () => {
   });
 });
 
-// P15.22: in the details, people by name and plain labels; ids only in Technical details.
+// In the details, people by name and plain labels; ids only in Technical details.
 describe("inbox details: technical details", () => {
   it("shows no raw id, person id, sha256 or key id outside Technical details", async () => {
     const [passed, failed] = GATE_CONFLICT.conflict_events!;

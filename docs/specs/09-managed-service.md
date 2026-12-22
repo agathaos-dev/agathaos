@@ -25,7 +25,7 @@ in the private repository `<vendor>/agatha-cloud` (decision `bfcaf3d4…`).
 | Signing person events | passkeys only | passkeys only |
 | Portal for clients and auditors | no (roles `observer` and `client` work in the web app and API) | yes, add-on |
 | Billing | none | per developer, portal add-on |
-| Operations | the customer runs it (runbook `docs/dogfood/hosted.md`) | The vendor runs it |
+| Operations | the customer runs it (runbook `docs/self-hosting/render.md`) | The vendor runs it |
 | Log source of truth | customer's git repositories | customer's git repositories |
 
 The rule for any new feature: if a single organization needs it to govern its
@@ -65,11 +65,11 @@ proposed in agathaOS first.
 - A tenant is one organization (spec 08). The managed service hosts many; the
   open server hosts one.
 - Isolation per organization: separate database schemas (already one schema
-  per team in C3), separate data directories, separate deploy keys and forge
+  per team), separate data directories, separate deploy keys and forge
   tokens, separate encryption keys of the server's service person per
   organization. No query or cache spans organizations.
 - The server joins each organization as a node of a service person with role
-  `observer` (decision C0.3), registered by the organization's admin with a
+  `observer` (spec 07), registered by the organization's admin with a
   passkey. The vendor's staff hold no role in customer logs.
 - Each organization's logs are git repositories the customer owns
   (decision `41c05d08…`); the service has push access through a deploy key the
@@ -128,7 +128,7 @@ proposed in agathaOS first.
 
 ## Operations
 
-- Backups per organization (encrypted, off-provider; as in C4), restore
+- Backups per organization (encrypted, off-provider; as in spec 07), restore
   drills, retention per plan.
 - Audit log of access to the service (who logged in, what was read through
   the portal), kept outside the project logs.

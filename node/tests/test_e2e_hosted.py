@@ -1,8 +1,8 @@
 """End to end in Chromium: two persons sign in with passkeys on one hosted node
-(docs/decisions/0139, task C2).
+(docs/decisions/0139).
 
-The server's node belongs to a service person (`p_server`, observer, decision
-C0.3) and runs in hosted mode at its own origin. p_luis (admin, decider) and
+The server's node belongs to a service person (`p_server`, observer)
+and runs in hosted mode at its own origin. p_luis (admin, decider) and
 p_ana (dev) each hold a passkey for that origin in a browser of their own (a
 virtual authenticator per context, the credential added with CDP
 `WebAuthn.addCredential`). Nobody signed in sees the sign-in page; each person

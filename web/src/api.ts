@@ -14,7 +14,7 @@ import type { Assertion, CreationOptionsJSON, Registration, RequestOptionsJSON }
 export interface DraftSummary {
   id: string | null;
   short: string | null;
-  // The words people compare with what the CLI printed (P15.23), computed by the node.
+  // The words people compare with what the CLI printed, computed by the node.
   phrase?: string | null;
   team: string;
   type: string;
@@ -597,7 +597,7 @@ export interface PullRequest {
 // A task on the Board (node/src/agatha_node/board.py): its computed state, the
 // pull requests that count and the tasks it waits for (`blocked_by`, when blocked).
 // `assignee`, `open_decisions` and `evidence` are the markers of a compact card
-// (P15.18): who the task is with (the person whose confirmed queue holds it, else
+//: who the task is with (the person whose confirmed queue holds it, else
 // the person of its latest session), how many decisions it implements are still
 // open, and how much evidence it has.
 export interface BoardTask {

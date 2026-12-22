@@ -1,4 +1,4 @@
-"""`agatha metrics`: dogfood metrics of a test team, its hooks.log and a notes file."""
+"""`agatha metrics`: usage metrics of a test team, its hooks.log and a notes file."""
 
 import json
 from collections import Counter

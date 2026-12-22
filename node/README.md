@@ -2,12 +2,12 @@
 
 Package `agatha_node`, command `agatha`: CLI, local daemon, HTTP API, git sync
 and ingestion (phase 2); MCP server, agent and git hooks, sessions (phase 3);
-person drafts signed with a passkey in the browser (dogfood Block A, decisions
+person drafts signed with a passkey in the browser (decisions
 0035–0037). Specifications: `docs/specs/02-node.md` and
 `docs/specs/03-mcp-and-hooks.md` (their "As built" sections list what exists).
 
 ```
-uv tool install agathaos
+# Install first: docs/install.md (no package on PyPI yet)
 agatha init                                   # node key and config in ~/.agatha
 agatha serve                                  # API and web app on localhost:7340, sync, ingestion
 agatha team create --name N --log-remote URL --person p_you   # passkey + team.created in the browser
@@ -24,7 +24,7 @@ agatha ingest git && agatha ingest ci         # commits with Agatha-Session trai
 agatha ingest deploy --repo github.com/acme/api --commit SHA --env prod
 agatha state [--at EVENT]                     # computed state (JSON)
 agatha verify                                 # rebuild from the log and compare
-agatha metrics --from 2026-10-22              # dogfood metrics per day (Markdown; --format json)
+agatha metrics --from 2026-10-22              # usage metrics per day (Markdown; --format json)
 agatha serve --web-dir web/dist              # same; default web dir: $AGATHA_WEB_DIR or this checkout
 agatha hooks install --tool claude-code       # your hooks and MCP server (per developer, see below)
 agatha hooks install --tool git [--enforce]   # Agatha-Session commit trailer

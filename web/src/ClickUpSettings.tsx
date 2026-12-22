@@ -3,7 +3,7 @@
 // lists included), filters a list's tasks, picks some and imports them into an
 // initiative. The node proposes each task as a system proposal and drafts the
 // person's acceptance; the Sign page signs those drafts with one passkey prompt
-// (CLAUDE.md, invariant 4). The token stays on the node: the page learns only
+// (invariant 4). The token stays on the node: the page learns only
 // whether there is one and which workspaces it sees.
 
 import { type ReactNode, useEffect, useMemo, useState } from "react";

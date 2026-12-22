@@ -1,4 +1,4 @@
-// People, agents, systems and keys by name (P15.22): a person by the name the
+// People, agents, systems and keys by name: a person by the name the
 // log gave them (`person.added`, read from the node's members view), an agent by
 // its tool and the person it works for, a system by its source and node, a key by
 // its computer and person. Display only: the names come from the node; when one

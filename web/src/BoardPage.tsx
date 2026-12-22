@@ -8,17 +8,17 @@
 // task to done by hand): its cards have no buttons and are not draggable. A
 // task's state changes only when its sessions, pull requests, gates and
 // deployments are recorded; no API lets a person move a task, so the Board has
-// no drag and drop between columns (P15.18).
-// The Board is laid out like Shortcut's (P15.18): the state columns side by side
+// no drag and drop between columns.
+// The Board is laid out like Shortcut's: the state columns side by side
 // fill the window's height, the row scrolls sideways and each column scrolls on
 // its own under a fixed header with its count. A slim toolbar filters by
 // initiative, owner and text, and groups the cards by initiative as swimlanes;
 // the filters live in the address. On a phone, one column at a time, picked by
 // a tab per state or by swiping.
-// One project at a time (P15.25): a selector at the top of the page picks it,
+// One project at a time: a selector at the top of the page picks it,
 // and the browser remembers it (`./project`). Creating a task or an initiative
 // is the Create page's (`/create`, at the top of the sidebar), not the Board's.
-// The sidebar's Work subsections (P15.17, decision abb19ccf) open the rest, for
+// The sidebar's Work subsections (decision abb19ccf) open the rest, for
 // the same project: the next task with the whole queue (`/board?view=queue`),
 // the one place the viewer's queue shows, and the list of initiatives
 // (`/board?view=initiatives`).
@@ -73,7 +73,7 @@ function filterFrom(search: string): BoardFilter {
 }
 
 // The address of a Work view: its view, the project when the node has several
-// (P15.25), and on the Board its filters.
+//, and on the Board its filters.
 function viewPath(view: WorkView, project: string | null, filter: BoardFilter = NO_FILTER): string {
   const params = new URLSearchParams();
   if (view !== "board") {
@@ -101,7 +101,7 @@ function viewPath(view: WorkView, project: string | null, filter: BoardFilter = 
   return query === "" ? BOARD_PATH : `${BOARD_PATH}?${query}`;
 }
 
-// A phone (P15.18): one column at a time. The width matches the sidebar's bar.
+// A phone: one column at a time. The width matches the sidebar's bar.
 const NARROW = "(max-width: 40rem)";
 
 function useNarrow(): boolean {
@@ -129,7 +129,7 @@ function Icon(props: { d: string }) {
 const DIAMOND = "M12 3 21 12 12 21 3 12Z";
 const CHECK = "m5 12 5 5L20 7";
 
-// A compact card (P15.18): the title, which opens the Task view from anywhere on
+// A compact card: the title, which opens the Task view from anywhere on
 // the card, its initiative when the Board shows several, and short markers.
 function Card(props: {
   team: string;
@@ -190,7 +190,7 @@ function Card(props: {
 
 interface Cards {
   team: string;
-  // The Board with its filters, which the Task view links back to (P15.19).
+  // The Board with its filters, which the Task view links back to.
   from: string;
   tasks: Map<string, BoardTask>;
   // The initiative of each task, named on its card when the Board shows several.
@@ -298,7 +298,7 @@ function useFill(ref: RefObject<HTMLElement | null>) {
   });
 }
 
-// The swimlanes (P15.18): the state headers once, fixed on top, then one lane
+// The swimlanes: the state headers once, fixed on top, then one lane
 // per initiative with its cards under each state, in cells framed like the
 // ungrouped Board's columns, each scrolling on its own past a lane's height. The
 // lanes with work to do come first; those whose tasks are all finished come last,
@@ -341,7 +341,7 @@ function Lanes(props: { initiatives: BoardInitiative[]; cards: Cards; label: str
   );
 }
 
-// A phone (P15.18): a tab per state with its count, and the chosen column below,
+// A phone: a tab per state with its count, and the chosen column below,
 // which a swipe sideways changes too.
 function PhoneBoard(props: { team: string; columns: Column[]; groups: (column: Column) => { initiative: BoardInitiative; tasks: BoardTask[] }[] | null; cards: Cards; label: string }) {
   const { team, cards } = props;
@@ -403,7 +403,7 @@ function PhoneBoard(props: { team: string; columns: Column[]; groups: (column: C
 
 // The viewer's queue: the proposal open in their inbox, reordered by drag or with
 // the arrows and confirmed through a `queue.confirmed` draft; else their confirmed
-// queue, read-only. It shows in Next and queue only (P15.18).
+// queue, read-only. It shows in Next and queue only.
 function QueueSection(props: {
   team: string;
   queue: BoardQueue;
@@ -463,7 +463,7 @@ function QueueSection(props: {
   );
 }
 
-// The slim toolbar above the columns (P15.18): initiative, owner, text, grouping.
+// The slim toolbar above the columns: initiative, owner, text, grouping.
 function Toolbar(props: { team: string; view: BoardView; filter: BoardFilter; onFilter: (filter: BoardFilter) => void; locale: Locale; t: Translate }) {
   const { team, view, filter, onFilter, locale, t } = props;
   const people = owners(view);
@@ -614,7 +614,7 @@ export function BoardPage(props: {
   locale: Locale;
   t: Translate;
   search?: string;
-  // The Work subsection shown (P15.17): the Board, Next and queue, Initiatives.
+  // The Work subsection shown: the Board, Next and queue, Initiatives.
   view?: WorkView;
   replace?: (url: string) => void;
   navigate?: (url: string) => void;

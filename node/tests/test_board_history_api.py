@@ -153,7 +153,7 @@ def test_the_board_shows_the_viewers_queue_to_reorder(world: World) -> None:
 
 
 def test_a_card_names_its_assignee_open_decisions_and_evidence(world: World) -> None:
-    """P15.18: the markers of a compact card, read from the State. The person whose
+    """The markers of a compact card, read from the State. The person whose
     confirmed queue holds a task comes before the person of its sessions."""
     task = signed_by_luis(
         world,

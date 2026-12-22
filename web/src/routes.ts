@@ -1,6 +1,6 @@
 // The app's pages and their paths. The node serves index.html at each of them
 // (WEB_PAGES in node/src/agatha_node/api.py): the inbox at `/`, the passkey
-// pages at `/sign` and `/register`, Settings at `/settings/<section>` (P15.17), an
+// pages at `/sign` and `/register`, Settings at `/settings/<section>`, an
 // invitation to create a passkey at `/invite`, an invitation or sign-in link
 // by email at `/join` (`#i=` or `#e=`), the Board at `/board`, Progress at
 // `/progress`, the Decisions map at `/decisions`, the
@@ -10,7 +10,7 @@
 // the organizations of a local node, with their projects, at
 // `/settings/organizations`, and the first run, from an empty node to a first
 // signed decision, at `/start`, and the Create page for a task or an
-// initiative, at `/create` (P15.25).
+// initiative, at `/create`.
 
 export type Route =
   | { page: "inbox" }
@@ -30,7 +30,7 @@ export type Route =
   | { page: "initiative"; team: string; id: string };
 
 export const START_PATH = "/start";
-// One Settings area (P15.17, decision abb19ccf), regrouped in P15.21: My
+// One Settings area (decision abb19ccf): My
 // account, Members, Invitations, Gates, Organizations, Setup and Appearance, each
 // at `/settings/<section>`, each with one kind of action. Every section but My
 // account, Integrations and Appearance is shown to admins only (Integrations,
@@ -71,7 +71,7 @@ export function decisionOnMapPath(team: string, id: string): string {
 export const CREATE_PATH = "/create";
 export const HISTORY_PATH = "/history";
 
-// The sections of earlier versions and where they are now (P15.21): Team split
+// The sections of earlier versions and where they are now: Team split
 // into Members, Invitations and Gates; Connections and Repos merged into Setup;
 // the Organizations page became a section.
 const MOVED: Record<string, SettingsSection> = {
@@ -117,7 +117,7 @@ function sectionNamed(value: string | null): SettingsSection | null {
 }
 
 // The section of a Settings path, an earlier version's path included; `/settings`
-// with the query of P15.16 also names one (`?section=team`), else My account.
+// with an earlier version's query also names one (`?section=team`), else My account.
 export function settingsSection(pathname: string, search = ""): SettingsSection {
   if (Object.hasOwn(MOVED_PATHS, pathname)) {
     return MOVED_PATHS[pathname] ?? "account";
@@ -130,10 +130,10 @@ export function settingsSection(pathname: string, search = ""): SettingsSection 
 }
 
 // The path a URL of an earlier version moved to, or null where it did not move:
-// `/settings` and `/settings?section=<section>` (P15.16) are now
-// `/settings/<section>` (P15.17); `/settings/team`, `/settings/connections`,
+// `/settings` and `/settings?section=<section>` are now
+// `/settings/<section>`; `/settings/team`, `/settings/connections`,
 // `/settings/repos` and `/organizations` are now Members, Setup and
-// Organizations (P15.21). The fragment is kept by the caller: it may hold the
+// Organizations. The fragment is kept by the caller: it may hold the
 // entry code of a link `agatha settings` printed.
 export function redirectPath(pathname: string, search: string): string | null {
   if (pathname === "/settings" || pathname === "/settings/" || Object.hasOwn(MOVED_PATHS, pathname)) {
@@ -142,7 +142,7 @@ export function redirectPath(pathname: string, search: string): string | null {
   return null;
 }
 
-// The views of the Work area (P15.17), each a subsection of the sidebar: the
+// The views of the Work area, each a subsection of the sidebar: the
 // next task and the whole queue (`/board?view=queue`), the Board's columns
 // (`/board`) and the list of initiatives (`/board?view=initiatives`). History
 // and Drafts are their own pages.
@@ -158,7 +158,7 @@ export function workPath(view: WorkView): string {
 }
 
 // A task opened from a Work view carries that view, the Board's filters
-// included, in `from` (P15.19), and its project (P15.25): the Task view links
+// included, in `from`, and its project: the Task view links
 // back to it and the sidebar marks it. Only the Work view's own parameters are
 // kept, so a crafted `from` cannot point anywhere else.
 const FROM_PARAMS = ["view", "project", "initiative", "owner", "q", "group"];
@@ -326,7 +326,7 @@ export function backFrom(search: string): Back | null {
     return { page, path: settingsPath(section) };
   }
   if (target?.page === "board") {
-    // The Work view it came from (Next and queue confirms a queue, P15.18).
+    // The Work view it came from (Next and queue confirms a queue).
     return { page: "board", path: workPath(workView(query)) };
   }
   if (target?.page === "start") {

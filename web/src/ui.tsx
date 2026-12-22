@@ -100,7 +100,7 @@ export function Panel(props: { children: ReactNode; as?: "section" | "article" |
   );
 }
 
-/** A part of a page folded to its title until a person opens it (P15.16): the
+/** A part of a page folded to its title until a person opens it: the
     page's one primary task stays in view, everything else one click away. */
 export function Disclosure(props: { title: ReactNode; testId?: string; open?: boolean; children: ReactNode }) {
   return (
@@ -132,7 +132,7 @@ export function Field(props: { id: string; label: string; hint?: string; error?:
 }
 
 /** Nothing to show. The one place where the brand allows a light touch of humor.
- * `next` is the step to take from here (P15.24): every empty state names one. */
+ * `next` is the step to take from here: every empty state names one. */
 export function EmptyState(props: { children: ReactNode; next?: ReactNode; testId?: string }) {
   return (
     <>
@@ -148,7 +148,7 @@ export function EmptyState(props: { children: ReactNode; next?: ReactNode; testI
   );
 }
 
-/** No team on this computer yet: Get started creates the first (P15.24). */
+/** No team on this computer yet: Get started creates the first. */
 export function NoTeam(props: { t: Translate }) {
   return (
     <EmptyState testId="empty" next={<a href={START_PATH}>{props.t("empty.start")}</a>}>
@@ -198,7 +198,7 @@ export interface TechnicalRow {
   value: string;
 }
 
-/** "Technical details" (P15.22): the ids, hashes, keys and rule codes behind
+/** "Technical details": the ids, hashes, keys and rule codes behind
     what a page says in names and sentences, folded until a person opens it. The
     same for every role; rows without a value are left out, and with none the
     fold is not shown. */

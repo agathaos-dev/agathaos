@@ -67,8 +67,7 @@ Each pair the app draws text with is checked in every theme by
 
 ## Themes
 
-Since P15.10 both themes come from the brandbook alone (they replace the
-Solarized-like themes of P15.9):
+Both themes come from the brandbook alone:
 
 - **Light, "papel"** (the default): papel page, `#FFFCF6` cards and panels with
   línea borders, tinta text, ciruela secondary text. Primary buttons berenjena

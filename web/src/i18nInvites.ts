@@ -1,5 +1,5 @@
 // The strings of invitations, a first passkey at the first signature, sign-in
-// links for a new device and the pages before signing in (P15.13, decision
+// links for a new device and the pages before signing in (decision
 // a1be013a). In English; es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart
 // from i18n.ts, which spreads them into each locale, so every locale holds
 // every key (MessageKey).

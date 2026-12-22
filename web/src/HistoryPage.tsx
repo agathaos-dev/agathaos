@@ -4,7 +4,7 @@
 // (a file's linked to its line on GitHub) and links to the tasks and decisions
 // it belongs to, as the node serves them from core's projection
 // (node/src/agatha_node/history.py). People and agents read by name, each
-// event as a sentence; its ids wait in Technical details (P15.22). The Task and Decision views link their
+// event as a sentence; its ids wait in Technical details. The Task and Decision views link their
 // file and symbol anchors here; a form looks up any other. Read-only: the page
 // asks the node through `HistoryApi`, which offers no draft.
 

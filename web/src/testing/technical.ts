@@ -1,4 +1,4 @@
-// Helpers for the tests of people by name and Technical details (P15.22).
+// Helpers for the tests of people by name and Technical details.
 
 import type { MembersView } from "../api";
 

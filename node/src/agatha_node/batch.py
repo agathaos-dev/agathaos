@@ -2,7 +2,7 @@
 
 The format is core's (SPEC section 3, "Batch signatures"; decision 0106): the
 challenge is `ids.batch_challenge` over the sorted ids, and core verifies each
-event alone when it is stored (CLAUDE.md, invariant 1), so nothing here checks
+event alone when it is stored (invariant 1), so nothing here checks
 an assertion. This module decides what a node puts in a batch (decision 0113):
 
 - unsigned drafts of one team, signed in the order they were made, holding every

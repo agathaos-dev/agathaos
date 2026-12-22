@@ -1,6 +1,6 @@
 // The inbox, the app's home (docs/specs/06-web-queues-connectors-report.md):
 // the open items of the node's person in each team, triaged by what they need
-// from the viewer (P15.15, docs/decisions/0165): sign or choose, answer or
+// from the viewer (docs/decisions/0165): sign or choose, answer or
 // confirm, or only know. Inside a group items keep the order core's projection
 // gives them. A card says in one line what is asked and who asked, the
 // recommendation and the main action; alternatives, rules, conflict events,
@@ -8,7 +8,7 @@
 // item first previews what signing changes and how many events it signs; only
 // then the node makes a person draft (node/src/agatha_node/inbox.py) and the
 // person goes to the Sign page, where the passkey signs it like any draft
-// (CLAUDE.md, invariant 4). Proposed decisions with a recommendation can be put
+// (invariant 4). Proposed decisions with a recommendation can be put
 // in a batch, drafted together and signed on the Sign page with one passkey
 // prompt per project (batch.ts). A conflict shows the action that resolves it,
 // as core computed it; when none can, it says so instead of offering one. What
@@ -196,7 +196,7 @@ function TaskProposalActions(props: { team: string; item: InboxItem; t: Translat
 }
 
 // The viewer's own queue is reordered and confirmed in one place, Next and queue
-// (P15.24): the Inbox links there. Another person's queue, which Next and queue
+//: the Inbox links there. Another person's queue, which Next and queue
 // does not show, is confirmed as it is, or reordered in the details.
 function QueueProposalActions(props: {
   team: string;

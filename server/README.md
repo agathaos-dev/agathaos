@@ -92,10 +92,10 @@ server runs on Render), from `server/`:
 4. `docker compose exec server agatha-server agatha verify` checks that the
    store agrees with the log.
 
-## Register the server (C0.3)
+## Register the server
 
 The server's keys belong to a service person with role observer, so it reads
-what an observer reads and decides nothing. Once, by an admin (Luis):
+what an observer reads and decides nothing. Once, by an admin:
 
 1. Add the person `p_agatha_server` (Settings, Add person) and grant it
    observer: `agatha role grant --role observer --person p_agatha_server`.

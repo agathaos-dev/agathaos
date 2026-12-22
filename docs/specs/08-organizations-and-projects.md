@@ -30,7 +30,7 @@ signature):
 | `sha256:6d7ffa98…` | Open question: a log per project or one per organization |
 
 The recommended answer to the open question (a log per project, with a small
-organization log) is assumed below. If Luis signs another alternative, the
+organization log) is assumed below. If another alternative is signed, the
 sections "Log layout" and "Proposed events" change; the rest does not.
 
 ## Model
@@ -185,7 +185,7 @@ account. What carries continuity is only:
 
 - the project log (task, brief, decisions with rationale, attempts, session
   summaries, evidence, PRs), read through `agatha_task_context` and the
-  SessionStart hook (phase 6 T4 acceptance, decision 0108);
+  SessionStart hook (decision 0108);
 - the code repository and its commits with `Agatha-Session` trailers.
 
 Nothing in an AI tool's own memory, account or chat history is needed or

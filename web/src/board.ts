@@ -1,6 +1,6 @@
 // How the Board lays out the node's tasks: one column per state core computes
 // (docs/specs/01-core.md, "Task"), in the order work goes through them, narrowed
-// by the toolbar's filters and optionally grouped by initiative (P15.18). Display
+// by the toolbar's filters and optionally grouped by initiative. Display
 // only: each task's state, its pull requests, what it waits for and who it is
 // with come from core through the node (node/src/agatha_node/board.py); nothing
 // here moves a task (spec 06: no drag changes a state).
@@ -50,7 +50,7 @@ export function initiativeOf(view: BoardView): Map<string, BoardInitiative> {
   return new Map(view.initiatives.flatMap((i) => i.tasks.map((task) => [task.id, i] as const)));
 }
 
-// What the toolbar narrows the Board to (P15.18): one initiative, one owner (a
+// What the toolbar narrows the Board to: one initiative, one owner (a
 // person id, or NO_OWNER for the tasks nobody holds), and a text in the title of
 // the task or of its initiative; and whether the cards are grouped by initiative.
 export const NO_OWNER = "-";

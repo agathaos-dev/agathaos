@@ -6,7 +6,7 @@ at any commit and line). Each event comes in canonical order with the anchors
 that matched and what it belongs to, read from core: the tasks whose timeline
 lists it (`agatha_core.task_view.task_events`) and the decisions it is or whose
 history lists it. Events invalid by authority are flagged with core's reason.
-Nothing here recomputes state (CLAUDE.md, invariant 1).
+Nothing here recomputes state (invariant 1).
 """
 
 from __future__ import annotations

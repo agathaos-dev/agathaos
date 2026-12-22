@@ -16,7 +16,7 @@ Served at `/` by the node (and later the server). Talks only to the HTTP API.
 | History | Events for a file or symbol |
 | Settings | Members, roles, keys (passkeys and nodes), trace level, gates |
 
-As built (P15.16, decision ad58d7a6): the main navigation has four areas.
+As built (decision ad58d7a6): the main navigation has four areas.
 **Inbox** (`/`); **Work**, the Board (`/board`), which opens on the viewer's
 next task, with compact cards and the queue, initiatives and creation forms one
 click away; **Account** (`/settings`), the person's passkeys and signed-in
@@ -28,7 +28,7 @@ core's members view says (`web/src/teamAdmin.ts`). Drafts to sign are reached
 from the inbox, History from the anchors that lead to it, and Get started only
 until the first run of a local node is finished. The paths are unchanged.
 
-As built (P15.17, decision abb19ccf, which supersedes ad58d7a6 once signed): a
+As built (decision abb19ccf, which supersedes ad58d7a6 once signed): a
 fixed left sidebar, as in Shortcut, replaces the top bar. **Inbox** and
 **Work** at the top, **Settings** at the bottom; while a person is in Work or
 Settings, their subsections are listed under the link. Work: Next and queue
@@ -46,7 +46,7 @@ what they are and the CLI command that sets them up. `/settings` and
 `/settings?section=<section>` redirect to `/settings/<section>`, keeping the
 fragment. On screens up to 48rem the sidebar is a bar with a Menu button.
 
-As built (P15.21): Settings is regrouped so each section holds one kind of
+As built: Settings is regrouped so each section holds one kind of
 action. **Members** (`members`: member cards, each role shown once with its
 revocation, granting a role and revoking a member's key folded; your own
 passkeys only in My account), **Invitations** (`invitations`: invitation by
@@ -247,7 +247,7 @@ decisions it implements (those it implements and those in its scope) and its
 brief in one form, which drafts a `task.updated` with what changed, signed on
 the Sign page.
 
-As built (P15.19, record 0167): opened from a Board card or the queue, the
+As built (record 0167): opened from a Board card or the queue, the
 Task view links back to that Work view with its filters (`?from=`) and the
 sidebar marks it. A summary strip under the title (state, initiative, latest
 PR, blocked by, last session by, id) leads one panel: Why this state, Brief,
@@ -255,7 +255,7 @@ Plan (decisions it implements, then the other decisions in its scope, open
 questions, dependencies), Pull requests, Timeline, References (evidence, gate
 results, anchors). Each decision is listed once, and empty groups are left out.
 
-As built (P15.22, record 0171): the Task, Decision, Inbox (details) and
+As built (record 0171): the Task, Decision, Inbox (details) and
 History views name people and agents ("Task created by Luis.", "claude-code
 for Luis", "the key of n_ci (Luis)") from the team's members view, and say
 "someone" when the log has no name. Ids, shas, keys, rule codes and reason
@@ -279,7 +279,7 @@ optional brief, drafted as `initiative.created` and an `initiative.updated` on
 it, signed together in one batch. Both are signed on the Sign page, which
 links back. The forms sit outside the columns: cards stay inert.
 
-Since P15.25 (decision record 0174) the Board shows one project at a time,
+As built (record 0174): the Board shows one project at a time,
 picked by a selector at the top (remembered per browser, named by `?project=`
 in a link), and the creation forms left the Board's toolbar for the Create
 page (`/create`), opened by Create at the top of the sidebar for a person who

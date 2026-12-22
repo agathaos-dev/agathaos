@@ -1,9 +1,9 @@
 # Spec 07 — hosted service
 
-The hosted MVP (C0–C4, below) is built: one team on a server, deployed on
+The first hosted version (below) is built: one team on a server, deployed on
 Render. What comes after it is split between the open server (this spec) and
-the managed service (spec 09), following decisions proposed on 2026-10-28 and
-waiting for Luis's signature:
+the managed service (spec 09), following these decisions, proposed on
+2026-10-28:
 
 | Decision | Subject |
 | --- | --- |
@@ -19,12 +19,12 @@ waiting for Luis's signature:
 - Hosts one organization (spec 08): its organization log and every project
   log, one Postgres schema per project (as one per team today), one data
   directory, one origin `https://app.<domain>`.
-- Joins every log as a node of the organization's service person (C0.3),
+- Joins every log as a node of the organization's service person,
   with role `observer` in the organization and replicated into each project.
 - Organization admin views: projects, people, roles, keys, replication status
   (which projects lack a replicated person or revocation). Every change is a
   person draft signed with a passkey; the server signs nothing for people.
-- Login with passkeys (C2). A login provider interface is exposed so that
+- Login with passkeys. A login provider interface is exposed so that
   another provider can be plugged in (spec 09 uses it for SSO); the open
   server ships the passkey provider and a password provider whose sessions
   read and draft, never sign (docs/decisions/0203).
@@ -32,7 +32,7 @@ waiting for Luis's signature:
   reads (SPEC section 3). The open web app shows what these roles may read;
   the client and auditor portal is managed-only (spec 09).
 - Webhooks for GitHub and CI (ingestion server-side), as already scoped.
-- Backups, restore drill and runbook as in C4, per organization.
+- Backups, restore drill and runbook as below, per organization.
 - Not here: several organizations in one deployment, SSO, the portal,
   billing. A company that needs a second organization runs a second server.
 - As built (docs/decisions/0146): `AGATHA_LOG_REMOTES` joins the organization
@@ -64,7 +64,7 @@ waiting for Luis's signature:
 
 ## Relay
 
-The git log stays the source of truth (C0.1, decision `41c05d08…`). The relay
+The git log stays the source of truth (decision `41c05d08…`). The relay
 only shortens the time between an event being written and other nodes seeing
 it:
 
@@ -107,24 +107,22 @@ operations by the vendor. Its boundary and scope are spec 09; its code is in
   id).
 - No edition signs person events with anything but a presence key.
 
-## Hosted MVP slice (proposed, task C0)
+## First hosted version
 
-Luis chose "full hosted Agatha" as the minimum to put on a server: people sign
-with passkeys at `https://app.<domain>`, from any machine. Before any code, the
-choices below are proposed as Agatha decisions for Luis to sign in one batch.
-Tasks C1 to C4 wait for them. Until they are signed this section describes a
-proposal, not the plan; the decisions in the log are authoritative.
+The minimum on a server: people sign with passkeys at `https://app.<domain>`,
+from any machine. It started from the choices below, each an Agatha decision;
+the decisions in the log are authoritative.
 
-| # | Question | Recommended | Decision |
-| --- | --- | --- | --- |
-| C0.1 | Source of truth | The log's git repository; the server is one more always-on node that also serves the web. Relay later. | `sha256:35484657…` |
-| C0.2 | Storage | SQLite on a persistent volume; a Postgres `EventStore` next. | `sha256:bc5a9516…` |
-| C0.3 | Server identity and content custody | A service person with role `observer`; its node and encryption keys registered with a passkey that is revoked afterwards. No spec change. | `sha256:1cdadf71…` |
-| C0.4 | WebAuthn origins | A new admin event that adds an origin (spec change with vectors). | `sha256:0640d001…` |
-| C0.5 | Where it runs | A VM with Docker and Caddy (automatic TLS), a domain, daily volume backups. Luis supplies provider and domain. | `sha256:3c8a10c9…` |
-| C0.6 | Phase 8 approval | Start phase 8 for this slice only; the rest of this spec stays gated on business validation. | `sha256:910c1ccb…` |
+| Question | Recommended | Decision |
+| --- | --- | --- |
+| Source of truth | The log's git repository; the server is one more always-on node that also serves the web. Relay later. | `sha256:35484657…` |
+| Storage | SQLite on a persistent volume; a Postgres `EventStore` next. | `sha256:bc5a9516…` |
+| Server identity and content custody | A service person with role `observer`; its node and encryption keys registered with a passkey that is revoked afterwards. No spec change. | `sha256:1cdadf71…` |
+| WebAuthn origins | A new admin event that adds an origin (spec change with vectors). | `sha256:0640d001…` |
+| Where it runs | A VM with Docker and Caddy (automatic TLS), a domain, daily volume backups. The operator supplies provider and domain. | `sha256:3c8a10c9…` |
+| Phase 8 approval | Start phase 8 for this slice only; the rest of this spec stays gated on business validation. | `sha256:910c1ccb…` |
 
-Two constraints the slice must respect, whatever is signed:
+Two constraints apply to every alternative:
 
 - *Server identity.* Roles go to persons only and node keys belong to persons
   (SPEC sections 4 and 5), so the server belongs to some person; an encryption
@@ -132,21 +130,20 @@ Two constraints the slice must respect, whatever is signed:
 - *Passkeys and RP IDs.* The RP ID is the origin's host (SPEC section 3), so a
   passkey created on the local origin cannot sign at `app.<domain>`. Each
   person registers a new presence key there, with a `key.registered` signed by
-  a passkey that already works. C2's login flow covers this. P15.12 (decision
-  `sha256:fe6874c9…`, alternative 1; decision record 0159) adds one RP ID per
+  a passkey that already works. The login flow covers this. Decision
+  `sha256:fe6874c9…` (alternative 1; decision record 0159) adds one RP ID per
   team (`team.rp_id_added`): its host serves `/.well-known/webauthn` and the
   team's other origins with a registrable domain sign with passkeys of that
   RP ID through Related Origin Requests. Old per-host passkeys keep verifying
   and signing; `http://localhost` keeps its own (browsers skip it); SPEC
   section 3, "One RP ID".
 
-C2 built the multi-person node and the passkey login (decision record 0139,
-spec 02 "As built (hosted mode and passkey login)"). The Docker image, the
-reverse proxy and binding beyond loopback are C3's.
+The multi-person node and the passkey login are decision record 0139 and
+spec 02, "As built (hosted mode and passkey login)".
 
-C0.2 was signed with alternative 1, Postgres from the start, not the
-recommended SQLite. C3 built the server package with it (decision record 0140;
-the brief adjustment is decision `sha256:95c3a5bc…`, alternative 1):
+The storage decision was signed with alternative 1, Postgres from the start,
+not the recommended SQLite. The server package uses it (decision record 0140;
+decision `sha256:95c3a5bc…`, alternative 1):
 
 - `server/`: package `agathaos-server`, command `agatha-server`, configured by
   environment variables only (`server/README.md`). It serves the node API and
@@ -161,13 +158,13 @@ the brief adjustment is decision `sha256:95c3a5bc…`, alternative 1):
   smoke test.
 - Secrets are files (compose secrets), never values in the environment, an
   image or a log; the server refuses secret values.
-- The server's keys belong to a service person with role observer (C0.3); the
-  registration steps are in `server/README.md`, run for real in C4.
+- The server's keys belong to a service person with role observer; the
+  registration steps are in `server/README.md`.
 
-C4 deploys it on Render (decision `sha256:d8d2e594…`, alternative 0, which
-supersedes C0.5; decision record 0142): `render.yaml` builds the Dockerfile's
+It deploys on Render (decision `sha256:d8d2e594…`, alternative 0, which
+supersedes the VM; decision record 0142): `render.yaml` builds the Dockerfile's
 `render` stage as a web service with a disk at `/data` and Render Postgres.
 `AGATHA_DATABASE_URL` alone may carry the password Render binds to it, with an
 opt-in (proposed decision `sha256:121eb700…`). A daily age-encrypted backup of
 the database and the disk is copied off Render with rclone. The runbook is
-`docs/dogfood/hosted.md`; Luis creates the Render resources, domain and secrets.
+`docs/self-hosting/render.md`; the operator creates the Render resources, domain and secrets.

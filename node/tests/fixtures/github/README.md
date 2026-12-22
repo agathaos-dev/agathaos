@@ -1,6 +1,6 @@
 # GitHub REST API fixtures
 
-Tests never call the live API (CLAUDE.md). These fixtures follow GitHub REST API
+Tests never call the live API. These fixtures follow GitHub REST API
 version **2022-11-28** (`X-GitHub-Api-Version`, docs/decisions/0032), as
 documented on 2026-10-22:
 

@@ -1,7 +1,7 @@
 """End to end in Chromium: a second passkey and other people from the web (risk R2).
 
 Phase 4 criterion "A person adds a second passkey from the web and signs with
-either" (docs/dogfood/risks.md, R2; decision 0066). Two devices of the founder,
+either" (decision 0066). Two devices of the founder,
 each a browser context with its own virtual authenticator: the Mac's platform
 passkey and a USB security key. From Settings on the Mac, the founder makes a
 one-use link and creates the second passkey with it on the security key; the
@@ -34,7 +34,7 @@ def key_row(page: Page, key: str) -> Locator:
 
 def registration_with(page: Page, words: str) -> str:
     """The short id of the passkey registration whose fingerprint words the invitation
-    page showed: the Drafts to sign page shows the same words (P15.23)."""
+    page showed: the Drafts to sign page shows the same words."""
     phrase = page.get_by_test_id("fingerprint-phrase").filter(has_text=words)
     card = page.locator('[data-testid="draft"][data-type="key.registered"]').filter(has=phrase)
     expect(card).to_have_count(1)
@@ -44,7 +44,7 @@ def registration_with(page: Page, words: str) -> str:
 
 
 def open_settings(page: Page, section: str) -> None:
-    """Settings at the bottom of the sidebar, then one of its sections (P15.17)."""
+    """Settings at the bottom of the sidebar, then one of its sections."""
     page.get_by_role("link", name="Settings", exact=True).click()
     page.get_by_role("link", name=section, exact=True).click()
 
@@ -58,7 +58,7 @@ SECTIONS = {
 
 
 def signed_from_settings(page: Page, port: int, section: str = "Members") -> str:
-    """On the Sign page an action of a Settings section opened (P15.16, P15.21):
+    """On the Sign page an action of a Settings section opened:
     sign its draft, go back to that section."""
     slug = SECTIONS[section]
     expect(page).to_have_url(re.compile(rf"/sign\?draft=[0-9a-f]{{8}}&back=%2Fsettings%2F{slug}$"))
@@ -121,7 +121,7 @@ def test_second_passkey_and_people_in_chromium(
         second.get_by_role("button", name="Create passkey").click()
         invited = second.get_by_test_id("invited")
         expect(invited).to_contain_text("Passkey created. Sign its registration on the Drafts")
-        words = invited.get_by_test_id("phrase").inner_text()  # P15.23: the words to compare
+        words = invited.get_by_test_id("phrase").inner_text()  # The words to compare
         [yubikey_credential] = yubikey.credentials()
         assert yubikey_credential["rpId"] == "localhost"
         assert yubikey_credential["credentialId"] != mac_credential["credentialId"]

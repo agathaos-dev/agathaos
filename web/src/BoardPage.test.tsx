@@ -96,7 +96,7 @@ function show(
   boards: Record<string, BoardView | Response>,
   options: { locale?: "en" | "es" | "pt-BR"; search?: string; view?: WorkView; phone?: boolean; organizations?: string[] } = {},
 ) {
-  // The phone layout follows a media query (P15.18).
+  // The phone layout follows a media query.
   const phone = options.phone ?? false;
   vi.spyOn(window, "matchMedia").mockImplementation(
     (query: string) =>
@@ -237,7 +237,7 @@ describe("board", () => {
     await screen.findByTestId("board");
     const [review] = within(column("in_review")).getAllByTestId("card");
     const link = within(review!).getByRole("link", { name: "Sign page" });
-    // It carries the Board it came from, so the Task view links back (P15.19).
+    // It carries the Board it came from, so the Task view links back.
     expect(link.getAttribute("href")).toBe(`/t/${TEAM}/tasks/${encodeURIComponent(REVIEW)}?from=%2Fboard`);
     expect(within(review!).getAllByRole("link")).toHaveLength(1);
     // Its latest pull request, in short, with the whole of it on hover.
@@ -441,7 +441,7 @@ describe("board", () => {
     expect([widened, typeof api.submit]).toEqual([true, "function"]); // only the object behind it has one
   });
 
-  it("has no New button or creation form: creating is the Create page's (P15.25)", async () => {
+  it("has no New button or creation form: creating is the Create page's", async () => {
     const creating: BoardView = {
       ...BOARD,
       actions: ["initiative.created"],
@@ -470,7 +470,7 @@ describe("board", () => {
     expect(titles("parked")).toEqual(["Gates"]);
   });
 
-  it("names a next step in every empty state (P15.24)", async () => {
+  it("names a next step in every empty state", async () => {
     // No team on this computer: Get started creates one.
     show({});
     await screen.findByTestId("empty");
@@ -531,7 +531,7 @@ describe("board", () => {
   });
 });
 
-describe("one project at a time (P15.25)", () => {
+describe("one project at a time", () => {
   const OTHER = "tm_other";
   const OTHER_BOARD: BoardView = {
     at: null,
@@ -655,7 +655,7 @@ describe("one project at a time (P15.25)", () => {
   });
 });
 
-describe("Next and queue (P15.17, P15.18)", () => {
+describe("Next and queue", () => {
   it("reorders the viewer's queue proposal into a queue.confirmed draft, moving no task", async () => {
     const proposal = id("6");
     const queued = { person: "p_luis", proposal, confirmed: [] };
@@ -736,7 +736,7 @@ describe("Next and queue (P15.17, P15.18)", () => {
   });
 });
 
-describe("the phone layout (P15.18)", () => {
+describe("the phone layout", () => {
   // 32 tasks, so a column is longer than a phone's screen.
   const MANY: BoardView = {
     ...BOARD,

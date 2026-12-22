@@ -1,4 +1,4 @@
-// The strings of the triaged inbox (P15.15): its groups by the action needed,
+// The strings of the triaged inbox: its groups by the action needed,
 // the compact card, its details and the preview shown before signing. In
 // English; es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart from i18n.ts,
 // which spreads them into each locale, so every locale holds every key

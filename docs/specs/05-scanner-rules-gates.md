@@ -335,7 +335,7 @@ A composite action (decision 0092; `integrations/github-action/README.md`):
 
 agathaOS runs it from the base commit's checkout, with `--setup "uv sync
 --locked --no-dev --all-packages"` and `--bin-dir .venv/bin`
-(`.github/workflows/agatha-gate.yml`, `docs/dogfood/gates.md`). A merge gate
+(`.github/workflows/agatha-gate.yml`). A merge gate
 evaluates the pull request's head, and its evaluations record the merge base
 in `base` (decision 0100).
 

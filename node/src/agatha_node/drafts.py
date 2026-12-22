@@ -1,6 +1,6 @@
 """Person drafts: unsigned person events waiting for a passkey signature.
 
-A node key never signs person events (CLAUDE.md, invariant 4). The CLI asks the
+A node key never signs person events (invariant 4). The CLI asks the
 node for a draft, and the person signs it in the browser with a passkey
 (docs/specs/04-decisions-inbox.md, "Passkey signing flow";
 docs/decisions/0036). Drafts are local files, never log events, so they are

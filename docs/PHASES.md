@@ -5,21 +5,14 @@ recorded command output, and with a short `docs/phase-reports/NN.md` (what was
 built, decisions taken, what is deferred). Do not start a phase before the
 previous one is accepted by a person.
 
-Prompt pattern for any phase (phase-specific prompts below add constraints):
-
-> Read CLAUDE.md, docs/ARCHITECTURE.md, the phase in docs/PHASES.md and its spec in
-> docs/specs. Restate the acceptance criteria. Write failing tests first, then
-> implement in small PRs. Run the full test suite. End with the checklist marked and
-> docs/phase-reports/NN.md. Stop and ask if the spec is ambiguous.
-
-Product milestones (hitos) map to phases: H1 = phases 1–3, H2 = phase 4,
+Product milestones map to phases: H1 = phases 1–3, H2 = phase 4,
 H3 = phase 5, H4 = phase 6.
 
 ---
 
 ## Phase 0 — Repository and tooling
 
-**Goal.** A monorepo where every later phase can add code with tests from day one.
+**Goal.** A monorepo where every later phase can add code with tests.
 
 **Scope.** uv workspace (`spec`, `core`, `node`), pnpm project for `web/`, Cargo
 project for `scanner/`; ruff, mypy, pytest, vitest, cargo test; GitHub Actions CI
@@ -31,11 +24,6 @@ MIT for spec/scanner/integrations) with a `LICENSES.md` map; CLA check on PRs;
 - [ ] `uv run pytest` runs `spec/tests` green in CI.
 - [ ] Empty `core`, `node`, `web`, `scanner` packages build and run a placeholder test in CI.
 - [ ] License headers or per-directory LICENSE files present; CLA check active.
-
-**Prompt.**
-> Read CLAUDE.md and docs/PHASES.md. Implement phase 0 only. Keep spec/ unchanged.
-> Propose the workspace layout and CI first, then implement. Finish with the
-> acceptance checklist and a phase report.
 
 ---
 
@@ -61,12 +49,6 @@ conflicts, authority checks), time travel.
 - [ ] Rebuild test: dropping projection tables and rebuilding gives identical JSON.
 - [ ] mypy strict clean on `core`.
 
-**Prompt.**
-> Implement phase 1 per docs/specs/01-core.md. Start with the vectors and failing
-> tests for the projection scenarios, then implement. If a scenario reveals an
-> ambiguity in spec/SPEC.md, stop and describe it with a proposed wording; do not
-> change the spec yourself.
-
 ---
 
 ## Phase 2 — Node: CLI, store, sync, ingestion
@@ -85,10 +67,6 @@ guarded to `tests/`.
 - [ ] Ingestion of a fixture repo with PRs merged in two repos closes a task.
 - [ ] `agatha verify` passes after 1.000 events.
 - [ ] Running ingestion twice emits no duplicates.
-
-**Prompt.**
-> Implement phase 2 per docs/specs/02-node.md. Use recorded GitHub API fixtures;
-> no live calls in tests. Put the API under /api/t/{team}.
 
 ---
 
@@ -109,7 +87,7 @@ daemon, redaction.
 - [ ] Commits with the trailer link PRs to the right task in the projection.
 - [ ] Redaction corpus: no fake secret survives into stored content.
 
-**Dogfood checkpoint.** The two pilot teams install the node, hooks and MCP and use
+**Checkpoint with pilot teams.** The two pilot teams install the node, hooks and MCP and use
 them for two weeks. Collect: sessions recorded per day, % commits with trailer,
 cases where context was missing.
 
@@ -122,7 +100,7 @@ cases where context was missing.
 **Scope.** `docs/specs/04-decisions-inbox.md`; web app v0 with Inbox, Decision and
 Task views; WebAuthn registration and signing; team creation and key registration
 via the web flow; signals; conflicts in the inbox; i18n scaffolding (en, es, pt-BR).
-Carried from dogfood Block A (`docs/dogfood/risks.md`): a second passkey and other
+Carried from earlier use of Agatha on itself: a second passkey and other
 people from the web, and signing from a second computer (risk R2).
 
 **Acceptance.**
@@ -133,7 +111,7 @@ people from the web, and signing from a second computer (risk R2).
 - [x] Signal raised by an agent appears in the inbox of deciders only.
 - [x] A person adds a second passkey from the web and signs with either (risk R2).
 
-**Dogfood checkpoint.** Pilot teams take every architecture decision for two weeks
+**Checkpoint with pilot teams.** Pilot teams take every architecture decision for two weeks
 through the inbox. Measure decisions per week and time from proposal to signature.
 
 ---
@@ -178,7 +156,7 @@ queue proposal algorithm and code-overlap dependencies; Shortcut connector
       decisions with their chosen alternative and rationale, earlier summaries,
       discarded attempts and open questions. Its level-3 trace shows no read of
       planning files (`docs/PHASES.md`, `docs/spec-questions/`, `docs/handoff.md`,
-      Claude plans), and its PR meets the brief's criteria. Demonstrated by a
+      agent plans), and its PR meets the brief's criteria. Demonstrated by a
       recorded run and an automated cold-start test.
 - [ ] A signed decision that a task implements goes pending → in_progress → done
       with that task.
@@ -187,7 +165,7 @@ queue proposal algorithm and code-overlap dependencies; Shortcut connector
 - [ ] Close gates are evaluated automatically when a task's PRs merge; agathaOS
       configures its close gate and done tasks stay done.
 
-**Dogfood checkpoint.** One pilot team answers a real customer security
+**Checkpoint with pilot teams.** One pilot team answers a real customer security
 questionnaire with the report. Record time spent and the customer's response.
 agathaOS's own future (phases 6–7, open questions) lives in Agatha.
 
@@ -200,7 +178,7 @@ agathaOS's own future (phases 6–7, open questions) lives in Agatha.
 **Scope.** Install docs, quickstart (15 minutes to first recorded session), examples
 repo, pt-BR UI complete, threat model document and tests for its main cases
 (including a local process impersonating the signing page: spec question 0006,
-risk R1 in `docs/dogfood/risks.md`),
+risk R1),
 performance (100.000 events: projection rebuild under a stated budget), packaging
 (PyPI, Homebrew/scoop for the scanner), public spec site.
 
@@ -215,15 +193,15 @@ performance (100.000 events: projection rebuild under a stated budget), packagin
 
 Start only when a person approves it, per `docs/specs/07-hosted.md`.
 
-The hosted MVP slice of phase 8 (C0–C4) is built: one team on Render
+The first hosted version of phase 8 is built: one team on Render
 (`docs/specs/07-hosted.md`).
 
 ---
 
-# After the hosted MVP
+# After the first hosted version
 
-Phases 9 to 15 follow Luis's open-core choices of 2026-10-28, proposed as
-Agatha decisions and waiting for his signature (spec 08 lists them). Open
+Phases 9 to 15 follow the open-core decisions proposed on 2026-10-28
+(spec 08 lists them). Open
 phases build in agathaOS; phase 14 builds in the private repository
 `<vendor>/agatha-cloud` (spec 09). The UI/UX layer comes last, once
 everything works. Each phase's tasks are proposed in Agatha; the log is
@@ -297,7 +275,7 @@ from the working directory, `/api/o/{org}` views, migration of `tm_example`
       carries a session of the right project, neither log mentions the other.
 - [x] Two organizations never see the same node or encryption public key.
 - [ ] `tm_example` migrated: `agatha verify` passes before and after, and
-      the dogfood node keeps working without re-registration.
+      the existing node keeps working without re-registration.
 
 ## Phase 12 — Codex hooks
 

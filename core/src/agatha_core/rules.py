@@ -1,7 +1,7 @@
 """Rules a gate enforces and the evaluation of its evidence rules, read from a State.
 
-Pure reads of the State computed by `agatha_core.projection` (CLAUDE.md,
-invariant 1): the rule versions a gate lists that are in force (`rules_in_force`),
+Pure reads of the State computed by `agatha_core.projection` (invariant 1):
+the rule versions a gate lists that are in force (`rules_in_force`),
 the PRs an evidence rule holds on (`target_prs`) and their evidence
 (`target_evidence`), the evaluation of the evidence rules `requires_evidence` and
 `threshold` on a target (`evaluate_rule`, `evaluate`),

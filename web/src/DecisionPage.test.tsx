@@ -813,7 +813,7 @@ describe("decision view", () => {
   });
 });
 
-// Phase 6, T5b (decision 0121): the rationale, and implementation as its task moves.
+// Decision 0121: the rationale, and implementation as its task moves.
 const RETRIES = id("5");
 const AGENT = { kind: "agent", person: "p_luis", tool: "claude-code" };
 
@@ -891,7 +891,7 @@ describe("decision view: rationale and implementation", () => {
   });
 });
 
-// P15.22: people and agents by name; ids, keys and rule codes only in Technical details.
+// People and agents by name; ids, keys and rule codes only in Technical details.
 describe("decision view: technical details", () => {
   it("shows no raw id, person id, sha256, key id or rule code outside Technical details", async () => {
     const task = id("2");

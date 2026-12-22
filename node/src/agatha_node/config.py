@@ -23,7 +23,7 @@ The home is `$AGATHA_HOME`, by default `~/.agatha`:
                                    its own (a hosted server's AGATHA_CLICKUP_TOKEN_FILE)
     web-codes/             one-use codes of the web flow (SHA-256 only)
 
-A node key never signs person events (CLAUDE.md, invariant 4): it only signs
+A node key never signs person events (invariant 4): it only signs
 agent and system events, through `agatha_node.emit`. The encryption key never
 signs; it opens the scope keys wrapped for this node (spec section 3).
 """

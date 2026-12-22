@@ -1,4 +1,4 @@
-// The strings of the Task view laid out for reading (P15.19): the summary strip
+// The strings of the Task view laid out for reading: the summary strip
 // under the title, the Plan and References headings, and what an empty group
 // says once instead of one empty heading per list. In English; es and pt-BR in
 // i18nEs.ts and i18nPtBR.ts. Kept apart from i18n.ts, which spreads them into

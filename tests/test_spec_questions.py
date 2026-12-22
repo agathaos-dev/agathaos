@@ -1,4 +1,4 @@
-"""docs/spec-questions/ is frozen since phase 6 T10: new questions are Agatha decisions.
+"""docs/spec-questions/ is frozen: new questions are Agatha decisions.
 
 No question file is added after 0046, and a question that is not resolved names, in
 its Status line, the Agatha decision where it is open.

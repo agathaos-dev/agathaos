@@ -1,6 +1,6 @@
 """A Shortcut workspace answering the client's requests from a fixture (fixtures/README.md).
 
-Tests never call the live API (CLAUDE.md). `Workspace` answers the endpoints the
+Tests never call the live API. `Workspace` answers the endpoints the
 client uses as the v3 documentation describes them, over the stories of a
 fixture, and records every request. An unexpected request fails the test.
 `serve` answers the same over HTTP on loopback, for the node's routes and a node

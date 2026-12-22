@@ -233,7 +233,7 @@ describe("routes", () => {
     const tuple = /^WEB_PAGES = \(\n([\s\S]*?)^\)/m.exec(api)?.[1] ?? "";
     const served = [...tuple.matchAll(/^\s*"([^"]+)",/gm)].map((m) => `/${m[1]}`);
     expect(served).toContain("/create");
-    // Each page of the app is served by the node: `/create` was missed once (P15.25).
+    // Each page of the app is served by the node: `/create` was missed once.
     for (const path of APP_PATHS) {
       expect(served, path).toContain(path);
     }
@@ -246,7 +246,7 @@ describe("routes", () => {
     }
   });
 
-  it("serves each Settings section at its own path (P15.17)", () => {
+  it("serves each Settings section at its own path", () => {
     for (const section of SETTINGS_SECTIONS) {
       expect(route(settingsPath(section))).toEqual({ page: "settings" });
       expect(settingsSection(settingsPath(section))).toBe(section);
@@ -254,7 +254,7 @@ describe("routes", () => {
     expect(settingsSection("/settings/nothing")).toBe("account");
   });
 
-  it("redirects the Settings paths of P15.16 to their sections", () => {
+  it("redirects the Settings paths of the first version to their sections", () => {
     expect(redirectPath("/settings", "")).toBe("/settings/account");
     expect(redirectPath("/settings/", "")).toBe("/settings/account");
     expect(redirectPath("/settings", "?section=team")).toBe("/settings/members");
@@ -271,7 +271,7 @@ describe("routes", () => {
     expect(visibleSections(true, true)).toEqual(["account", "members", "invitations", "gates", "setup", "integrations", "appearance"]);
   });
 
-  it("redirects the Settings paths of P15.17 to the sections of P15.21", () => {
+  it("redirects the Settings paths of the second version to the current sections", () => {
     expect(redirectPath("/settings/team", "")).toBe("/settings/members");
     expect(redirectPath("/settings/connections", "")).toBe("/settings/setup");
     expect(redirectPath("/settings/repos", "")).toBe("/settings/setup");
@@ -388,7 +388,7 @@ describe("routes", () => {
       path: initiative,
     });
     expect(backFrom("?back=https://example.com/t/x/initiatives/y")).toBeNull();
-    // A task opened from a Work view links back to it, its own parameters only (P15.19).
+    // A task opened from a Work view links back to it, its own parameters only.
     const opened = new URL(taskFrom("tm_acme", id, "/board?owner=p_luis&q=retry"), "http://localhost");
     expect(opened.pathname).toBe(task);
     expect(workFrom(opened.search)).toEqual({ view: "board", path: "/board?owner=p_luis&q=retry" });
@@ -404,7 +404,7 @@ describe("routes", () => {
       page: "board",
       path: "/board",
     });
-    // The Work view it came from stays (P15.18); anything else in the query does not.
+    // The Work view it came from stays; anything else in the query does not.
     expect(backFrom(new URL(signPath("abcd1234", "/board?view=queue"), "http://localhost").search)).toEqual({
       page: "board",
       path: "/board?view=queue",

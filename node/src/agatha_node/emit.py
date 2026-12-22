@@ -1,6 +1,6 @@
 """Emitter: builds and signs agent and system events with the node key.
 
-Agents never decide (CLAUDE.md, invariant 5) and a node key never signs person
+Agents never decide (invariant 5) and a node key never signs person
 events (invariant 4). The emitter only signs actors of kind `agent` or `system`
 and only types whose catalog entry allows that kind, so person-only types
 (`decision.signed`, `decision.superseded`, `queue.confirmed`,

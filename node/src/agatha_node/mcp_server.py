@@ -4,7 +4,7 @@ Built on the official MCP Python SDK 2.3 (`mcp.server.MCPServer`,
 docs/decisions/0034). The agent is `{kind: agent, person: <node owner>,
 tool: <--tool>}`. Read tools serve the projection computed by core; write tools
 only record facts and proposals through the gateway. No tool signs, confirms,
-supersedes, grants or registers (CLAUDE.md, invariant 5): `WRITE_TOOLS` maps each
+supersedes, grants or registers (invariant 5): `WRITE_TOOLS` maps each
 write tool to the one type it emits, and a test checks them against the catalog.
 
 Write tools act for one agent (its key, `CLAUDE_CODE_SESSION_ID` for Claude

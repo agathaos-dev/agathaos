@@ -1,5 +1,5 @@
-// The strings of the areas of the app (P15.16, decision ad58d7a6; the sidebar
-// of P15.17 is in i18nSettings.ts): My account, Team, and the compact defaults
+// The strings of the areas of the app (decision ad58d7a6; the sidebar's
+// are in i18nSettings.ts): My account, Team, and the compact defaults
 // of Work (the Board) and Organizations. In English; es and pt-BR in i18nEs.ts
 // and i18nPtBR.ts. Kept apart from i18n.ts, which spreads them into each
 // locale, so every locale holds every key (MessageKey).

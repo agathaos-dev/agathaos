@@ -15,8 +15,8 @@ IP address (W3C WebAuthn L3, section 5.11.1; recorded in
 spec/reference/fixtures/ror-chromium.json).
 
 Assertions on person events are not checked here: core verifies them when the
-signed event is stored (`agatha_core.crypto.verify_webauthn_es256`, CLAUDE.md
-invariant 1). The one assertion checked here is a login on a hosted node
+signed event is stored (`agatha_core.crypto.verify_webauthn_es256`, invariant 1).
+The one assertion checked here is a login on a hosted node
 (`verify_login`, docs/decisions/0139): it signs a random challenge, not an
 event, and opens a session; it never reaches the log. Attestation is `none`,
 so a registration proves nothing about the authenticator; human authority

@@ -44,7 +44,7 @@ is shown once, when it is issued: an older invitation gets a new link instead. N
 event reaches the log from here but the drafts the admin signs.
 
 Mail goes through a `Mailer`. No provider is configured in this repository yet
-(C4 rule: the provider, its account and its secret are Luis's to create);
+(the provider, its account and its secret are the operator's to create);
 until then `OutboxMailer` writes each message, readable by the node's owner
 only, to `outbox/` beside config.toml, and Settings offers no email field.
 """

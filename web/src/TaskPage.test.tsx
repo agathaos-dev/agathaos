@@ -185,7 +185,7 @@ interface Call {
   body: unknown;
 }
 
-// The names of the team's people, from its members view (P15.22).
+// The names of the team's people, from its members view.
 const MEMBERS = membersView(TEAM, PEOPLE);
 
 function show(view: TaskView | Response, locale: "en" | "es" | "pt-BR" = "en") {
@@ -463,7 +463,7 @@ describe("task view", () => {
   });
 });
 
-// Phase 6, T5b (decision 0121): what an agent reads to continue the task, in the view.
+// Decision 0121: what an agent reads to continue the task, in the view.
 const BACKOFF = id("3");
 const JITTER = id("4");
 const QUESTION = id("0");
@@ -677,7 +677,7 @@ describe("task view: brief, decisions it implements, questions and dependencies"
   });
 });
 
-describe("task view laid out for reading (P15.19)", () => {
+describe("task view laid out for reading", () => {
   afterEach(() => window.history.replaceState(null, "", "/"));
 
   it("links back to the Board it was opened from, with its filters, and only to a Work view", async () => {
@@ -753,7 +753,7 @@ describe("task view laid out for reading (P15.19)", () => {
   });
 });
 
-// P15.22: people and agents by name; ids, hashes, keys and rule codes only in
+// People and agents by name; ids, hashes, keys and rule codes only in
 // Technical details, which reveals them.
 describe("task view: technical details", () => {
   it("shows no raw id, person id, sha256 or key id outside Technical details", async () => {

@@ -321,7 +321,7 @@ describe("Sign page, several drafts with one passkey prompt", () => {
     // Two groups at most: here, and on another device (none here).
     expect(screen.getByTestId("group-here").querySelector(":scope > h2")?.textContent).toBe("Sign here");
     expect(screen.queryByTestId("group-other")).toBeNull();
-    // P15.23: the words to compare in the card's header, the short id in its details.
+    // The words to compare in the card's header, the short id in its details.
     const first = card("11111111");
     expect(within(first).getByTestId("phrase").textContent).toBe("alpha1 bravo1 charlie1 delta1");
     expect(within(first).getByTestId("short-id").closest("details")?.hasAttribute("open")).toBe(false);
@@ -600,7 +600,7 @@ describe("Sign page, after a signature", () => {
     fireEvent.click(screen.getByRole("button", { name: "Firmar" }));
     await screen.findByTestId("empty");
     expect(screen.getByTestId("empty").textContent).toBe("Nada pendiente. Agatha sigue atenta.");
-    // The next step (P15.24): drafts come from acting somewhere, the Inbox first.
+    // The next step: drafts come from acting somewhere, the Inbox first.
     const next = screen.getByTestId("empty-next");
     expect(next.textContent).toBe(
       "Un borrador aparece aquí cuando actúas sobre una tarea, una decisión o Ajustes, o sobre un elemento de tu Bandeja de entrada.",

@@ -1,4 +1,4 @@
-// The strings of people and agents by name (P15.22): how an actor, a key and an
+// The strings of people and agents by name: how an actor, a key and an
 // event read as a sentence, the plain labels of an inbox item's urgency, and
 // the "Technical details" fold with the label of each id it lists. In English;
 // es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart from i18n.ts, which

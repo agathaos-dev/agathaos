@@ -2,13 +2,13 @@
 // members, the roles they hold and their keys (passkeys, computers and
 // encryption keys), as the node serves them from core's projection
 // (node/src/agatha_node/members.py). Every change is a person draft signed on
-// the Sign page with a passkey (CLAUDE.md, invariant 4): a second passkey of the
+// the Sign page with a passkey (invariant 4): a second passkey of the
 // person, signed by one already registered; a person added; a role granted or
 // revoked; a key revoked, after the warnings core computed. An invitation is a
 // one-use link through which another member creates their passkey; the node's
 // person signs its registration. The team's gates are configured below
 // (GatesSettings.tsx). The signed-in devices come first (SignedInDevices.tsx).
-// One Settings area (P15.17, decision abb19ccf), regrouped in P15.21 so that
+// One Settings area (decision abb19ccf), grouped so that
 // each section holds one kind of action, at `/settings/<section>`: My account
 // holds what is the person's own (devices, profile and passkeys); Members the
 // member cards, their roles shown once, granting and revoking roles and revoking
@@ -520,8 +520,8 @@ function logHeading(team: string, kind: MembersView["kind"] | undefined, t: Tran
   return kind === "organization" ? t("settings.organization", { team }) : t("inbox.team", { team });
 }
 
-// What the node has no API for yet (P15.17): what it is, and the commands that
-// set it up folded under a help link (P15.21). Setup says once that it is
+// What the node has no API for yet: what it is, and the commands that
+// set it up folded under a help link. Setup says once that it is
 // read-only.
 function ReadOnly(props: {
   // The key of its title; its text is at the same key with `Body`.

@@ -18,7 +18,7 @@ a {
   color: var(--accent);
 }
 
-/* The page grid (P15.9): every view and the navigation bar share one maximum
+/* The page grid: every view and the navigation bar share one maximum
    width and one gutter, so their left edges line up. The app is the container
    the Board measures to reach past the grid on the right. */
 .app-page {
@@ -26,7 +26,7 @@ a {
   min-width: 0;
 }
 
-/* The sidebar layout (P15.17, Sidebar.tsx): the sidebar on the left, the page
+/* The sidebar layout (Sidebar.tsx): the sidebar on the left, the page
    beside it. On a phone the sidebar is a bar on top with a Menu button. */
 .app[data-layout="sidebar"] {
   display: grid;
@@ -126,7 +126,7 @@ a {
   font-weight: var(--weight-strong);
 }
 
-/* Create (P15.25): a button at the top of the sidebar, as in Shortcut, in the
+/* Create: a button at the top of the sidebar, as in Shortcut, in the
    sidebar's own pair of colors (the primary color is the sidebar's in some
    themes). Open, it is outlined instead of marked on the left. */
 .sidebar-nav a.side-create {
@@ -216,7 +216,7 @@ a {
   gap: var(--space-2);
 }
 
-/* The themes (P15.20): a grid of small previews, each a radio button. The chosen
+/* The themes: a grid of small previews, each a radio button. The chosen
    one has a thicker border and a check mark, so it is not told by color alone. */
 .appearance .themes {
   display: grid;
@@ -582,7 +582,7 @@ textarea {
   border-radius: var(--radius-medium);
 }
 
-/* The words people compare instead of hex (P15.23): readable, never truncated. */
+/* The words people compare instead of hex: readable, never truncated. */
 .phrase {
   font-family: var(--font-mono);
   font-size: 1.05rem;
@@ -1176,10 +1176,10 @@ button.danger,
   margin: var(--space-1) 0;
 }
 
-/* The Board, laid out like Shortcut's (P15.18): a slim toolbar, then the state
+/* The Board, laid out like Shortcut's: a slim toolbar, then the state
    columns side by side as tall as the rest of the window (`--board-top`, set by
    BoardPage). The row starts on the grid's left edge and reaches past the grid
-   to the right edge of the window, less the gutter (P15.9); it scrolls sideways
+   to the right edge of the window, less the gutter; it scrolls sideways
    (trackpad, Shift+wheel, arrow keys once focused) and each column scrolls on
    its own under its header. Cards are compact panels whose title link covers
    the whole card. */
@@ -1594,7 +1594,7 @@ button.danger,
 }
 
 /* What a draft does, in one sentence (explain.ts), and its event details one click
-   away; the groups by how drafts are signed (P15.3). */
+   away; the groups by how drafts are signed. */
 .what {
   margin: var(--space-2) 0 var(--space-1);
   font-size: 1.05rem;
@@ -2060,7 +2060,7 @@ button.secondary {
   color: var(--signal-text);
 }
 
-/* The triaged inbox (P15.15): a compact card per item, its details one click
+/* The triaged inbox: a compact card per item, its details one click
    away, the item in focus outlined, and the preview before signing. */
 .group-head {
   display: flex;
@@ -2197,7 +2197,7 @@ button.secondary {
   margin: 0;
 }
 
-/* Get started and Add a server (P15.5): steps in order, commands to copy, and a
+/* Get started and Add a server: steps in order, commands to copy, and a
    fingerprint large enough to read out loud group by group. */
 .onboarding {
   list-style: none;
@@ -2257,7 +2257,7 @@ button.secondary {
   border: 0;
 }
 
-/* The four areas (P15.16, decision ad58d7a6): a section folded to its title until
+/* The four areas (decision ad58d7a6): a section folded to its title until
    a person opens it, a member as one line with the rest folded, the viewer's next
    task first on the Board, and each form behind the button that asks for it. */
 details.disclosure {
@@ -2308,7 +2308,7 @@ details.disclosure > .disclosure-body > .draft {
   font-weight: var(--weight-strong);
 }
 
-/* The project shown by the Board, Next and queue, Initiatives and Create (P15.25):
+/* The project shown by the Board, Next and queue, Initiatives and Create:
    at the top left, in line with the page's title, like Shortcut's team switcher. */
 .work-head {
   display: flex;
@@ -2353,7 +2353,7 @@ details.disclosure > .disclosure-body > .draft {
   font-weight: 400;
 }
 
-/* The Create page (P15.25): the kind, each a compact card with its one line,
+/* The Create page: the kind, each a compact card with its one line,
    side by side (stacked on a phone), then its form. Each card is a label: its
    radio, then its name over its line. */
 .create-kind {
@@ -2413,7 +2413,7 @@ section[data-testid="organization"] > button {
   margin: 0 0 var(--space-2);
 }
 
-/* The Task view (P15.19): a back link to the Work view it was opened from, the
+/* The Task view: a back link to the Work view it was opened from, the
    title, a summary strip, then one panel whose sections are split by dividers
    with one rhythm, space-5 between sections and space-2 inside them. */
 .task-page h1 {
@@ -2493,7 +2493,7 @@ section[data-testid="organization"] > button {
   }
 }
 
-/* Technical details (P15.22): ids, hashes, keys and rule codes folded under what
+/* Technical details: ids, hashes, keys and rule codes folded under what
    a page says in names, small and quiet until a person opens it. */
 details.technical {
   font-size: 0.85rem;

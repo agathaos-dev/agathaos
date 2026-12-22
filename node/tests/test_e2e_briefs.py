@@ -1,4 +1,4 @@
-"""End to end in Chromium: a task's brief in the Task view, edited from the page (phase 6, T5b).
+"""End to end in Chromium: a task's brief in the Task view, edited from the page.
 
 The founder registers the node's encryption key, the CLI drafts an initiative,
 an agent proposes a decision that the founder signs, and the CLI drafts a task

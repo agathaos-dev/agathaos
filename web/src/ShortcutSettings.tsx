@@ -2,7 +2,7 @@
 // node's Shortcut workspace (a team, an epic, an iteration or a search), filters its
 // stories, picks some and imports them into an initiative. The node proposes each
 // story as a system proposal and drafts the person's acceptance; the Sign page signs
-// those drafts with one passkey prompt (CLAUDE.md, invariant 4). The token stays on
+// those drafts with one passkey prompt (invariant 4). The token stays on
 // the node: the page learns only whether there is one and its workspace's name.
 
 import { type FormEvent, useMemo, useState } from "react";

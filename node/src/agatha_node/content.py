@@ -12,8 +12,8 @@ the branch:
     <home>/teams/<team>/content/scopes/<key_scope>/wraps/<recipient key id>.json
 
 Readers, keys and suppressed scopes come from the projection; public keys from
-the events that registered them. Nothing here recomputes state (CLAUDE.md,
-invariant 1). A scope key is never stored unwrapped: deleting a scope's wrap
+the events that registered them. Nothing here recomputes state (invariant 1).
+A scope key is never stored unwrapped: deleting a scope's wrap
 records removes the key from this node.
 
 The `content` branch has no history: every change replaces it with one commit

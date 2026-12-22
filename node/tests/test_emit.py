@@ -9,7 +9,7 @@ from agatha_node.config import Home
 from agatha_node.emit import EmitRefused, Emitter, allowed_types, check_draft
 from nodekit import T0, Team
 
-# CLAUDE.md, invariant 5: no agent-facing path emits these.
+# invariant 5: no agent-facing path emits these.
 DECIDING_TYPES = {
     "decision.signed",
     "decision.superseded",

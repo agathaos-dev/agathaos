@@ -1,4 +1,4 @@
-// The strings of the project selector and the Create page (P15.25): Create at
+// The strings of the project selector and the Create page: Create at
 // the top of the sidebar, one line on what each kind is. In English; es and
 // pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart from i18n.ts, which spreads
 // them into each locale, so every locale holds every key (MessageKey).

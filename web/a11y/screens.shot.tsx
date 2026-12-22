@@ -38,7 +38,7 @@ describe("screenshots", () => {
       type: "jpeg",
       quality: 80,
     } as never);
-    // On a phone, the sidebar's menu open as well (P15.17).
+    // On a phone, the sidebar's menu open as well.
     const toggle = document.querySelector<HTMLButtonElement>(".sidebar-toggle");
     if (width === 375 && toggle !== null) {
       await page.viewport(width, 900);

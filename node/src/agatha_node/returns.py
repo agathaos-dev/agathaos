@@ -13,8 +13,8 @@ this module only words them as a plan and drafts the events:
 The person signs the three with one passkey prompt, through the drafts and batch
 path (`agatha_node.batch`). An agent session then runs the plan on a branch and
 opens a pull request that a person merges through the merge gate: nothing here
-reverts, pushes, force-pushes or resets. Agents never draft a return (CLAUDE.md,
-invariant 5): only this person route does, and the emitter refuses `returns_to`.
+reverts, pushes, force-pushes or resets. Agents never draft a return (invariant 5):
+only this person route does, and the emitter refuses `returns_to`.
 """
 
 from __future__ import annotations

@@ -1,4 +1,4 @@
-// What signing will do, said before the passkey prompt (P15.15): the inbox asks
+// What signing will do, said before the passkey prompt: the inbox asks
 // the node for a draft only once the person read, in one sentence, what changes,
 // how many events they sign and whether one prompt covers several items. Display
 // only, like explain.ts: the Sign page still shows each draft and signs it.

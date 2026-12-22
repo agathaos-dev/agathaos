@@ -2,7 +2,7 @@
 docs/decisions/0147).
 
 Every step is a person draft, signed with a passkey on the Sign or Register page
-(CLAUDE.md, invariant 4); no agent route reaches these (invariant 5).
+(invariant 4); no agent route reaches these (invariant 5).
 
 - **An organization** starts like a team: a pending `organization.created`
   (`drafts.create_team`) for its founder, who becomes its admin, with a log

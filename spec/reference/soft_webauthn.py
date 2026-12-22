@@ -19,7 +19,7 @@ SHA-256("agatha/v0:batch:" + ",".join(batch)); every event of the batch carries
 the same object with scheme "webauthn-es256-batch" and the list in "batch".
 
 Never use this outside tests and vector generation: a key on disk carries no
-human presence (CLAUDE.md, invariant 4).
+human presence (invariant 4).
 """
 
 from __future__ import annotations

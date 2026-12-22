@@ -8,7 +8,7 @@
 // A key request (`agatha key request --presence`, decision 0129) opens this
 // page on the person's own node: the page shows the request token, which an
 // admin registers on their node, and the fingerprint words both of them compare
-// (P15.23). A passkey made through an invitation shows the same words as the
+//. A passkey made through an invitation shows the same words as the
 // admin's inbox item that approves it (Registrations.tsx).
 
 import { useEffect, useState } from "react";

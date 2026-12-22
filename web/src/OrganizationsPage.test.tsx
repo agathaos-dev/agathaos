@@ -59,7 +59,7 @@ function fill(form: HTMLElement, label: string, value: string) {
 
 afterEach(cleanup);
 
-describe("Organizations (a section of Settings, P15.21)", () => {
+describe("Organizations (a section of Settings)", () => {
   it("moved from /organizations to /settings/organizations", () => {
     expect(route("/settings/organizations")).toEqual({ page: "settings" });
     expect(settingsSection("/settings/organizations")).toBe("organizations");
@@ -68,7 +68,7 @@ describe("Organizations (a section of Settings, P15.21)", () => {
 
   it("drafts an organization and sends the founder to the Register page", async () => {
     const calls = show({}, ["tm_legacy"]);
-    // Each form waits behind the button that names it (P15.16).
+    // Each form waits behind the button that names it.
     const create = await screen.findByRole("button", { name: "Create an organization" });
     expect(screen.queryByTestId("new-organization")).toBeNull();
     expect(create.getAttribute("aria-expanded")).toBe("false");

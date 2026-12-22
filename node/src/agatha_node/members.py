@@ -5,7 +5,7 @@ revocation are read from core (`agatha_core.members`, decision 0066). The node
 adds only what it knows locally: which node and encryption keys are this
 node's, which passkeys its credential map can ask the browser for, the titles
 of the scopes, and the person drafts waiting for a signature. Every change is
-a person draft signed on the Sign page with a passkey (CLAUDE.md, invariant 4):
+a person draft signed on the Sign page with a passkey (invariant 4):
 `person.added`, `role.granted`, `role.revoked` and `key.revoked` through
 `POST /api/t/{team}/drafts`; a presence key's `key.registered` only from a
 passkey registration (`agatha_node.passkeys`), and node and encryption keys

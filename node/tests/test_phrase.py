@@ -1,4 +1,4 @@
-"""Word phrases (P15.23, docs/decisions/0169): the derivation is fixed by the vectors."""
+"""Word phrases (docs/decisions/0169): the derivation is fixed by the vectors."""
 
 import hashlib
 from importlib.resources import files

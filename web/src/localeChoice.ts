@@ -1,4 +1,4 @@
-// The language chosen in Settings, Appearance (P15.17): one of the app's locales,
+// The language chosen in Settings, Appearance: one of the app's locales,
 // kept per browser like the theme (theme.ts); none chosen means the browser's.
 
 import { LOCALES, type Locale } from "./i18n";

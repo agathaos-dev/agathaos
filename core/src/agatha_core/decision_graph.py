@@ -3,7 +3,7 @@
 Read-only and deterministic: the result depends only on the State that `project`
 computed and the valid events in canonical order (for their clocks and for when a
 merge was observed). Nothing here reads a clock or decides an entity's state
-(CLAUDE.md, invariants 1 and 3); decision, task and PR states are the State's, and
+(invariants 1 and 3); decision, task and PR states are the State's, and
 nothing is written. The rules (decision record 0195):
 
 - every decision in the State is a node, in the canonical order of its

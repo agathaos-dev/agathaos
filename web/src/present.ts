@@ -49,7 +49,7 @@ export function scopeText(
 }
 
 // As `scopeText`, by name alone: the initiative's id waits in Technical details
-// (P15.22), and one the node gave no title is "an initiative".
+//, and one the node gave no title is "an initiative".
 export function scopeName(scope: string, title: string | null | undefined, teamScope: string, unnamed: string): string {
   if (scope === "team") {
     return teamScope;

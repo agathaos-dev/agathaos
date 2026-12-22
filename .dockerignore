@@ -16,7 +16,7 @@ web/node_modules
 web/dist
 server/secrets
 # Render copies its secret files into the root of the build context
-# (render.yaml, docs/dogfood/hosted.md): never into an image.
+# (render.yaml, docs/self-hosting/render.md): never into an image.
 deploy_key
 org_log_deploy_key
 github_token

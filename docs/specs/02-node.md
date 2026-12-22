@@ -1,7 +1,7 @@
 # Spec 02 — node
 
 Package `agatha_node`, distribution `agathaos` (the name `agatha` is taken on
-PyPI). Installed with `uv tool install agathaos`. One binary entry point:
+PyPI). Not published yet: it is installed from a clone (`docs/install.md`). One binary entry point:
 `agatha`.
 
 ## Local layout
@@ -76,7 +76,7 @@ repository they run in (`agatha_node.projects`, decision 0145).
 | `agatha queue show [--person P]` / `propose` / `verify PROPOSAL` | A person's computed order (`queue/1`), current proposals and confirmed queue; propose this node's person's queue if due; recompute a proposal from its `basis` (exit 1 when it does not reproduce) (decision 0116) |
 | `agatha queue confirm PROPOSAL [--order T1,T2,...]` / `queue dismiss PROPOSAL` | Drafts `queue.confirmed` (the proposal's tasks, reordered) or `proposal.dismissed` (decision 0118) |
 | `agatha dependency confirm\|dismiss [DEPENDENCY ...] [--initiative I \| --all] [--proposed-by WHO]` / `dependency withdraw DEPENDENCY` / `dependency overlaps` | Drafts `dependency.confirmed` or `proposal.dismissed` on the dependencies named, the open ones of an initiative or every open one the person may act on (optionally of one agent tool, person or node): one draft per initiative and per 256 of its dependencies, listed in `proposals`, all signed with one passkey prompt up to 32 drafts (decision e0e7a851); `dependency.withdrawn`; proposes this node's person's code-overlap dependencies now (decisions 0117, 0118) |
-| `agatha metrics [--from DATE] [--to DATE] [--format md\|json] [--utc-offset=±HH:MM] [--notes FILE]` | Dogfood metrics per day and in total, read-only (decision 0057) |
+| `agatha metrics [--from DATE] [--to DATE] [--format md\|json] [--utc-offset=±HH:MM] [--notes FILE]` | Usage metrics per day and in total, read-only (decision 0057) |
 | `agatha report changes --from DATE --to DATE [--repo R] [--format md\|json\|pdf] [--utc-offset=±HH:MM] [--output FILE]` | Change-management report of the PRs merged in a period, read-only (decisions 0125, 0126) |
 | `agatha baseline graph [--repo PATH] [--commit REV] [--out FILE] [--setup CMD] [--bin-dir DIR] [--json]` | A repository's dependency summary from `agatha-scan index` and `graph`: modules, candidate layers, heaviest dependencies, cycles, external packages; JSON and Markdown, read-only (decision 0136) |
 
@@ -197,7 +197,7 @@ Modules of `agatha_node`: `config` (home, config, node key), `tomlw`, `emit`
   fed with the stored rows in arrival order gives the same statuses; the rebuilt
   projection equals the projection tables byte for byte (`--repair` rewrites them).
 
-## As built (dogfood Block A)
+## As built (person drafts and the Sign page)
 
 Brought forward from phase 4 (decisions 0035–0037); supersedes the phase 2
 notes on exit code 3 and the 501 passkey endpoints. New modules: `drafts`,
@@ -285,7 +285,7 @@ notes on exit code 3 and the 501 passkey endpoints. New modules: `drafts`,
   and, for signals, decisions, queue, dependency and task proposals, the
   subject's document as `entity`. 404 for a person or team not on the node.
   The node filters by `to` only; items, recipients and order come from core
-  (CLAUDE.md, invariant 1; `docs/specs/01-core.md`, "Inbox").
+  (invariant 1; `docs/specs/01-core.md`, "Inbox").
 - **Stored projection.** `fresh_state` also rebuilds the stored projection when
   its `projection_version` differs from core's, so an upgraded node never
   serves a document of an older shape.
@@ -379,7 +379,7 @@ open points of decision 0033 that they listed.
 - **MCP.** `agatha_history` for a task includes commit deliveries listing one
   of its sessions in `sessions`.
 
-## As built (dogfood metrics)
+## As built (usage metrics)
 
 `agatha metrics [--from DATE] [--to DATE] [--format md|json]
 [--utc-offset=±HH:MM] [--notes FILE] [--team]` (decision 0057; module
@@ -671,7 +671,7 @@ itself always exits 0, with the `verify` result inside.
 
 Readings: spec question 0045 (resolved).
 
-## As built (phase 6 T10: `agatha open`, `agatha trace set`, decision 0128)
+## As built (`agatha open`, `agatha trace set`, decision 0128)
 
 - **`agatha open [PAGE] [--team] [--port] [--open]`** prints a one-use URL like
   `agatha inbox` (`open_page`, decision 0036) and opens it from a terminal.
@@ -799,8 +799,8 @@ Readings: spec question 0045 (resolved).
 - **Hosted mode** is the config table `[hosted] origin = "https://app.<domain>"`
   (`http://localhost:<port>` is accepted for tests). `agatha hosted --origin
   URL` turns it on, `--off` turns it off. One node then serves every person of
-  its teams. The node's own person (the server's service person, decision
-  C0.3) is who the API token acts for. A local node, with no `[hosted]`, is
+  its teams. The node's own person (the server's service person, spec 07)
+  is who the API token acts for. A local node, with no `[hosted]`, is
   unchanged.
 - **Login.** `POST /api/t/{team}/login/options` answers assertion options
   with a random challenge, the hosted origin's host as `rpId` and no
@@ -894,7 +894,7 @@ Readings: spec question 0045 (resolved).
 - **Tests.** `node/tests/test_related_origins.py`, on the Chromium recording
   (`spec/reference/record_ror.py`).
 
-## As built (account sessions and local entry, P15.11)
+## As built (account sessions and local entry)
 
 Decisions 5f7c3535 (access and signing are separate: an account session of 30
 days) and ec1fecee (`agatha open` sets a persisted local session once), record

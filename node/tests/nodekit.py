@@ -1,6 +1,6 @@
 """Test-only helpers for node tests: people with software passkeys.
 
-Person events need a presence key (CLAUDE.md, invariant 4). Node tests sign
+Person events need a presence key (invariant 4). Node tests sign
 them here with the software authenticator of spec/reference (through
 core/tests/testkit.py), either directly (`Team`) or through the node's draft
 and passkey routes as the web page does (`Page`). Nothing in agatha_node

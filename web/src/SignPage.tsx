@@ -1,6 +1,6 @@
-// The Drafts to sign page (docs/specs/04-decisions-inbox.md; P15.3): each draft
+// The Drafts to sign page (docs/specs/04-decisions-inbox.md): each draft
 // says in one sentence what signing it does and shows the words to compare with
-// what the terminal printed (P15.23). Drafts fall in two groups: signed here
+// what the terminal printed. Drafts fall in two groups: signed here
 // (several with one passkey prompt, an invitation, or one prompt each) and signed
 // on another device (the person's account or another address). After a signature
 // the page lists what became of each draft and what is left.
@@ -373,7 +373,7 @@ const BACK = {
   start: "start.back",
 } as const;
 
-// Back to Work names the view it returns to, as the sidebar does (P15.24).
+// Back to Work names the view it returns to, as the sidebar does.
 const WORK_BACK: Record<WorkView, MessageKey> = { board: "board.back", queue: "work.backQueue", initiatives: "work.backInitiatives" };
 
 function backLabel(back: Back): MessageKey {

@@ -2,7 +2,7 @@
 passkey.
 
 A team lists the local origin and the hosted one. The server's node belongs to a
-service person (`p_server`, observer, decision C0.3). p_luis (admin) and p_ana
+service person (`p_server`, observer). p_luis (admin) and p_ana
 (admin) sign in on the same node, each in a client of their own: each reads
 their own inbox, makes, lists, signs and discards only their own drafts, and
 their drafts never block each other's. Without a login nothing is read, even

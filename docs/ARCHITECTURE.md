@@ -34,6 +34,29 @@ other tool; Agatha observes, coordinates and governs.
 6. `core.projection` rebuilds state from the merged log. Every view (API, MCP,
    web, reports) reads the projection; nothing writes state directly.
 
+## Invariants
+
+Code comments and specs cite these by number ("invariant 4").
+
+1. **One implementation of the projection.** Canonical form, ids, signature
+   checks, ordering and state projection live only in `core/`. Nothing else
+   recomputes state; other components produce or consume events.
+2. **The log is append-only.** No code path modifies or deletes an event file or
+   row. Invalid events are stored and flagged, not dropped.
+3. **Determinism.** The projection depends only on the log: no wall clock,
+   randomness, network or environment variables inside `core/`'s projection.
+4. **Human authority needs a presence key.** Events of `actor.kind = person` are
+   valid only with `webauthn-es256` (or a future presence scheme). A node key on
+   disk never signs person events. Only code under `tests/` may simulate one.
+5. **Agents never decide.** No MCP tool or agent-facing API emits
+   `decision.signed`, `decision.superseded`, `queue.confirmed`,
+   `dependency.confirmed`, `role.*` or `key.*`.
+6. **The spec leads the code.** A change to the event format changes
+   `spec/SPEC.md`, `spec/schemas/catalog.json` and the regenerated vectors in the
+   same pull request, after a maintainer signs the decision.
+7. **English identifiers.** Code, event types, fields, API and CLI are in
+   English. UI strings are translated (`en`, `es`, `pt-BR`).
+
 ## Trust model
 
 | Source | Signed with | Trusted for |

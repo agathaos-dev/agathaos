@@ -5,7 +5,7 @@
 may list, the node keys that may evaluate, and the person's unsigned
 `gate.configured` drafts (decision 0089). A gate is configured through
 `POST /api/t/{team}/drafts` and signed on the Sign page with a passkey
-(CLAUDE.md, invariant 4). The node refuses, with the checks `agatha gate
+(invariant 4). The node refuses, with the checks `agatha gate
 configure` shares (`gates.check_configure`): persons core does not allow
 (`agatha_core.rules.gate_actions`), rule versions out of force for good,
 evaluators that are not node keys (registered, or in an unsigned registration),

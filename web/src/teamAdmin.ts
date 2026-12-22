@@ -1,4 +1,4 @@
-// Who runs a team (P15.16, decision ad58d7a6): the Team area of Settings and its
+// Who runs a team (decision ad58d7a6): the Team area of Settings and its
 // link in the navigation are shown only to a person who may change the team. The
 // web decides nothing here: core says what the node's person may sign
 // (core/src/agatha_core/members.py), `person.added` when they hold admin in the
@@ -19,7 +19,7 @@ export function isAdmin(view: Pick<MembersView, "actions" | "role_scopes">): boo
 // What the navigation needs to know about the node: whether its first run is still
 // under way (Get started is shown only then), whether the person runs a log, and
 // whether they may create a task or an initiative in one of its projects (Create,
-// P15.25: core says so in each board's `actions`).
+// Core says so in each board's `actions`).
 export interface NavState {
   starting: boolean;
   admin: boolean;

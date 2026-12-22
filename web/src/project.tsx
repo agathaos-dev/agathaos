@@ -1,5 +1,5 @@
 // The project the Board, Next and queue, Initiatives and the Create page show
-// (P15.25): one at a time, picked at the top of the page like Shortcut's team
+//: one at a time, picked at the top of the page like Shortcut's team
 // switcher. A link names it with `?project=`, so it can be shared; else the
 // browser remembers the last one chosen; else the node's first. A project the
 // node does not hold is ignored. The Inbox keeps its own filter.

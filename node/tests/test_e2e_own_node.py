@@ -137,7 +137,7 @@ def test_ana_signs_from_her_own_node_in_chromium(
         expect(shown).to_contain_text("Send this request token to an admin of tm_acme")
         token = ana.get_by_label("Request token").input_value()
         fingerprint = shown.get_by_test_id("phrase").inner_text()
-        assert re.fullmatch(r"[a-z]+( [a-z]+){7}", fingerprint)  # P15.23: eight words
+        assert re.fullmatch(r"[a-z]+( [a-z]+){7}", fingerprint)  # Eight words
         printed = ana_node("key", "request", "--presence")
         assert token in printed and f"fingerprint: {fingerprint}  (" in printed
         assert ana_node("sign") == "nothing to sign. Agatha is still watching.\n"

@@ -139,7 +139,7 @@ def test_web_app_and_its_pages_are_served(tmp_path: Path) -> None:
 
 def test_every_page_of_the_app_serves_index_html_on_a_reload(tmp_path: Path) -> None:
     # A reload or a link opens the page itself, not only a navigation inside the
-    # app: `/create` (P15.25) included. web/src/web.test.ts checks that every
+    # app: `/create` included. web/src/web.test.ts checks that every
     # path of web/src/routes.ts is in WEB_PAGES.
     fleet = found_team(tmp_path, nodes={"n_luis_mac": "p_luis"})
     web = tmp_path / "dist"

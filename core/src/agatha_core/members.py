@@ -8,7 +8,7 @@ granted and revoked by an admin of a scope covering theirs, a presence key is
 registered by its person or by an admin of the team, and a key is revoked by
 its person or by an admin of the team. Every one of these is a person event,
 so the signer also needs a presence key that is registered and not revoked.
-Nothing here changes or recomputes the State (CLAUDE.md, invariant 1).
+Nothing here changes or recomputes the State (invariant 1).
 """
 
 from __future__ import annotations

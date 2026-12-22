@@ -1,4 +1,4 @@
-// P15.7: every view, in every theme (P15.20), has no WCAG 2.2 AA violation axe-core finds,
+// Every view, in every theme, has no WCAG 2.2 AA violation axe-core finds,
 // never says something by color alone, and stops motion for whoever asks.
 
 import { afterEach, describe, expect, it } from "vitest";

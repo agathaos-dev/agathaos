@@ -1,4 +1,4 @@
-// What a draft does, in one plain sentence, for the Sign page (P15.3): "Gives
+// What a draft does, in one plain sentence, for the Sign page: "Gives
 // p_ana the dev role in tm_acme". Built from the draft's data and the titles the
 // node adds as context; display only, like present.ts. Every event type a person
 // may sign (catalog `actors` holds `person`) has a sentence in en, es and pt-BR.

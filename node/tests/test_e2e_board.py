@@ -1,4 +1,4 @@
-"""End to end in Chromium: the Board and the History from a real node (phase 6, T5a).
+"""End to end in Chromium: the Board and the History from a real node.
 
 The founder creates an initiative and two tasks through the CLI and the Sign
 page. An agent starts a session on one of them and records an attempt on a
@@ -66,7 +66,7 @@ def test_board_and_history_from_a_real_node_in_chromium(
         expect(page.get_by_role("combobox", name="Initiative")).to_contain_text(
             "Phase 6 · In progress"
         )
-        # Like Shortcut's (P15.18): each column scrolls on its own; the queue is not here.
+        # Like Shortcut's: each column scrolls on its own; the queue is not here.
         expect(working.get_by_test_id("column-scroll")).to_have_count(1)
         expect(page.get_by_test_id("queue")).to_have_count(0)
 
@@ -85,7 +85,7 @@ def test_board_and_history_from_a_real_node_in_chromium(
         # The card opens the Task view; its file anchor opens the file's History.
         card.get_by_role("link", name="History view").click()
         expect(page.get_by_role("heading", level=1, name="History view")).to_be_visible()
-        # The card carries the Board it came from (P15.19): the page links back to it.
+        # The card carries the Board it came from: the page links back to it.
         expect(page).to_have_url(
             f"http://localhost:{port}/t/{TEAM}/tasks/{quote(tasks['History view'], safe='')}"
             "?from=%2Fboard"
@@ -137,7 +137,7 @@ def test_board_and_history_from_a_real_node_in_chromium(
 def test_dragging_the_queue_on_the_board_confirms_a_new_order_with_the_passkey(
     served: Cli, playwright: Playwright, tmp_path: Path
 ) -> None:
-    """Phase 6, T6: the node proposes the person's queue; on the Board the person drags
+    """The node proposes the person's queue; on the Board the person drags
     a task to the top and confirms; the Sign page signs `queue.confirmed` with the
     passkey. The order changes, no task changes column (decision 0116)."""
     cli = served
@@ -155,10 +155,10 @@ def test_dragging_the_queue_on_the_board_confirms_a_new_order_with_the_passkey(
         states = {t: doc["state"] for t, doc in state_doc(cli)["tasks"].items()}
 
         page.get_by_role("link", name="Work").click()
-        # The queue shows in Next and queue only, not on the Board (P15.18).
+        # The queue shows in Next and queue only, not on the Board.
         expect(page.get_by_test_id("board")).to_be_visible()
         expect(page.get_by_test_id("queue")).to_have_count(0)
-        # The Inbox links to Next and queue instead of confirming there (P15.24).
+        # The Inbox links to Next and queue instead of confirming there.
         page.get_by_test_id("nav-inbox").click()
         proposal = page.locator('[data-testid="inbox-item"][data-kind="queue_proposal"]')
         expect(proposal.get_by_role("button", name="Confirm this order")).to_have_count(0)

@@ -239,7 +239,7 @@ def test_invite_join_read_create_passkey_approve_and_sign(
     [waiting] = as_luis.get(f"/api/t/{TEAM}/inbox/p_luis").json()["registrations"]
     assert waiting["person"] == "p_dora" and waiting["device"] == "Chrome on macOS"
     assert re.fullmatch(r"[0-9a-f]{4}( [0-9a-f]{4}){4}", waiting["fingerprint"])
-    # P15.23: the words she and the admin can compare, the same on both sides.
+    # The words she and the admin can compare, the same on both sides.
     assert re.fullmatch(r"[a-z]+( [a-z]+){7}", waiting["fingerprint_phrase"])
     assert waiting["fingerprint_phrase"] == registered["context"]["fingerprint_phrase"]
     assert waiting["phrase"] == registered["phrase"]

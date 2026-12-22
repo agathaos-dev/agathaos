@@ -11,7 +11,7 @@
 // questions about it and its dependencies both ways.
 // The page computes no state, and no control moves it by hand (spec 06, Board):
 // the actions are an update (title, decisions, brief) and a cancellation, events
-// the person signs on the Sign page with the passkey (CLAUDE.md, invariant 4),
+// the person signs on the Sign page with the passkey (invariant 4),
 // offered when core says they may. Session summaries, the brief and rationale
 // appear only when the node decrypted them for this person.
 
@@ -42,7 +42,7 @@ import { Button, TechnicalDetails, type TechnicalRow } from "./ui";
 // Draft an action; `brief` is the new brief the node seals into it.
 type Act = (type: string, data: Record<string, unknown>, brief?: string) => void;
 
-// The back link names the Work view the task was opened from (P15.19).
+// The back link names the Work view the task was opened from.
 const WORK_LABELS: Record<WorkView, MessageKey> = { board: "work.board", queue: "work.next", initiatives: "work.initiatives" };
 
 function Actions(props: { view: TaskView; back: string; t: Translate; busy: boolean; act: Act }) {

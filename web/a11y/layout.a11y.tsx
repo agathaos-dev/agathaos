@@ -1,7 +1,7 @@
-// P15.9: one grid, nothing overlapping. Every view at 1280, 1024, 768 and 375 px:
+// One grid, nothing overlapping. Every view at 1280, 1024, 768 and 375 px:
 // no two pieces of content cover each other, no text spills out of its box, the
 // page never scrolls sideways (only the Board's columns do), and the views share
-// the sidebar (P15.17), below its bar on a phone, or, before signing in, sit in one
+// the sidebar, below its bar on a phone, or, before signing in, sit in one
 // panel in the middle of the page. The Board scrolls sideways by trackpad,
 // Shift+wheel and keyboard, and Appearance's choices work by keyboard.
 
@@ -300,7 +300,7 @@ describe("board", () => {
     expect(document.documentElement.scrollWidth).toBeLessThanOrEqual(document.documentElement.clientWidth);
   });
 
-  // P15.18: like Shortcut's, the columns sit side by side as tall as the rest of
+  // Like Shortcut's, the columns sit side by side as tall as the rest of
   // the window; each scrolls on its own and its header stays put.
   it("fills the window's height, and each column scrolls on its own under a fixed header", async () => {
     await page.viewport(1280, 900);
@@ -364,7 +364,7 @@ describe("board", () => {
   });
 });
 
-describe("a board of 36 tasks (P15.18)", () => {
+describe("a board of 36 tasks", () => {
   const big = VIEWS.find((v) => v.name === "board, 36 tasks")!;
   const grouped = VIEWS.find((v) => v.name === "board, grouped by initiative")!;
 
@@ -396,7 +396,7 @@ describe("a board of 36 tasks (P15.18)", () => {
   });
 });
 
-// P15.25 fix: grouped, the lanes with work to do come first, a finished lane is
+// Grouped, the lanes with work to do come first, a finished lane is
 // folded last, and a lane's cells are framed like the ungrouped Board's columns
 // and never taller than a lane may be, so open cards show without scrolling.
 describe("swimlanes with a finished initiative first in the log", () => {
@@ -442,7 +442,7 @@ describe("swimlanes with a finished initiative first in the log", () => {
   });
 });
 
-// P15.25 fix: the global `label` rule (a column that grows to 14rem) reached the
+// The global `label` rule (a column that grows to 14rem) reached the
 // project selector and the Create page's kinds. At desktop width, in light and
 // dark, the selector is one row read left to right, `[project ▾] / Board`, and
 // each kind is a compact card, side by side; on a phone the cards stack.
@@ -526,7 +526,7 @@ describe("the pages before signing in", () => {
   });
 });
 
-describe("the sidebar on a phone (P15.17)", () => {
+describe("the sidebar on a phone", () => {
   it("opens its menu by keyboard and shows the page's sections", async () => {
     await page.viewport(375, 800);
     await open(VIEWS.find((view) => view.name === "settings, members")!, "ours-light");
@@ -550,7 +550,7 @@ describe("the sidebar on a phone (P15.17)", () => {
   });
 });
 
-describe("Appearance (P15.17, decision 0181)", () => {
+describe("Appearance (decision 0181)", () => {
   it("chooses the theme from the swatch grid by keyboard and keeps it in this browser", async () => {
     await open(VIEWS.find((view) => view.name === "settings, appearance")!, "ours-light");
     document.documentElement.removeAttribute("data-theme");

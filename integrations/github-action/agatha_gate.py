@@ -16,13 +16,13 @@ SSH with the deploy key, evaluates each `merge` gate with `agatha gate eval`
 `agatha sync`, and reports: a job summary, one annotation per violation, the
 outputs `result` and `evaluations`. It exits 1 when a gate fails or cannot be
 evaluated. Nothing here computes state: the gates, their rules in force and the
-results come from the node and core (CLAUDE.md, invariant 1).
+results come from the node and core (invariant 1).
 
 The secrets reach only the processes that need them: the node key goes to
 `agatha init` on stdin, the deploy key to a 0600 file that exists only while
 `team join` and `sync` run. Every other process, among them the setup command
 and the indexers that run in the pull request's checkouts, gets an environment
-without them (docs/dogfood/risks.md, R3).
+without them (README.md, "Security").
 """
 
 from __future__ import annotations

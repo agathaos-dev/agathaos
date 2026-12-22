@@ -1,4 +1,4 @@
-"""Word phrases people compare across screens instead of hex (P15.23, docs/decisions/0169).
+"""Word phrases people compare across screens instead of hex (docs/decisions/0169).
 
 A phrase is the leading bits of a digest, 11 bits per word, read as words of the
 BIP39 English wordlist (2048 words, MIT, `bip39-english.txt`, SHA-256 pinned in the

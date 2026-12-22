@@ -11,7 +11,7 @@
 // (pending, in progress, done) with the tasks that implement it and their states. The page computes
 // no state: what the person may sign on it (`actions`), the chain and the
 // decisions that may replace it come from core. Acting makes person drafts that
-// the person signs on the Sign page with the passkey (CLAUDE.md, invariant 4).
+// the person signs on the Sign page with the passkey (invariant 4).
 // A decision in force is superseded by a new decision (decision 0064): one
 // already proposed, or one the person proposes here, which keeps its rules. A
 // decision carries one rule whatever the choice, or rules on its alternatives,

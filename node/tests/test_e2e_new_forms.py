@@ -1,5 +1,4 @@
-"""End to end in Chromium: a task and an initiative created from the Create page
-(W1, moved off the Board by P15.25).
+"""End to end in Chromium: a task and an initiative created from the Create page.
 
 The founder registers the node's encryption key and drafts an initiative from the
 CLI. The Board has no New button; Create, at the top of the sidebar, opens
@@ -56,7 +55,7 @@ def test_a_task_and_an_initiative_created_from_the_board(
             cli, page, "initiative", "create", "--title", "Phase 6", "--repo", "github.com/acme/api"
         )
 
-        # The Board has no New button (P15.25): Create, in the sidebar, opens
+        # The Board has no New button: Create, in the sidebar, opens
         # its page, in place. A task.created draft carrying its brief.
         page.goto(base + "/board")
         expect(page.get_by_test_id("toolbar")).to_be_visible()
@@ -109,7 +108,7 @@ def test_a_task_and_an_initiative_created_from_the_board(
         for i in range(2):
             expect(results.nth(i)).to_have_attribute("data-status", "valid")
 
-        page.goto(base + "/board?view=initiatives")  # the Board shows only the board (P15.18)
+        page.goto(base + "/board?view=initiatives")  # the Board shows only the board
         page.get_by_role("link", name="Payments").click()
         expect(page.get_by_test_id("brief")).to_contain_text("Take payments reliably.")
         expect(page.get_by_test_id("new-task")).to_be_visible()

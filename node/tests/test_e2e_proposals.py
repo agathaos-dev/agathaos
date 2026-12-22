@@ -1,8 +1,7 @@
 """End to end in Chromium: an agent proposes a task over MCP, and the person
 confirms it from the inbox, ending with a signed `task.created`.
 
-On 2026-11-01 Luis could not find a task proposal in the inbox and used
-`agatha task create --from-proposal` instead: a filter kept in the browser from
+A task proposal could once go missing from the inbox: a filter kept in the browser from
 an earlier visit hid it, and nothing on the page said so. The inbox now says how
 many items a filter hides and that it was kept, next to Clear filters. The agent
 is a real `agatha mcp` process (`mcp_agent`, test_e2e_phase4.py); the person

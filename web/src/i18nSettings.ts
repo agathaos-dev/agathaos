@@ -1,5 +1,5 @@
-// The strings of the sidebar and of the one Settings area (P15.17, decision
-// abb19ccf, regrouped in P15.21): the subsections of Work and Settings, My
+// The strings of the sidebar and of the one Settings area (decision
+// abb19ccf): the subsections of Work and Settings, My
 // account's profile, Members, Invitations, Gates, Organizations, Setup and
 // Appearance. In English; es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart
 // from i18n.ts, which spreads them into each locale, so every locale holds

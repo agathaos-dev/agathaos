@@ -3,7 +3,7 @@
 The node serves the team's members, roles and keys as core reads them, with
 what this node's person may sign on them and the warnings of a revocation
 (`GET /api/t/{team}/members`). Every change is a person draft signed on the
-Sign page with a passkey (CLAUDE.md, invariant 4): a second passkey of the
+Sign page with a passkey (invariant 4): a second passkey of the
 person, signed by one already registered; a person added, roles granted or
 revoked, a key revoked; and an invitation, a one-use link through which
 another person creates their passkey, whose `key.registered` an admin signs.

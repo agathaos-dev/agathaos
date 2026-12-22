@@ -66,7 +66,7 @@ Outputs: `result` (`passed`, `failed`, `skipped` or `error`) and `evaluations`
 
 ## Security
 
-Read `docs/dogfood/risks.md`, R3, before using it.
+Read this section before using the Action.
 
 - **On `pull_request`.** A branch of the repository runs its own workflow
   file with the secrets. Whoever can push a branch can read the CI key and

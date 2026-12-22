@@ -285,7 +285,7 @@ describe("design tokens", () => {
     ]);
   });
 
-  it("take the themes from the brandbook: papel, and berenjena de noche (P15.10)", () => {
+  it("take the themes from the brandbook: papel, and berenjena de noche", () => {
     const roles = ["--bg", "--surface", "--line", "--text", "--muted", "--primary", "--primary-text", "--chip", "--chip-bg"];
     expect(roles.map((name) => resolve(base, name))).toEqual([
       "#f6f1e7",

@@ -1,5 +1,5 @@
 """The Render deployment (render.yaml, server/Dockerfile stage `render`,
-server/deploy; docs/dogfood/hosted.md, docs/decisions/0142).
+server/deploy; docs/self-hosting/render.md, docs/decisions/0142).
 
 The Blueprint and .dockerignore are checked as text. The image drill runs only
 with `AGATHA_DOCKER=1` (CI job `server-image`): it builds the `render` stage and

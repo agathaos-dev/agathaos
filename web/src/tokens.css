@@ -1,7 +1,7 @@
 /* Design tokens of Agatha OS (docs/brand/README.md, brandbook version 1, October 2026).
    The only file of the web app that holds color values (tokens.test.ts enforces it).
    Brand values first, then the product colors derived from them for our theme in
-   light and dark (P15.10: "papel" and "berenjena de noche"), then the fonts and
+   light and dark ("papel" and "berenjena de noche"), then the fonts and
    shapes and the semantic tokens every view uses, per theme: ours in light by
    default and in dark from prefers-color-scheme, seven more themes (decision
    0181), and a manual choice stored per browser (data-theme on <html>, theme.ts).
@@ -74,7 +74,7 @@
   /* The page grid: one width and one gutter for every view and the navigation bar. */
   --page-max: 68rem;
   --gutter: var(--space-5);
-  /* The sidebar (P15.17): its width beside the page on a wide screen. */
+  /* The sidebar: its width beside the page on a wide screen. */
   --sidebar-width: 15rem;
 
 }

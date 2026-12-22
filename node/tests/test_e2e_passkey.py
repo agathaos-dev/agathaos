@@ -291,7 +291,7 @@ def test_passkey_flow_in_chromium(served: Cli, playwright: Playwright, tmp_path:
         page.once("dialog", lambda dialog: dialog.accept())
         cancelled = sign_from_view(page, "Cancel task", task_path, "Back to the task")
         expect(task_state).to_have_text("Cancelled")
-        # The founder has no name in the log yet: the basis says "someone" (P15.22).
+        # The founder has no name in the log yet: the basis says "someone".
         expect(page.get_by_test_id("basis")).to_have_text("Cancelled by someone.")
         expect(entries).to_have_count(3)
         expect(entries.nth(2)).to_have_attribute("data-type", "task.cancelled")
@@ -301,7 +301,7 @@ def test_passkey_flow_in_chromium(served: Cli, playwright: Playwright, tmp_path:
         page.get_by_role("link", name="Inbox", exact=True).click()
         expect(page.get_by_test_id("empty")).to_have_text("Nothing in your inbox.")
         expect(page.get_by_test_id("inbox-item")).to_have_count(0)
-        # An empty state names the next step (P15.24).
+        # An empty state names the next step.
         expect(
             page.get_by_test_id("empty-next").get_by_role("link", name="Next and queue")
         ).to_have_attribute("href", "/board?view=queue")

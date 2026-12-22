@@ -1,4 +1,4 @@
-// The strings of the UX v1 copy pass (P15.24, docs/decisions/0172): the next
+// The strings of the UX v1 copy pass (docs/decisions/0172): the next
 // step every empty state names (a link only where the sidebar has none), and
 // the Inbox's link to Next and queue, where a queue is confirmed. In English;
 // es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart from i18n.ts, which

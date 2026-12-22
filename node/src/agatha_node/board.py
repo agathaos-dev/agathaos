@@ -4,7 +4,7 @@ Read from core's State document only: each initiative with its state, and each
 of its tasks with its title, state, the pull requests that count and the tasks
 it waits for. Initiatives come in the order of their creation in the log, tasks
 in the order core lists them under their initiative. Nothing here moves a task
-or recomputes a state (CLAUDE.md, invariant 1; spec 06, Board).
+or recomputes a state (invariant 1; spec 06, Board).
 
 The viewer's queue (decision 0116) comes along: the queue proposal open in the
 viewer's inbox, which the Board reorders by drag into a `queue.confirmed` draft,
@@ -31,7 +31,7 @@ from agatha_core.task_view import (
 
 
 def _assignee(doc: Mapping[str, Any], task_id: str, task: Mapping[str, Any]) -> str | None:
-    """Who a card names (P15.18): the first person, in the State's order, whose
+    """Who a card names: the first person, in the State's order, whose
     confirmed queue holds the task, else the person of its latest session, else
     nobody. Read from the State only; it decides nothing."""
     for person, queue in doc["queues"].items():
@@ -46,7 +46,7 @@ def _assignee(doc: Mapping[str, Any], task_id: str, task: Mapping[str, Any]) -> 
 
 def _card(doc: Mapping[str, Any], task_id: str, task: Mapping[str, Any]) -> dict[str, Any]:
     """A task as a card: its title and state, the PRs that count, what it waits for,
-    and the short markers of a compact card (P15.18): who it is with, how many
+    and the short markers of a compact card: who it is with, how many
     decisions it implements are still open, and how much evidence it has."""
     person = _assignee(doc, task_id, task)
     return {

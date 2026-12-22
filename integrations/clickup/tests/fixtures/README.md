@@ -1,6 +1,6 @@
 # ClickUp API v2 fixtures
 
-Tests never call the live API (CLAUDE.md). The client and these fixtures follow
+Tests never call the live API. The client and these fixtures follow
 the ClickUp API v2 as documented on 2026-11-03 at
 https://developer.clickup.com/reference (server `https://api.clickup.com/api`):
 

@@ -27,7 +27,7 @@ change the result. Same inputs with another result is a dispute (SPEC section
 names it raises one `signal.raised` to the team's deciders (decision 0072).
 
 Nothing here computes state: rules in force, evidence rules, results and
-disputes come from core (CLAUDE.md, invariant 1). The node signs only
+disputes come from core (invariant 1). The node signs only
 `gate.evaluated` and `signal.raised`, both system events (invariant 5).
 
 For the web (decisions 0088 and 0089), the node also looks up what its views

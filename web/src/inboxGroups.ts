@@ -1,4 +1,4 @@
-// The inbox by what a person has to do (P15.15): its items triaged by the
+// The inbox by what a person has to do: its items triaged by the
 // action they need from the viewer, a count per group, and the filters a person
 // last chose in this browser. Display only (spec 06): which items are open, the
 // actions core allows on them (`actions`) and their order come from core's
@@ -90,7 +90,7 @@ export function loadFilter(): Filter {
     if (saved === null || typeof saved !== "object") {
       return NO_FILTER;
     }
-    // A group saved before P15.15 (by kind) reads as no group.
+    // A group saved by an earlier version (by kind) reads as no group.
     const group = NEEDS.find((g) => g === saved.group) ?? ALL;
     const text = (value: unknown) => (typeof value === "string" && value !== "" ? value : ALL);
     return { group, team: text(saved.team), initiative: text(saved.initiative) };

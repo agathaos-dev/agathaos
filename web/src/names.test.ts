@@ -7,7 +7,7 @@ import { membersView } from "./testing/technical";
 const t = translator("en");
 const names = namesOf(membersView("tm_acme", { p_luis: "Luis", p_ana: "Ana", p_founder: "p_founder" }));
 
-describe("people by name (P15.22)", () => {
+describe("people by name", () => {
   it("names a person by the name the log gave them, and never by their id", () => {
     expect(personName("p_luis", names, t)).toBe("Luis");
     expect(personName("p_nobody", names, t)).toBe("someone");

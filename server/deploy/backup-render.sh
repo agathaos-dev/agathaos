@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # The off-Render backup, run inside the server's container as its user
-# (agatha-render; docs/dogfood/hosted.md, decision record 0142).
+# (agatha-render; docs/self-hosting/render.md, decision record 0142).
 #
 #   backup-render.sh                           back up now
 #   backup-render.sh --restore-data STAMP KEY  restore /data from backup STAMP

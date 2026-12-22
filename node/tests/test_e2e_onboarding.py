@@ -1,5 +1,5 @@
 """End to end in Chromium: Get started, from an empty node to a first signed
-decision (P15.5 acceptance, criterion 1).
+decision (criterion 1).
 
 `agatha init` leaves an empty node; `agatha open start` prints the one link the
 person needs. Everything else happens in the web app with a virtual
@@ -169,7 +169,7 @@ def run(cli: Cli, playwright: Playwright, tmp_path: Path, checkout: Path) -> Non
         assert sign_every_draft(page) == ["decision.signed"]
         page.get_by_role("link", name="Back to the decision").click()
         expect(page.get_by_test_id("state")).to_have_text("Signed")
-        # The first run is finished: Get started leaves the navigation (P15.16).
+        # The first run is finished: Get started leaves the navigation.
         expect(page.get_by_role("link", name="Get started")).to_have_count(0)
         page.goto(f"http://localhost:{cli.port}/start")
         expect(page.get_by_test_id("start-finished")).to_contain_text("All set")

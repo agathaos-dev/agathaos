@@ -73,7 +73,7 @@ describe("the eight themes with personality (decision 0181)", () => {
     ["forest", "grass"],
     ["sunset", "sunset"],
     ["contrast", "contrast"],
-  ])("migrates the stored id %s of P15.20 to %s, and stores it", (old, look) => {
+  ])("migrates the stored id %s of an earlier version to %s, and stores it", (old, look) => {
     window.localStorage.setItem("agatha.theme", old);
     expect(storedTheme()).toBe(look);
     expect(window.localStorage.getItem("agatha.theme")).toBe(look);

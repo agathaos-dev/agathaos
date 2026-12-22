@@ -16,7 +16,7 @@ event still takes a passkey assertion over that event.
 `POST /events` stores a fully signed event as received (valid, pending or
 invalid: never dropped). `POST /agent/events` takes an unsigned agent or system
 draft and signs it with the node key after checking the type is allowed for
-that actor kind; person-only types are refused (CLAUDE.md, invariants 4 and 5).
+that actor kind; person-only types are refused (invariants 4 and 5).
 Person drafts and passkey routes are in `agatha_node.passkeys`. The inbox of
 a person is the projection's `inbox` filtered by its recipients, with the
 entity and evidence documents, the events of each conflict and the person's
@@ -116,7 +116,7 @@ WEB_PAGES = (
     "register",
     "sign",
     "settings",
-    # One Settings area (P15.17), in seven sections since P15.21; `/settings` and
+    # One Settings area, in seven sections; `/settings` and
     # the paths of earlier versions (Team, Connections, Repos, `/organizations`)
     # redirect there in the web app.
     "settings/account",
@@ -137,7 +137,7 @@ WEB_PAGES = (
     "progress",
     # The Decisions map: decisions as nodes on a timeline, read-only.
     "decisions",
-    # The Create page for a task or an initiative (P15.25).
+    # The Create page for a task or an initiative.
     "create",
     "history",
     "organizations",

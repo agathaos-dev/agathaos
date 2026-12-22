@@ -1,4 +1,4 @@
-// The sidebar (P15.17, decision abb19ccf), as in Shortcut: fixed on the left,
+// The sidebar (decision abb19ccf), as in Shortcut: fixed on the left,
 // global and per area. Inbox, Work and Progress at the top, Settings at the
 // bottom; Work and Settings, the areas with the most in them, list their
 // subsections under their link while a person is in them. Work: the next task
@@ -9,8 +9,8 @@
 // Appearance for everyone; Team, Connections and Repos only for a person who
 // runs a team (`isAdmin`, teamAdmin.ts), as core says. Get started shows only
 // until the first run of a local node is finished. On a phone the sidebar folds
-// into a bar with the logo and a Menu button (styles.css). Create, at the top
-// (P15.25), opens the Create page for a person who may create a task or an
+// into a bar with the logo and a Menu button (styles.css). Create, at the top,
+// opens the Create page for a person who may create a task or an
 // initiative in one of their projects, as core says (`useNavState`).
 
 import { type ReactNode, useCallback, useState } from "react";
@@ -71,7 +71,7 @@ export function placeOf(page: Route["page"], pathname: string, search: string): 
     case "initiative":
       return { area: "work", section: "initiatives" };
     case "task":
-      // Opened from a Work view, that view stays marked (P15.19).
+      // Opened from a Work view, that view stays marked.
       return { area: "work", section: workFrom(search)?.view ?? null };
     case "settings":
       return { area: "settings", section: settingsSection(pathname, search) };

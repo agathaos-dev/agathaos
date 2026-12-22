@@ -3,7 +3,7 @@
 Read-only and deterministic: the result depends only on the State that `project`
 computed, the valid events in canonical order (for their clocks), and the
 parameters the reader passes, `now_ms` included. Nothing here reads a clock or
-decides an entity's state (CLAUDE.md, invariants 1 and 3); task and initiative
+decides an entity's state (invariants 1 and 3); task and initiative
 states are the State's. The rules (decision record 0194):
 
 - completion = the weights of the tasks not cancelled / their count, floored to a

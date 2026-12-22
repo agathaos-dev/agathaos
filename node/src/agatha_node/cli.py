@@ -2972,7 +2972,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--command", default="agatha", help="command that runs agatha (default: agatha on PATH)"
     )
 
-    p = command("metrics", cmd_metrics, "dogfood metrics per day, read-only (decision 0057)")
+    p = command("metrics", cmd_metrics, "usage metrics per day, read-only (decision 0057)")
     p.add_argument("--from", dest="from_day", metavar="DATE", help="first day, YYYY-MM-DD")
     p.add_argument(
         "--to", dest="to_day", metavar="DATE", help="last day, YYYY-MM-DD (default: today)"

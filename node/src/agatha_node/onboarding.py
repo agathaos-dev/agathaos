@@ -1,4 +1,4 @@
-"""First run (P15.5): where a person is on the way from an empty node to a first
+"""First run: where a person is on the way from an empty node to a first
 signed decision.
 
 The steps are read, never stored: the node's config (its logs, linked checkouts),
@@ -6,7 +6,7 @@ its unsigned drafts and core's projection of each log. A person who leaves and
 comes back finds the step they were on, and so does another tab. Nothing here
 writes: each step's form asks for a person draft through the routes that already
 make it (`agatha_node.organizations`, `agatha_node.passkeys`), signed with a
-passkey (CLAUDE.md, invariant 4), or shows a command for the terminal.
+passkey (invariant 4), or shows a command for the terminal.
 
     organization  an organization log on this node (its creation waits: `waiting`)
     project       a project log of that organization on this node

@@ -206,7 +206,7 @@ export function invitations(drafts: readonly DraftSummary[], here: string): Draf
   return out;
 }
 
-// The Sign page's groups (P15.3): drafts kept by the person's hosted account at
+// The Sign page's groups: drafts kept by the person's hosted account at
 // another origin, signed there on any device (`account`, decision bc23c925),
 // drafts this page's origin cannot sign, as it is none of their team's
 // (`elsewhere`), invitations one prompt approves (`invitation`), those that take a

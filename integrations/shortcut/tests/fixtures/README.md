@@ -1,6 +1,6 @@
 # Shortcut REST API v3 fixtures
 
-Tests never call the live API (CLAUDE.md). The client and these fixtures follow
+Tests never call the live API. The client and these fixtures follow
 the Shortcut REST API v3 as documented on 2026-10-27 at
 https://developer.shortcut.com/api/rest/v3 and in its OpenAPI description
 (`https://developer.shortcut.com/api/rest/v3/shortcut.openapi.json`, server
@@ -23,8 +23,7 @@ https://developer.shortcut.com/api/rest/v3 and in its OpenAPI description
 ## `workspace.json`
 
 **Synthetic: shaped from the documentation, not recorded** (`"synthetic": true`).
-Luis's test workspace does not exist yet: until it is recorded, the stories here are written
-by hand with the `StorySlim` fields the connector reads (`id`, `name`,
+There is no recording of a real workspace yet: the stories here are written by hand with the `StorySlim` fields the connector reads (`id`, `name`,
 `description`, `epic_id`, `archived`, `app_url`, `labels` as `LabelSlim` with
 `id` and `name`, `label_ids`, `updated_at`, `entity_type`); the many other
 required `StorySlim` fields are left out. No token appears in any fixture, and a

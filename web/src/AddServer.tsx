@@ -1,4 +1,4 @@
-// Add a server (P15.5), the steps of docs/dogfood/hosted.md section 4 in Settings:
+// Add a server, the steps of server/README.md ("Register the server") in Settings:
 // the server's origin, its person with the observer role, a temporary passkey
 // registered from the server's request token once the admin says the
 // fingerprints match, the server's computer and encryption keys (signed on the
@@ -6,7 +6,7 @@
 // the members view, so the flow resumes where it was. Every change is a person
 // draft signed on the Sign page; access events are signed one at a time (SPEC
 // section 3, "Batch signatures"). The page never registers a key by itself
-// (CLAUDE.md, invariants 4 and 5).
+// (invariants 4 and 5).
 
 import { type FormEvent, useState } from "react";
 
@@ -87,7 +87,7 @@ export function AddServer(props: {
   t: Translate;
   navigate: (url: string) => void;
   heading?: boolean;
-  // Where the Sign page links back to: Settings → Setup (P15.21).
+  // Where the Sign page links back to: Settings → Setup.
   back?: string;
 }) {
   const { api, view, t, navigate } = props;

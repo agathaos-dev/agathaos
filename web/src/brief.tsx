@@ -16,7 +16,7 @@ export function Authored(props: {
   testId: string;
   locale: Locale;
   t: Translate;
-  names?: Names; // who wrote it by name (P15.22); without, as the log records them
+  names?: Names; // who wrote it by name; without, as the log records them
 }) {
   const { text, locale, t, testId, names } = props;
   if (text.state === "none") {

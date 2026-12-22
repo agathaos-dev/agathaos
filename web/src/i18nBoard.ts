@@ -1,4 +1,4 @@
-// The strings of the Board laid out like Shortcut's (P15.18): the toolbar's
+// The strings of the Board laid out like Shortcut's: the toolbar's
 // filters and grouping, the state tabs of a phone, and the markers of a compact
 // card. In English; es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept apart from
 // i18n.ts, which spreads them into each locale, so every locale holds every key

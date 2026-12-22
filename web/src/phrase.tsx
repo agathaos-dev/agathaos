@@ -1,4 +1,4 @@
-// The words people compare instead of hex (P15.23, docs/decisions/0169). The node
+// The words people compare instead of hex (docs/decisions/0169). The node
 // computes them (node/src/agatha_node/phrase.py) and the page shows them as they
 // came; the hex they stand for stays one click away, in Technical details.
 

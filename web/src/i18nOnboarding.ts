@@ -1,4 +1,4 @@
-// The strings of the guided flows (P15.5): Get started, invitations sent again
+// The strings of the guided flows: Get started, invitations sent again
 // and Add a server. In English; es and pt-BR in i18nEs.ts and i18nPtBR.ts. Kept
 // apart from i18n.ts, which spreads them into each locale, so every locale
 // holds every key (MessageKey).

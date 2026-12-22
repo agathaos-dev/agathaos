@@ -175,7 +175,7 @@ def test_sign_lists_waiting_drafts(
 def test_the_cli_and_the_api_show_the_same_words_for_a_draft(
     setup: tuple[Cli, Home, TestClient, Page, Person],
 ) -> None:
-    """P15.23: people compare the words, not the hex; the node computes both."""
+    """People compare the words, not the hex; the node computes both."""
     cli, _, client, _, _ = setup
     code, stdout, _ = cli("role", "grant", "--role", "observer", "--port", PORT)
     assert code == 0

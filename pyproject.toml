@@ -70,7 +70,7 @@ markers = [
 [tool.ruff]
 target-version = "py312"
 line-length = 100
-# spec/ changes only with a person's approval (CLAUDE.md, invariant 6).
+# spec/ changes only with a person's approval (invariant 6).
 extend-exclude = ["spec"]
 
 [tool.ruff.lint]

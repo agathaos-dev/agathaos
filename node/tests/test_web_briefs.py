@@ -1,4 +1,4 @@
-"""Briefs, rationale and implementation in the web's views (phase 6, T5b; decision 0121).
+"""Briefs, rationale and implementation in the web's views (decision 0121).
 
 The Task view reads what an agent reads in `agatha_task_context`: the task's brief
 with who wrote it, the decisions it implements (choice, rule and whether it is in

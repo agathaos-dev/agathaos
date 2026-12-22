@@ -3,7 +3,7 @@
 // trusted evaluators and the gates they replace, as the node serves them from
 // core's projection (node/src/agatha_node/gates.py), and a form that configures a
 // gate from the rules in force and the registered computer keys. Configuring is a
-// person draft signed on the Sign page with a passkey (CLAUDE.md, invariant 4),
+// person draft signed on the Sign page with a passkey (invariant 4),
 // offered when core says the person may. Each configuration is a new gate;
 // "Replace this gate" starts the form from an existing gate and names it in
 // `replaces`, so that once signed the replaced gate counts at no point (spec

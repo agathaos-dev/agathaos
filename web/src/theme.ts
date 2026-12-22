@@ -35,7 +35,7 @@ export function themeOf(choice: ThemeChoice): Theme {
   return choice === "system" || choice === "ours-light" || choice === "ours-dark" ? "ours" : choice;
 }
 
-/** The ids of P15.20, kept by browsers that chose one, and the look each became. */
+/** The ids of an earlier version, kept by browsers that chose one, and the look each became. */
 export const MIGRATED: Readonly<Record<string, Look>> = {
   light: "ours-light",
   dark: "ours-dark",
@@ -112,7 +112,7 @@ function isLook(value: string | null | undefined): value is Look {
   return (LOOKS as readonly string[]).includes(value ?? "");
 }
 
-/** The stored choice; an id of P15.20 becomes its new look and is stored again. */
+/** The stored choice; an id of an earlier version becomes its new look and is stored again. */
 export function storedTheme(): ThemeChoice {
   const value = storage()?.getItem(KEY);
   if (isLook(value)) {

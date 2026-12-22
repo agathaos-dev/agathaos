@@ -8,7 +8,7 @@ other draft is queued in the outbox, emitted in file order by the next call
 that reaches the daemon, or by `agatha sync`.
 
 Only agent drafts pass here: `check_draft` refuses person-only types before
-anything is sent or queued (CLAUDE.md, invariants 4 and 5).
+anything is sent or queued (invariants 4 and 5).
 """
 
 from __future__ import annotations

@@ -1,5 +1,5 @@
-// Every UI string, in English, Spanish and Brazilian Portuguese (CLAUDE.md,
-// invariant 7). Identifiers (event types, fields, ids) are never translated:
+// Every UI string, in English, Spanish and Brazilian Portuguese (invariant 7).
+// Identifiers (event types, fields, ids) are never translated:
 // they are shown as labels from the tables below or as they are.
 
 import { boardEn } from "./i18nBoard";

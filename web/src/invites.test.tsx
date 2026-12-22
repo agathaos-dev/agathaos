@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// Invitations, sign-in links for a new device and a first passkey (P15.13,
+// Invitations, sign-in links for a new device and a first passkey (
 // decision a1be013a).
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -121,7 +121,7 @@ describe("Registrations", () => {
     };
     render(<Registrations api={api} registrations={[found]} onDone={done} t={t} credentials={assertion} />);
     expect(screen.getByRole("heading", { name: "p_dora registered a passkey on Chrome on macOS" })).toBeTruthy();
-    // P15.23: the words to compare are in sight; the hex and the short id one click away.
+    // The words to compare are in sight; the hex and the short id one click away.
     expect(screen.getByTestId("phrase").textContent).toBe("burger scout either near winner net bitter cover");
     const technical = screen.getByTestId("technical");
     expect(technical.hasAttribute("open")).toBe(false);

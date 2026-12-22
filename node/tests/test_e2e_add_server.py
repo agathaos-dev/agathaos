@@ -1,9 +1,9 @@
-"""End to end in Chromium: Settings, Add a server, against a second node (P15.5
-acceptance, criterion 2), with a fingerprint that does not match.
+"""End to end in Chromium: Settings, Add a server, against a second node,
+with a fingerprint that does not match.
 
-The second node stands in for the hosted server (docs/dogfood/hosted.md section
-4): it joins the team as `p_agatha_server`, an observer. Luis's node runs the
-whole flow from Settings; the server's side runs the commands the flow shows.
+The second node stands in for the hosted server (server/README.md): it joins the
+team as `p_agatha_server`, an observer. Luis's node runs the whole flow from
+Settings; the server's side runs the commands the flow shows.
 Each person's device is a browser context with its own virtual authenticator:
 Luis's, and the one the server's temporary passkey is created on.
 
@@ -76,8 +76,8 @@ def run(mac: Cli, server: Cli, playwright: Playwright, tmp_path: Path) -> None:
         sign_every_draft(luis)
 
         luis.goto(url_in(mac("settings", "--port", str(mac.port), "--no-open")))
-        # `agatha settings` opens /settings, now My account (P15.17); adding a server
-        # is part of Setup (P15.21), folded under its title.
+        # `agatha settings` opens /settings, now My account; adding a server
+        # is part of Setup, folded under its title.
         expect(luis).to_have_url(re.compile(r"/settings/account$"))
         luis.get_by_role("link", name="Setup", exact=True).click()
         expect(luis).to_have_url(re.compile(r"/settings/setup$"))

@@ -137,7 +137,7 @@ describe("InvitePage", () => {
     expect(done.querySelector("p")?.textContent).toBe(
       "Passkey created. p_luis now signs its registration; until then it cannot sign.",
     );
-    // P15.23: the words the admin's inbox item shows; the short id one click away.
+    // The words the admin's inbox item shows; the short id one click away.
     expect(within(done).getByTestId("phrase").textContent).toBe("burger scout either near winner net bitter cover");
     expect(within(done).getByTestId("technical").textContent).toContain("aaaaaaaa");
     const used = calls.slice(1);

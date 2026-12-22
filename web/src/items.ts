@@ -81,7 +81,7 @@ export function rulesOnAlternatives(options: Alternative[]): boolean {
 }
 
 // The rows that say what the item is about, from the State document the node
-// attached: people and agents by name, tasks by title (P15.22).
+// attached: people and agents by name, tasks by title.
 export function itemRows(item: InboxItem, names: Names, t: Translate): Row[] {
   const e = item.entity ?? {};
   const rows: Row[] = [];

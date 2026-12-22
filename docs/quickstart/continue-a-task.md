@@ -13,9 +13,9 @@ Claude Code hooks and the `agatha` MCP server are installed.
 
 ## 1. Rules you never break
 
-`CLAUDE.md` holds the invariants, the stack, the commands and the definition
-of done; Claude Code loads it by itself, and it wins over this guide. On top
-of it:
+The invariants are in [`docs/ARCHITECTURE.md`](../ARCHITECTURE.md); the checks
+to run and what makes a change done are in
+[`CONTRIBUTING.md`](../../CONTRIBUTING.md). Besides them:
 
 - **Work in a worktree** cut from an up-to-date `origin/main`; never change
   the branch of the main clone.
@@ -90,7 +90,7 @@ Read in this order, and stop once you can state what done means:
 
 - **Restate the acceptance criteria** before writing code.
 - **Write the tests first,** then implement. Run the full suite of
-  `CLAUDE.md` (Python, web and, if you touched it, the scanner).
+  `CONTRIBUTING.md` (Python, web and, if you touched it, the scanner).
 - **Spec changes** need a signed decision: `spec/SPEC.md`,
   `spec/schemas/catalog.json` and the regenerated vectors change in the same
   pull request.

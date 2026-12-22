@@ -191,7 +191,7 @@ which shows each step of this guide as done or still to do.
 Open a Claude Code session in `~/src/<repo>`. The SessionStart hook offers the
 task; ask the agent to call `agatha_start_session` on it. When the work needs a
 choice, the agent proposes it with `agatha_propose_decision`: alternatives, a
-recommendation and its reasons. Agents never decide (CLAUDE.md, invariant 5):
+recommendation and its reasons. Agents never decide (invariant 5):
 the proposal arrives in your inbox.
 
 ```bash

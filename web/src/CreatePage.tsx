@@ -1,4 +1,4 @@
-// The Create page (P15.25), opened by Create at the top of the sidebar, as in
+// The Create page, opened by Create at the top of the sidebar, as in
 // Shortcut: a task or an initiative, in one project. The project comes first
 // (the same selector and memory as the Board, `./project`), then the kind, each
 // explained in one line, then its form: for a task, the initiative it goes into.

@@ -1,7 +1,7 @@
 // "New task" and "New initiative" (W1, decision 0133): tasks enter from the web as
 // well as from agents' proposals accepted in the inbox. Each form asks the node
 // for a person draft and sends the person to the Sign page, where the passkey
-// signs it (CLAUDE.md, invariant 4); the page never builds an event body.
+// signs it (invariant 4); the page never builds an event body.
 //
 // A new task is one `task.created` with no proposal: title, initiative, the
 // decisions it implements (those in the initiative's scope, as core lists them)
@@ -9,7 +9,7 @@
 // `initiative.created`; its brief, when given, is an `initiative.updated` the
 // node drafts on that unsigned draft, and the two are signed in one batch. The
 // node offers each form only where core says the person may create (`actions`).
-// The Create page (P15.25) shows one of them unfolded (`bare`); an initiative's
+// The Create page shows one of them unfolded (`bare`); an initiative's
 // page and Get started keep them folded under their titles.
 
 import { type FormEvent, type ReactNode, useState } from "react";

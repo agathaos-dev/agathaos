@@ -1,9 +1,9 @@
-// Get started (`/start`, P15.5): from an empty node to a first signed decision.
+// Get started (`/start`): from an empty node to a first signed decision.
 // The node reads each step from its config, drafts and core's projection
 // (node/src/agatha_node/onboarding.py), so the page holds no progress of its
 // own: a person who leaves and comes back lands on the step they were on.
 // Every change is a person draft signed with a passkey on the Register or Sign
-// page, which links back here (CLAUDE.md, invariant 4); what only a terminal
+// page, which links back here (invariant 4); what only a terminal
 // can do (linking a checkout, starting an agent session) is shown as a command,
 // and the page waits until the log shows it done. The organization and project
 // forms are those of Settings → Organizations (OrganizationsPage.tsx).

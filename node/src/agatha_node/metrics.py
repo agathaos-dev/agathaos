@@ -1,10 +1,10 @@
-"""`agatha metrics`: dogfood metrics of a team, in Markdown or JSON (decision 0057).
+"""`agatha metrics`: usage metrics of a team, in Markdown or JSON (decision 0057).
 
 Read-only. What the log shows comes from `agatha_core.metrics`, which reads the
 projected State; this module adds what only the node has: the result of
 `agatha verify`, how many hook failures `hooks.log` in the node home records
 per day (never their text), and the cases a person or agent noted in a notes
-file (`docs/dogfood/notes.md`): missing context, and manual steps someone took
+file (`--notes`): missing context, and manual steps someone took
 so that work was recorded. Of a note it reads only the date, the kind and the
 task references.
 """

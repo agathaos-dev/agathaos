@@ -1,4 +1,4 @@
-"""End to end in Chromium: configure a gate in Settings, then see a violation (phase 5, T6).
+"""End to end in Chromium: configure a gate in Settings, then see a violation.
 
 The founder signs, in its Decision view, a decision an agent proposed with a
 `must_not_depend` rule, so its rule version is in force. In Settings → Gates the
@@ -77,7 +77,7 @@ def test_configure_a_gate_and_see_a_violation_in_chromium(
         )
         sign_from_decision(page, "Sign: enforce (recommended)", path_of(decision))
         rule = page.get_by_test_id("rule")
-        # The rule's code and version wait in its Technical details (P15.22).
+        # The rule's code and version wait in its Technical details.
         technical = rule.get_by_test_id("technical")
         expect(technical).to_contain_text(
             "must_not_depend from=src/payments/** to=src/inventory/**"

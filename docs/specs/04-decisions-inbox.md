@@ -187,7 +187,7 @@ several drafts with one passkey prompt (`webauthn-es256-batch`).
 One draft checked is signed with `webauthn-es256`, as before. Each event of a
 batch verifies alone (SPEC section 3).
 
-As built (P15.3, decision 0153): each draft says in one sentence what signing
+As built (decision 0153): each draft says in one sentence what signing
 it does (`web/src/explain.ts`, every person event type in en, es and pt-BR);
 its data rows and content are one click away. The page shows the origin its
 passkeys sign at and groups the drafts: those one prompt can sign together, by
@@ -198,7 +198,7 @@ sign them) lack the page's origin, with a link there. After a signature it lists
 each draft signed on the visit with its result and sentence, then what is left
 or "Nothing pending. Agatha is still watching."
 
-As built (P15.14, decision bc23c925, record 0162): drafts follow the person.
+As built (decision bc23c925, record 0162): drafts follow the person.
 A node whose team config names the person's hosted account (`agatha account
 set <origin>`) pushes the drafts it builds for its person there and mirrors the
 account's chain (`agatha_node.account`): the hosted page, on any device signed

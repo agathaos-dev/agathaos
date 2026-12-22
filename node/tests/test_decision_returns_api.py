@@ -6,7 +6,7 @@ as Markdown. `POST /api/t/{team}/decisions/{id}/return` drafts what a person sig
 with one passkey prompt: a `decision.proposed` with `returns_to` and the merges as
 anchors, its `decision.signed`, and a `task.created` implementing it whose brief is
 the plan (decisions 2b48a131, 1b7ac920 and fc58f2d8). Only a person holding `decider`
-and `dev` drafts a return; agents never propose one (CLAUDE.md, invariant 5).
+and `dev` drafts a return; agents never propose one (invariant 5).
 """
 
 from pathlib import Path

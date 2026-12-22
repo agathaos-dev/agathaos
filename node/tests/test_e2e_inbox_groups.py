@@ -1,6 +1,6 @@
-"""End to end in Chromium: the inbox of 2026-10-29 at 1280x800 (phase 15, tasks 4 and 15).
+"""End to end in Chromium: the inbox of 2026-10-29 at 1280x800.
 
-That day Luis could not find the two task proposals he had to confirm: the
+The two task proposals waiting for confirmation were hard to find that day: the
 inbox sorted by severity, then age, and two older signals filled the first
 screen. The built web app opens here on the inbox the node returned then
 (`web/src/fixtures/inbox-tm_example-2026-10-29.json`, recorded from the

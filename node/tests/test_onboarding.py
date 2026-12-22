@@ -1,5 +1,5 @@
 """First run, invitations that can be sent again, and a passkey registered from a
-request token in the web (P15.5).
+request token in the web.
 
 `GET /api/onboarding` reads where a person is from the node's config, its drafts
 and core's projection: nothing is stored, so leaving and coming back resumes the

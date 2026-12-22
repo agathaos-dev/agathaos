@@ -4,7 +4,7 @@ Agatha web app (React + TypeScript + Vite): inbox, board, task and decision
 views. Specifications: `docs/specs/04-decisions-inbox.md` and
 `docs/specs/06-web-queues-connectors-report.md`. Built from phase 4.
 
-What exists (dogfood Block A, `docs/decisions/0035`, `0036`; phase 4, `0054`,
+What exists (`docs/decisions/0035`, `0036`; phase 4, `0054`,
 `0058`, `0060`; phase 6, `0109`, `0113`, `0121`, `0122`):
 
 - `/` (home): the inbox of the node's person in each team, in the order core's

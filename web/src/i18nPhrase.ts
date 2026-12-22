@@ -1,4 +1,4 @@
-// The strings of the words people compare instead of hex (P15.23,
+// The strings of the words people compare instead of hex (
 // docs/decisions/0169). In English; es and pt-BR in i18nEs.ts and i18nPtBR.ts.
 // Kept apart from i18n.ts, which spreads them into each locale, so every locale
 // holds every key (MessageKey).

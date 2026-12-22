@@ -1,5 +1,5 @@
 // Every string the app shows is in the three locales, and none is written in a
-// component (CLAUDE.md, invariant 7). The voice rules of docs/brand/README.md
+// component (invariant 7). The voice rules of docs/brand/README.md
 // that a machine can check are checked here; the rest is a human review.
 
 import { readFileSync, readdirSync } from "node:fs";

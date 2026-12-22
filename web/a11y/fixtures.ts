@@ -52,7 +52,7 @@ export const INFO: NodeInfo = {
   signed_in: true,
 };
 
-// The same node with two projects in the organization (P15.25 fix).
+// The same node with two projects in the organization.
 export const TWO_PROJECTS_INFO: NodeInfo = {
   ...INFO,
   teams: [ORG, TEAM, TEAM_2],
@@ -299,7 +299,7 @@ export const BOARD_VIEW: BoardView = {
   },
 };
 
-// A Board of 36 tasks in two initiatives (P15.18): columns longer than the
+// A Board of 36 tasks in two initiatives: columns longer than the
 // window, owners, open decisions, evidence, pull requests and blocked tasks.
 const BIG_STATES = ["open", "open", "open", "in_progress", "in_progress", "blocked", "in_review", "done", "deployed", "open", "in_progress", "cancelled"];
 const BIG_TITLES = [
@@ -311,7 +311,7 @@ const BIG_TITLES = [
 const OWNERS = [{ person: PERSON, name: "Luis Fuentes" }, { person: "p_ana", name: "Ana Pérez" }, { person: "p_joao", name: "João Silva" }];
 
 // The Board grouped by initiative with a finished initiative listed first by the
-// node: 30 done tasks that must not push the open work down (P15.25 fix).
+// node: 30 done tasks that must not push the open work down.
 export const FINISHED_FIRST_BOARD_VIEW = (): BoardView => ({
   ...BIG_BOARD_VIEW,
   initiatives: [
@@ -554,7 +554,7 @@ export const INVITATION: InvitationInfo = {
   rp_id: "localhost",
 };
 
-// Invitations sent from Settings (P15.5): one waiting, one used, one expired.
+// Invitations sent from Settings: one waiting, one used, one expired.
 export const INVITATIONS: InvitationState[] = [
   { person: "p_ana", invited_by: PERSON, state: "sent", issued_ms: MS, expires_ms: MS + 86400000 },
   { person: "p_bea", invited_by: PERSON, state: "used", issued_ms: MS, expires_ms: MS + 86400000, used_ms: MS + 1000 },
@@ -579,7 +579,7 @@ MEMBERS_WITH_SERVER.members = [
   },
 ];
 
-// Get started (P15.5): the first run at each of its steps, from an empty node.
+// Get started: the first run at each of its steps, from an empty node.
 const STEPS: OnboardingStep["step"][] = ["organization", "project", "repository", "passkey", "session", "decision"];
 
 export function onboarding(current: OnboardingStep["step"] | null, at: Partial<OnboardingStep> = {}): Onboarding {

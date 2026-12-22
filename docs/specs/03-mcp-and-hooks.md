@@ -207,7 +207,7 @@ evaluations and dependencies), and `agatha_task_context` the decisions of
 `task_decisions` (team and initiative scope, not rejected), so agents and the
 web read the same task.
 
-## As built (phase 6 T4: briefs and a cold session, decision 0108)
+## As built (briefs and a cold session, decision 0108)
 
 A session that starts on a task with no prior context continues it from Agatha
 and the code (phase 6, acceptance criterion 5).
@@ -281,7 +281,7 @@ and the code (phase 6, acceptance criterion 5).
   a fresh node home of the same person joins from the log repository (events
   and `content` branch) and gets the same context and digest.
 
-## As built (phase 6 T10: offers and trace levels, decisions 0127 and 0128)
+## As built (offers and trace levels, decisions 0127 and 0128)
 
 The rehearsals of phase 6 acceptance criterion 5 found that the SessionStart
 hook claimed tasks for unrelated chats, and that no session honored the trace
@@ -311,7 +311,7 @@ level a person set.
   `node/tests/test_trace_levels.py` (initiative over team over 2, explicit
   levels, CLI and MCP, steps only at level 3).
 
-## As built (phase 6 T10: reads in the trace, sessions and worktrees, decisions 0131 and 0132)
+## As built (reads in the trace, sessions and worktrees, decisions 0131 and 0132)
 
 The formal run of acceptance criterion 5 (task B2, PR #56) recorded one step:
 its session started in the main checkout and worked in a worktree, and Read,

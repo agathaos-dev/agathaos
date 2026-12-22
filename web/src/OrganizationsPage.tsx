@@ -1,9 +1,9 @@
 // The organizations of a local node (docs/specs/08-organizations-and-projects.md;
 // docs/decisions/0147): create one, and create a project of one, as a new log or
 // an existing team log on this node. Both are drafts the person signs with a
-// passkey on the Register or Sign page (CLAUDE.md, invariant 4); the node serves
+// passkey on the Register or Sign page (invariant 4); the node serves
 // them through node/src/agatha_node/organizations.py. A section of Settings for
-// admins (P15.21): the organizations and their projects first, each form behind
+// admins: the organizations and their projects first, each form behind
 // the button that asks for it. The forms are the ones Get started shows
 // (StartPage.tsx): the founder is the signed-in person, not a field to type.
 

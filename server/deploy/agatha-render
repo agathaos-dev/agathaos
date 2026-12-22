@@ -1,6 +1,6 @@
 #!/bin/sh
 # Entry point of the Render image (server/Dockerfile, stage `render`;
-# docs/dogfood/hosted.md, decision record 0142). It starts as root, so it can
+# docs/self-hosting/render.md, decision record 0142). It starts as root, so it can
 # give Render's disk to the server's user, and runs everything else as uid 10001:
 #
 #   agatha-render serve               the server, plus the daily off-Render backup

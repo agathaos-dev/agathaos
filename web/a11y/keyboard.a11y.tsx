@@ -1,4 +1,4 @@
-// P15.7, keyboard: every control of every view is reached by Tab and shows where
+// Every control of every view is reached by Tab and shows where
 // the focus is; and a keyboard-only path through sign-in, the inbox, signing and
 // Settings, where the passkey buttons are pressed from the keyboard.
 

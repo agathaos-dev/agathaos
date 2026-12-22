@@ -1,4 +1,4 @@
-"""Dogfood metrics: what a team log shows per day, read from the projected State.
+"""Usage metrics: what a team log shows per day, read from the projected State.
 
 Read-only and deterministic: the result depends only on the valid events, the
 UTC offset that sets where a day starts, and the window. Entity states (a task

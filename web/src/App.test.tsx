@@ -164,7 +164,7 @@ describe("App, the inbox count in the navigation", () => {
   }
 });
 
-describe("App, the sidebar (P15.17)", () => {
+describe("App, the sidebar", () => {
   // A node whose members view says what p_luis may sign: `admin` adds people.
   function withMembers(admin: boolean, current: string | null = null) {
     return vi.fn(async (input: RequestInfo | URL) => {
@@ -225,7 +225,7 @@ describe("App, the sidebar (P15.17)", () => {
     expect(screen.queryByRole("list", { name: "Settings sections" })).toBeNull();
   });
 
-  it("keeps Board marked on a task opened from it (P15.19)", async () => {
+  it("keeps Board marked on a task opened from it", async () => {
     vi.stubGlobal("fetch", withMembers(true));
     window.history.replaceState(null, "", `/t/tm_acme/tasks/sha256%3A${"a".repeat(64)}?from=%2Fboard%3Fq%3Dretry`);
     render(<App />);
@@ -325,7 +325,7 @@ describe("App, the sidebar (P15.17)", () => {
     expect(screen.getByRole("link", { name: "Members" }).getAttribute("href")).toBe("/settings/members");
   });
 
-  // P15.25: Create at the top of the sidebar, for a person core lets create.
+  // Create at the top of the sidebar, for a person core lets create.
   function withBoard(board: object) {
     const members = withMembers(false);
     return vi.fn(async (input: RequestInfo | URL) => (String(input) === "/api/t/tm_acme/board" ? Response.json(board) : members(input)));
@@ -370,7 +370,7 @@ describe("App, the sidebar (P15.17)", () => {
     expect(screen.getByRole("link", { name: "My account" }).getAttribute("aria-current")).toBe("page");
   });
 
-  it("redirects the paths of P15.17 to the sections of P15.21", async () => {
+  it("redirects the paths of earlier versions to the current sections", async () => {
     for (const [old, now, name] of [
       ["/organizations", "/settings/organizations", "Organizations"],
       ["/settings/team", "/settings/members", "Members"],
@@ -391,7 +391,7 @@ describe("App, the sidebar (P15.17)", () => {
     expect(screen.getByRole("link", { name: "My account" }).getAttribute("aria-current")).toBeNull();
   });
 
-  it("redirects the Settings paths of P15.16, keeping the fragment", async () => {
+  it("redirects the Settings paths of the first version, keeping the fragment", async () => {
     vi.stubGlobal("fetch", withMembers(true));
     window.history.replaceState(null, "", "/settings?section=team#keep");
     render(<App />);

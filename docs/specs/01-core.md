@@ -19,7 +19,7 @@ implementation; the reference stays as the vector generator.
 | `store` | `EventStore` protocol; `LogStore` with SQLite and Postgres backends (append-only, decision 0140) |
 | `projection` | Builds state from ordered events; authority checks; conflicts |
 | `sqldb` | Node-local tables and the projection tables on SQLite or Postgres (decision 0140) |
-| `metrics` | Dogfood metrics per day from the valid events and the State they project to; read-only (decision 0057) |
+| `metrics` | Usage metrics per day from the valid events and the State they project to; read-only (decision 0057) |
 | `task_view` | What the Task view shows about a task, read from the State and the canonical log: basis of its state, timeline events, decisions in scope, gate results, actions; read-only (decision 0060) |
 | `rules` | Rules a gate enforces (versions in force), evaluation of the evidence rules `requires_evidence` and `threshold` on a target, open gate disputes no signal names; read-only over the State (decision 0070) |
 | `report` | Change-management report from projection (phase 6) |
@@ -52,7 +52,7 @@ pending rows it unblocks resolve. A row still rejected keeps its first reason,
 and a `duplicate_id` stays. `agatha serve` runs it on each team's first round,
 and `agatha verify --repair` before its checks.
 
-Postgres, as built (task C3, decision 0140): `PostgresEventStore` keeps the
+Postgres, as built (decision 0140): `PostgresEventStore` keeps the
 same table in one schema per team (`seq` an identity column, `body` BYTEA)
 with the same index, and a trigger that refuses DELETE, TRUNCATE and the same
 changes as the SQLite triggers. `LogStore` holds the rules above once; the two
@@ -493,7 +493,7 @@ vectors changed together. `projection_version` is 9.
 
 ## As built (batch signatures, decision 0106)
 
-Phase 6 T1. SPEC sections 3, 4, 8 and 11, both catalogs (`actor_kinds.person.schemes`),
+SPEC sections 3, 4, 8 and 11, both catalogs (`actor_kinds.person.schemes`),
 the reference implementation and the vectors changed together. `projection_version`
 is 10; the State keeps its shape.
 
@@ -525,7 +525,7 @@ is 10; the State keeps its shape.
 
 ## As built (task briefs and decision links, decision 0107)
 
-Phase 6 T3. SPEC sections 3, 6, 8, 9, 11 and appendix A ("Tasks"), both catalogs
+SPEC sections 3, 6, 8, 9, 11 and appendix A ("Tasks"), both catalogs
 (`task.proposed` actors, `task.updated`), the reference implementation and the
 vectors changed together. `projection_version` is 11.
 

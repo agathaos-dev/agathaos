@@ -68,7 +68,7 @@ afterEach(() => {
   window.localStorage.clear();
 });
 
-describe("the Create page (P15.25)", () => {
+describe("the Create page", () => {
   it("explains each kind in one line: the initiative is the why, the task the what", async () => {
     show({ [TEAM]: CREATING });
     const kinds = await screen.findByTestId("create-kind");

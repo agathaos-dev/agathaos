@@ -1,4 +1,4 @@
-"""End to end in Chromium: three drafts signed with one passkey prompt (phase 6, T2).
+"""End to end in Chromium: three drafts signed with one passkey prompt.
 
 The CLI drafts an initiative and two tasks. On the Sign page the founder checks
 the last task, which checks the two drafts before it, reviews the three in

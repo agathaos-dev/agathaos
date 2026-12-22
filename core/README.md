@@ -16,7 +16,7 @@ format and the only implementation of the state projection. Specification:
 | `order` | `order`, `CanonicalOrder` (incremental), `is_ancestor` |
 | `store` | `SQLiteEventStore`, `PostgresEventStore`: append-only log with pending resolution; `append_many` in one transaction |
 | `projection` | `project(events, until=None)` → `State`; projection tables |
-| `metrics` | `compute(events, utc_offset_minutes=…)` → `Metrics`: dogfood counts per day, read from the State (decision 0057) |
+| `metrics` | `compute(events, utc_offset_minutes=…)` → `Metrics`: counts per day, read from the State (decision 0057) |
 
 ```python
 from agatha_core.store import SQLiteEventStore

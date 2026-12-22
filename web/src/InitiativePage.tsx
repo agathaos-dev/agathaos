@@ -4,8 +4,8 @@
 // (node/src/agatha_node/initiatives.py). The Board links each initiative here
 // and stays read-only. A decider of the initiative drafts a new brief
 // (`initiative.updated`, with no other change), offered when core says they
-// may; the person signs it on the Sign page with the passkey (CLAUDE.md,
-// invariant 4), which links back. The brief appears only when the node
+// may; the person signs it on the Sign page with the passkey (invariant 4),
+// which links back. The brief appears only when the node
 // decrypted it for this person. A dev of the initiative creates a task in it
 // ("New task", `./create`, W1), signed the same way.
 

@@ -6,7 +6,7 @@ in canonical order (decisions 0060, 0108 and 0121): why the task is in its state
 timeline, the decisions in its scope, the decisions it implements and the open
 questions about it, its attempts and dependencies, the gate results on it and on
 its PRs, and what a person may sign on it or on its initiative. Nothing here
-changes or recomputes the State (CLAUDE.md, invariant 1); readers show these
+changes or recomputes the State (invariant 1); readers show these
 next to the task document, so the browser and the agent derive nothing.
 """
 
