@@ -4,7 +4,7 @@
 - Date: 2026-10-23
 - Source: Agatha session on task "Signals and conflicts in the inbox"
   (`sha256:3e39e9bcbc98da4dcd2fa8fd26cfa23d17cb5e4b1f750d4384ca954464a3bf25`),
-  from the brief of the orchestrating session; for review in its PR
+  from the brief of the coordinating session; for review in its PR
 
 ## Context
 
@@ -29,7 +29,7 @@ a rejection in its history (`decision_not_signed`), so a decision conflict
 that includes a rejection cannot be resolved (spec question 0011, item 3);
 role and gate conflicts are not resolved by any event. A person draft is built
 on the store's heads, so a draft made after a conflict has both events in its
-history. Any of this is derived state, so it belongs in core (CLAUDE.md,
+history. Any of this is derived state, so it belongs in core (docs/ARCHITECTURE.md,
 invariant 1).
 
 ## Decision

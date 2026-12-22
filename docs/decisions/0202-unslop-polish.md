@@ -1,17 +1,17 @@
-# 0202. Unslop polish of the web app: weights, one active state, quiet Board tags, Progress chart
+# 0202. Visual polish of the web app: weights, one active state, quiet Board tags, Progress chart
 
 - Status: Accepted
 - Date: 2026-11-18
-- Source: Agatha task "Unslop polish of the web UI: weights, one active state in
+- Source: Agatha task "Visual polish of the web UI: weights, one active state in
   the sidebar, quiet Board tags, Progress chart and figures"
-  (`sha256:349253c0…`). Luis approved items 1 to 5 of the audit on 2026-11-18.
+  (`sha256:349253c0…`). The maintainer approved items 1 to 5 of the audit on 2026-11-18.
   Web only: nothing here changes core, the node, the event format or the
   node's routes.
 
 ## Context
 
 An audit of Inbox, Board and Progress against the unslop checklist
-(github.com/heydamir/unslop, CC BY 4.0) found light slop only: no emoji,
+(github.com/heydamir/unslop, CC BY 4.0) found minor points only: no emoji,
 exclamation marks, hype, glows, gradient text, uppercase tracked labels or
 idle animation, and spacing already on the 4 px scale. What it found:
 

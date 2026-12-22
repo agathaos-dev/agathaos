@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:631072ad…` on task "T5b Web: brief, rationale
+- Source: Agatha session `sha256:631072ad…` on task "Web: brief, rationale
   and implementation in the Task and Decision views"
   (`sha256:6da08b6d8c5d05afab5bdf340d6258e0bcdfa5f726070baac4404714d4fb393b`),
   phase 6; for review in its PR. It extends decisions 0058, 0060, 0107, 0108 and
@@ -12,9 +12,9 @@
 
 ## Context
 
-T3 (decision 0107) put task briefs, initiative briefs, decision rationale,
+Task 3 (decision 0107) put task briefs, initiative briefs, decision rationale,
 `implements`, `implemented_by` and `implementation` in the log and the State.
-T4 (decision 0108) sealed briefs into person drafts and gave agents
+Task 4 (decision 0108) sealed briefs into person drafts and gave agents
 `agatha_task_context`. People saw none of it in the web: the Task view had no
 brief, the Decision view no rationale or implementation, and nothing in the web
 could change a brief. Phase 6 acceptance criterion 6 asks that a signed decision

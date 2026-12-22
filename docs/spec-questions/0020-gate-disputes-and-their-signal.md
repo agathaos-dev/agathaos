@@ -53,7 +53,7 @@ These points are left open.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-24, in PR #42, "Spec answers 2: gate
+Resolved by the maintainer on 2026-10-24, in PR #42, "Spec answers 2: gate
 evaluations and disputes" (decision 0101):
 
 1. **Inputs.** Disputes compare gate, target, commit, `base`, `rule_versions`

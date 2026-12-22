@@ -5,7 +5,7 @@
 - Source: Agatha session `sha256:bf587a40…` on task "Web: rules in force, gate
   configuration, violations and disputes"
   (`sha256:416e08d421be25d71ca35a2a090cf85938b56d497e86ac0548d36b0643eb96cf`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR.
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR.
   It extends decisions 0054 and 0066 (person drafts from the web, signed on the
   Sign page) and changes no event format, State document or projection, so no
   Agatha decision was proposed.
@@ -28,12 +28,11 @@ keys registered for a node can sign an evaluation.
 Every `gate.configured` creates a new gate, and nothing replaces or retires
 one (spec question 0018, item 4).
 
-Person events are signed only with a passkey (CLAUDE.md, invariant 4). Phase 5
-T5 adds `agatha gate configure`, which builds the same data.
+Person events are signed only with a passkey (docs/ARCHITECTURE.md, invariant 4). Phase 5 adds `agatha gate configure`, which builds the same data.
 
 ## Decision
 
-- **Read.** `GET /api/t/{team}/gates` is T5's `gates.view_all` (decision
+- **Read.** `GET /api/t/{team}/gates` is task 5's `gates.view_all` (decision
   0087): each gate with its rules, evaluators, results and disputes. For
   Settings it adds, beside those fields:
   - who configured each gate and when, with the gates in configuration order;
@@ -79,7 +78,7 @@ T5 adds `agatha gate configure`, which builds the same data.
 ## Alternatives considered
 
 - **Rules in force only.** The first version of this PR refused proposed
-  decisions and unsigned rules. T5's CLI accepts them so that a person signs
+  decisions and unsigned rules. Task 5's CLI accepts them so that a person signs
   the rule and the gate in one batch; the shared check follows it. A rule out
   of force for good (a superseded, rejected or conflicted decision) is still
   refused: listing it would enforce nothing. The Settings form offers the
@@ -93,7 +92,7 @@ T5 adds `agatha gate configure`, which builds the same data.
   changed here.
 - **A separate draft route for Settings gates.** The one draft route already
   dispatches by type to the inbox, member and now gate checks.
-- **A module of its own for the web's reads.** T5's PR #35 already had
+- **A module of its own for the web's reads.** Task 5's PR #35 already had
   `agatha_node.gates` and `GET /api/t/{team}/gates`; this builds on them.
 
 ## Consequences

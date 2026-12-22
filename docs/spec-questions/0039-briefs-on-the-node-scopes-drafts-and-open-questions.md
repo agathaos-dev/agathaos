@@ -1,10 +1,10 @@
 # 0039. Briefs on the node: their key scopes, draft content on the branch, open questions
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:5f1993f4ddf07ac2881afa504c1f21176784f9fe41509c854b3f8a2a7aec7ffa`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T4, briefs in the node, MCP and hook (decision 0108)
+- Found in: phase 6, briefs in the node, MCP and hook (decision 0108)
 - Pinned by:
   - `node/tests/test_briefs.py::test_updates_of_a_task_and_an_initiative_and_a_rationale_use_their_scopes`;
   - `node/tests/test_briefs.py::test_a_rebuild_that_renames_the_scope_seals_the_brief_again`;

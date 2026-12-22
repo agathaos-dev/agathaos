@@ -5,7 +5,7 @@
 - Source: Agatha session on task "agatha-scan graph and eval: dependency graph
   and structural rules"
   (`sha256:718bb2808265c830e7054a2b695dc056517e63887433215d80c041f1c1d2a6d3`).
-  For review in the T3 pull request.
+  For review in the task 3 pull request.
 
 ## Context
 

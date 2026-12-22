@@ -2,19 +2,19 @@
 
 - Status: Accepted
 - Date: 2026-10-28
-- Source: Agatha task "C3 The server package (Docker, Caddy, sync, ingestion)"
-  (`sha256:ca84999f…`), session `sha256:e1f92802…`. Implements the signed C0
-  decisions: C0.1 (the server is one more node, `sha256:35484657…`), C0.2
-  with alternative 1, Postgres from the start (`sha256:bc5a9516…`), C0.3 (a
-  service person, `sha256:1cdadf71…`) and C0.5 (a VM with Docker and Caddy,
+- Source: Agatha task "The server package (Docker, Caddy, sync, ingestion)"
+  (`sha256:ca84999f…`), session `sha256:e1f92802…`. Implements the signed hosting
+  decisions: the source-of-truth decision (the server is one more node, `sha256:35484657…`), the storage decision
+  with alternative 1, Postgres from the start (`sha256:bc5a9516…`), the server-identity decision (a
+  service person, `sha256:1cdadf71…`) and the hosting decision (a VM with Docker and Caddy,
   `sha256:3c8a10c9…`).
-- Implements: decision `sha256:95c3a5bc…` (C3 brief adjustment), alternative
-  1 chosen by Luis: events and node-local tables in Postgres, the volume holds
+- Implements: decision `sha256:95c3a5bc…` (server package brief adjustment), alternative
+  1 chosen by the maintainer: events and node-local tables in Postgres, the volume holds
   only the git clone and keys.
 
 ## Context
 
-- **C0.2 was signed with Postgres from the start.** The C3 brief predates it
+- **The storage decision was signed with Postgres from the start.** The server package brief predates it
   and names no database. Spec 07 asks for a Postgres store with the same
   schema as SQLite, all storage behind the `EventStore` protocol, and no
   assumption of one team per process.
@@ -75,7 +75,7 @@
   URL. The deploy key is copied to a tmpfs with mode 0600 for ssh. The token
   reaches git as an `http.https://github.com/.extraheader` set through
   `GIT_CONFIG_*` variables of the clone and pull only, never in a URL.
-- **Content custody follows C0.3.** The server's node and encryption keys
+- **Content custody follows the server-identity decision.** The server's node and encryption keys
   belong to a service person with role observer, registered with a passkey
   that is revoked afterwards (server/README.md). The node already withholds
   plaintext from persons without a reader role (decision 0139).
@@ -91,15 +91,15 @@
   and history rules would drift; the SQL is the only difference.
 - **Node-local tables kept in SQLite on the volume** (the recommended
   alternative 0 of 95c3a5bc). Smaller, but the volume would hold database
-  state beside the git clone and keys; Luis chose alternative 1.
+  state beside the git clone and keys; the maintainer chose alternative 1.
 - **A separate Postgres connection for node tables.** Sharing the store's
   connection keeps one search_path and one place that opens the schema.
 - **Postgres in node instead of core.** The store's rules live in core
   (invariant 1), and core already keeps storage behind `EventStore`.
 - **Secrets as environment values.** They show in `docker inspect` and crash
   reports.
-- **The server's node key under Luis, like `k_ci`.** The brief says "like
-  `k_ci`", but signed C0.3 chose a service person; the mechanism is the same
+- **The server's node key under the maintainer, like `k_ci`.** The brief says "like
+  `k_ci`", but the signed server-identity decision chose a service person; the mechanism is the same
   (a person registers the key), the owner is the service person.
 
 ## Consequences
@@ -107,7 +107,7 @@
 - A server keeps its events and node tables in Postgres. `/data` holds the
   node home: config, node and encryption keys, the log clone, and the files a
   node already kept there (drafts, separable content blobs). Backups cover
-  both (C0.5).
+  both (the hosting decision).
 - A local node needs nothing new. `SQLiteEventStore`'s behaviour is
   unchanged; its tests and the Postgres tests cover the same cases.
 - Left for later: shared numbered migrations (both schemas are still created

@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:83a6aaea…` on task "B1 Sign from your own
+- Source: Agatha session `sha256:83a6aaea…` on task "Sign from your own
   node" (`sha256:97e8539e…`) of the initiative "Pilot: a second developer
   works on agathaOS from their own machine".
 
@@ -67,7 +67,7 @@
   `person.added`, `role.granted` and `key.registered`, and the newcomer's node
   and encryption keys, to be signed "in one batch". SPEC section 3 excludes
   `person.added`, `key.*` and `role.*` from batch signatures (decision 0106).
-  So each is signed alone. Luis signed Agatha decision `sha256:740c4c76…` with
+  So each is signed alone. The maintainer signed Agatha decision `sha256:740c4c76…` with
   alternative 0: the rule stays, and access events are signed one at a time.
 - **`agatha key register --node --encryption`** drafts both keys of the node at
   once. It prints one Sign page link, where they are signed one after the other.
@@ -93,7 +93,7 @@
   (decision 0036), so nothing in it is signed, and it proves nothing the
   newcomer's node did not check already. That node checks the origin, the RP
   ID hash, the UP and UV flags and that the attested key is the one sent.
-- **What remains** is recorded as risk R4 in `docs/dogfood/risks.md`. An admin
+- **What remains** is recorded as an accepted risk. An admin
   may sign without comparing; the CLI, the Sign page and the runbook all say to
   compare. A compromised newcomer machine holds the key in any case.
 
@@ -108,7 +108,7 @@
 - **Put the credential id in the token**: the admin's node has no use for it,
   and decision 0036 keeps it with the person's own nodes.
 - **An invitation link that reaches the admin's node from the newcomer's
-  machine**: it needs a listener beyond loopback, which is risk R1 and spec
+  machine**: it needs a listener beyond loopback, which is an accepted risk and spec
   question 0006.
 - **The newcomer's node drafts the `key.registered`, and the admin signs it
   there**: a node makes drafts only for its own person, and drafts do not move
@@ -120,7 +120,7 @@
 
 - A newcomer works from their own machine from their first passkey. The steps
   are: join, request, compare, then register the node and encryption keys.
-- The Settings "Limits today" note, `docs/dogfood/setup.md` ("Another person")
+- The Settings "Limits today" note, an internal document ("Another person")
   and decision 0066 ("Limits") point here.
 - Covered by `node/tests/test_key_requests.py` (token, request, registration,
   refusals, `team join`), `web/src/InvitePage.test.tsx` and

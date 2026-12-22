@@ -1,10 +1,10 @@
 # 0033. Batch signatures: their rules in the catalog
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:e2c991591a2ad752a51c72f9f0bf47ff9b099104e1460d21a5664b0ecfb224f9`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T1, batch signatures (decision 0106)
+- Found in: phase 6, batch signatures (decision 0106)
 - Pinned by: `core/tests/test_validate.py::test_batch_never_signs_access_control`,
   `core/tests/test_validate.py::test_malformed_batch_is_an_invalid_envelope`,
   `spec/vectors/webauthn_batch.json`

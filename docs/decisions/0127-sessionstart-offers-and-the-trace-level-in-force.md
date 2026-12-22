@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:fcfa9a34…` on task "T10 The future of
+- Source: Agatha session `sha256:fcfa9a34…` on task "The future of
   agathaOS moves into Agatha" (`sha256:b0943a47…`), part 1: the gaps that the
-  T5b, T7 and T9 rehearsals of phase 6 acceptance criterion 5 found. The
+  task 5b, task 7 and task 9 rehearsals of phase 6 acceptance criterion 5 found. The
   task's instructions set the direction (propose, do not claim; default to the
   level in force; an explicit level still wins). Readings left open: spec
   question 0046, proposed as Agatha decision `sha256:efbf95a9…`.
@@ -15,8 +15,8 @@
   opened in a linked repository, not only for chats that work on a task.
   Without a current session, it started an Agatha session on the next task of
   the person's confirmed queue. On 2026-10-26 and 27 it created four phantom
-  sessions on T9: unrelated chats and the orchestrating session. This session
-  got one on T8 when it opened, and had to end it by id.
+  sessions on task 9: unrelated chats and the coordinating session. This session
+  got one on task 8 when it opened, and had to end it by id.
 - **Trace levels nobody read.** `trace_level.changed {scope, level}` has been
   in the catalog since phase 1, and core keeps `trace_levels` by scope in the
   State. But `session.start`, `agatha_start_session` and `agatha session
@@ -52,7 +52,7 @@
 ## Alternatives considered
 
 - **Keep claiming, but only on `source: startup`.** Resumed and cleared chats
-  would stop claiming, but a new unrelated chat or an orchestrator still would.
+  would stop claiming, but a new unrelated chat or a coordinator still would.
 - **Claim only when the chat's first prompt names the task.** SessionStart
   runs before the prompt, so the hook cannot know.
   `UserPromptSubmit` could, but then the hook would parse free text.
@@ -67,7 +67,7 @@
 - A chat that works on a task must call `agatha_start_session` itself. Until it
   does, its commits carry no trailer. The digest says so, and `CLAUDE.md`
   says so in one line.
-- The orchestrating session and unrelated chats leave no sessions behind.
+- The coordinating session and unrelated chats leave no sessions behind.
 - A person who wants full traces of a scope signs one `trace_level.changed`.
   The criterion 5 run needs level 3 on the Phase 6 initiative:
   `agatha trace set --scope 48254ab5 --level 3`.

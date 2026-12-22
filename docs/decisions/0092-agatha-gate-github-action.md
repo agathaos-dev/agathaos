@@ -1,19 +1,19 @@
 # 0092. The agatha-gate GitHub Action: merge gates on pull requests, signed by the CI node
 
 - Status: Accepted
-- Proposed to Luis in Agatha: the trust model, decision
+- Proposed to the maintainer in Agatha: the trust model, decision
   `sha256:7a5a387d32d5bb924e317256c6f9fba550e2163eb469bdbfdeb44464e7dba3a3`
   (its recommended alternative is implemented)
 - Date: 2026-10-24
-- Source: Agatha session on task "GitHub Action and dogfood rules on agathaOS;
+- Source: Agatha session on task "GitHub Action and rules on agathaOS;
   phase 5 report"
   (`sha256:72c0d987038025f930d70dcb4640feac5dadf2504defae602d6eb7d153a57877`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
 Phase 5 acceptance criterion 5: "The GitHub Action blocks a PR that violates a
-signed rule." Spec 05 describes the Action in one paragraph. T5 built what it
+signed rule." Spec 05 describes the Action in one paragraph. Task 5 built what it
 runs:
 
 - `agatha gate eval`, with temporary worktrees and a setup command (decision
@@ -65,7 +65,7 @@ escaped as `@actions/core` escapes them; `GITHUB_STEP_SUMMARY`;
   - Failure: the job fails when a gate fails, cannot be evaluated, or its
     evaluation cannot be pushed.
   - Annotations: one error annotation per violation, on its file and line at
-    head (T3's `file` anchor). From the tenth on, one annotation says how many
+    head (task 3's `file` anchor). From the tenth on, one annotation says how many
     more there are.
   - Job summary: a table of gates (result, number of violations, evaluation
     id), every violation, and the dispute signals raised.
@@ -74,10 +74,10 @@ escaped as `@actions/core` escapes them; `GITHUB_STEP_SUMMARY`;
   on stdin. The deploy key exists on disk only while `team join` and `sync`
   run. Every process the script starts gets an environment without the two
   secrets, `GITHUB_TOKEN` and `ACTIONS_*`: the setup command and the indexers
-  run the pull request's code paths (T2 and T5 notes). Scripts in
+  run the pull request's code paths (task 2 and task 5 notes). Scripts in
   `action.yml` and the workflow read inputs from the environment, never from
   `${{ }}` inside `run:`. The node key is still on disk in the node home while
-  `gate eval` runs, because the node signs there (risk R3).
+  `gate eval` runs, because the node signs there.
 - **Tools from the base commit** (agathaOS's workflow). The workflow checks out:
   - the pull request's head, with its whole history, at the workspace root;
   - the base commit into `.agatha-tools`, whose `integrations/github-action`
@@ -86,7 +86,7 @@ escaped as `@actions/core` escapes them; `GITHUB_STEP_SUMMARY`;
   `agatha`, from `uv sync --locked --no-dev --package agathaos`, and
   `agatha-scan`, from `cargo build --release --locked`, come from that base
   checkout. So reviewed code evaluates the pull request, and a node on
-  Luis's runtime (`main`) reproduces the same `scanner_version`. When the
+  the maintainer's runtime (`main`) reproduces the same `scanner_version`. When the
   base has no Action yet, the workflow says so and passes.
 - **Caches** (`actions/cache` v6.1.0, the `restore` and `save` actions):
   - the `agatha-scan` binary, keyed by a hash of the scanner's sources;
@@ -113,7 +113,7 @@ escaped as `@actions/core` escapes them; `GITHUB_STEP_SUMMARY`;
 
 - **`pull_request_target` with two jobs** (index without secrets, sign in a
   job that runs no pull request code). This is the alternative of the trust
-  decision proposed to Luis. It needs `gate eval` to take indexes or an
+  decision proposed to the maintainer. It needs `gate eval` to take indexes or an
   evaluation made elsewhere, and still signs what was computed while the pull
   request's code ran.
 - **Evaluate GitHub's merge commit.** It is what would land, but its id is not
@@ -122,7 +122,7 @@ escaped as `@actions/core` escapes them; `GITHUB_STEP_SUMMARY`;
   be blamed for violations that its base branch fixed after it branched.
 - **The tools of the pull request's head.** A pull request could not be
   evaluated by code that is not reviewed yet, and its `scanner_version` would
-  differ from Luis's runtime. A change to the Action itself is exercised on
+  differ from the maintainer's runtime. A change to the Action itself is exercised on
   the next pull request after it merges, or by a pull request that targets
   its branch.
 - **A Check Run through the Checks API** instead of the job's status and
@@ -131,10 +131,10 @@ escaped as `@actions/core` escapes them; `GITHUB_STEP_SUMMARY`;
 
 ## Consequences
 
-- Criterion 5 is demonstrated on a real pull request once Luis signs the key,
-  the rules and the gate, and the secrets exist (`docs/dogfood/gates.md`).
+- Criterion 5 is demonstrated on a real pull request once the maintainer signs the key,
+  the rules and the gate, and the secrets exist.
   `tests/test_github_action.py` checks it without GitHub: a team, a bare log
   remote, the real `agatha` command line and the fake scanner.
 - On the Free plan the check fails but does not block the merge button.
 - Whoever can push a branch to agathaOS can read the secrets through the
-  workflow file of that branch (risk R3).
+  workflow file of that branch.

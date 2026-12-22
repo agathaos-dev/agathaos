@@ -2,10 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Luis Fuentes's answers of 2026-10-26, one batch passkey signature, to
+- Source: the maintainer's answers of 2026-10-26, one batch passkey signature, to
   spec questions 0031 (Agatha decision `sha256:e3b1c925…`, alternative 0), 0032
   (`sha256:e7e7714b…`, alternative 1) and 0042 (`sha256:33de6211…`, alternative
-  3). Agatha session on task "T7 Close gates evaluated automatically"
+  3). Agatha session on task "Close gates evaluated automatically"
   (`sha256:3157e248…`).
 
 ## Context
@@ -73,11 +73,11 @@ The other alternatives of the three decisions, as their rationales gave them:
 ## Consequences
 
 - Projected read-only on 2026-10-26 (888 events), a close gate on f67b23b0 with
-  evaluator `k_luis_mac` gives 36 evaluations: 32 pass and 4 fail. The four are
+  evaluator `k_example_mac` gives 36 evaluations: 32 pass and 4 fail. The four are
   the tasks of #24, #36 (two tasks) and #46, each on a red CI run on its merge
   commit (runs 40018428296, 40116404576 and 40310594935).
 - #42 passes now that its cancelled Agatha gate run is not read.
-- Once the gate is configured, Luis's node lists those three commits' runs every
+- Once the gate is configured, the maintainer's node lists those three commits' runs every
   five minutes, as three conditional requests. Re-running the runs on GitHub
   closes the tasks at the next cycle, if the re-runs pass.
 - An evaluation stored before this change that listed a `cancelled` evidence

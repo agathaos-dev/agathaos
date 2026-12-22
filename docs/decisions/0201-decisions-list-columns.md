@@ -9,7 +9,7 @@
 
 ## Context
 
-Luis reported on 2026-11-17 that the List view of the Decisions page did not
+The maintainer reported on 2026-11-17 that the List view of the Decisions page did not
 work; the map did. Measured on tm_example at 1440 px:
 
 - The Initiative column was 29 px, its header and every initiative title one

@@ -3,7 +3,7 @@
 - Status: Superseded by 0180
 - Date: 2026-11-02
 - Source: Agatha task "Second organization server on Render: a Blueprint and
-  runbook for Acme at app.acme.example" (`sha256:7cdaef2b…`). Luis chose on
+  runbook for Acme at app.acme.example" (`sha256:7cdaef2b…`). The maintainer chose on
   2026-11-02 to give Acme a second Render server at `app.acme.example`. The open
   server hosts one organization (decision `sha256:3eba5b35…`), and the server
   runs on Render (decision `sha256:d8d2e594…`, record 0142).
@@ -46,14 +46,14 @@ What Render's documentation says (read 2026-11-02):
   database. `server/tests/test_render_blueprints.py` checks that no names
   overlap. It also checks that org_example's names and region are unchanged.
 - **Values not yet known are `sync: false`**: the log remotes and
-  `AGATHA_REPOS`. Luis gives them when he creates the Blueprint. Values known
+  `AGATHA_REPOS`. The operator gives them when creating the Blueprint. Values known
   now are in the file: the origin `https://app.acme.example` and the paths of
   the secret files. Secret files are per service, so they keep the same names.
 - **Isolation of keys** needs nothing new. Each server makes its node and
   encryption keys on its own disk. On a person's node, phase 11 gives each
   organization its own keys (`test_two_organizations_never_see_the_same_public_key`).
 
-The runbook is `docs/dogfood/hosted-second-organization.md`.
+The runbook is an internal document.
 
 ## Alternatives considered
 

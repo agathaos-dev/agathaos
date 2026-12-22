@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: Agatha session `sha256:a83a227a…` on task "T5a Board and History views
+- Source: Agatha session `sha256:a83a227a…` on task "Board and History views
   in the web (read-only)"
   (`sha256:7be470683ae3980dcbadc00abf5fd7db733385099ce3c6b8e8322b2a2558ab3d`),
   phase 6 plan; for review in its PR. It extends decisions 0058 and 0060 (core
@@ -19,8 +19,8 @@ task ids, but no titles, pull requests or blockers. `GET /history?anchor=`
 gives the matching events, but not which task or decision each belongs to,
 which only the State knows (a session's task, a decision's history).
 
-Queue proposals and their reordering by drag come later (T6); task briefs and
-decision rationale in the views after T3 and T4 (T5b).
+Queue proposals and their reordering by drag come later (task 6); task briefs and
+decision rationale in the views after task 3 and task 4 (task 5b).
 
 ## Decision
 
@@ -80,13 +80,13 @@ decision rationale in the views after T3 and T4 (T5b).
 - **History of a file at one commit.** The Task view's anchors carry a commit;
   linking with it would show only that commit's events, mostly the one already
   on the page.
-- **A drag that proposes nothing yet (disabled drop targets).** T6 adds drag
+- **A drag that proposes nothing yet (disabled drop targets).** Task 6 adds drag
   for queue proposals; until then the Board has no drag handlers at all.
 
 ## Consequences
 
 - `GET /api/t/{team}/history` answers more fields; existing fields are
   unchanged.
-- T6 can add a queue proposal panel next to the columns; whatever moves there
+- Task 6 can add a queue proposal panel next to the columns; whatever moves there
   is a proposal a person confirms, never a task state.
 - Readings left open are in `docs/spec-questions/0035-board-and-history-readings.md`.

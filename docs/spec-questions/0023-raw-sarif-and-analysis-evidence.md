@@ -1,7 +1,7 @@
 # 0023. Raw SARIF in separable content, the `ref` and anchors of analysis evidence, and `new`
 
 - Status: Resolved
-- Found in: phase 5 T4, SARIF ingestion (decisions 0081, 0082 and 0083)
+- Found in: phase 5, SARIF ingestion (decisions 0081, 0082 and 0083)
 - Pinned by:
   - `node/tests/test_sarif.py` (ingestion, content, `threshold` on the evidence);
   - `scanner/tests/sarif.rs` and the unit tests in `scanner/src/sarif.rs`;
@@ -46,7 +46,7 @@ settle.
    - SPEC section 7 lists `repo, path, commit` for `file`; the models accept
      extra fields.
    - Implemented: SARIF anchors add `line` (an integer ≥ 1). The scanner's rule
-     violations (T3) will carry lines too ("anchors (file, symbol, line)").
+     violations (task 3) will carry lines too ("anchors (file, symbol, line)").
    - Proposal: section 7 gives `file` and `symbol` an optional `line`, an
      integer ≥ 1. This goes with question 0019, item 5.
 5. **What `new` is relative to.**
@@ -66,7 +66,7 @@ settle.
 ## Proposed SPEC wording
 
 - Items 3, 4 and 5 as written above, in appendix A, section 7 and section 6.
-- Item 1: Luis to choose (a), (b) or (c); (c) needs no SPEC change.
+- Item 1: the maintainer to choose (a), (b) or (c); (c) needs no SPEC change.
 
 ## Proposed vectors
 
@@ -75,7 +75,7 @@ settle.
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-24 and applied in PR #43, "Spec answers 3:
+Answered by the maintainer on 2026-10-24 and applied in PR #43, "Spec answers 3:
 evidence rules and SARIF" (decisions 0104 and 0105):
 
 1. **Option (c).** When the gzipped raw SARIF does not fit, the node stores a

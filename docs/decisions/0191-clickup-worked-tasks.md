@@ -4,10 +4,10 @@
 - Date: 2026-11-04
 - Source: Agatha task "ClickUp: a task worked in Agatha is never brought back or
   overwritten, and ClickUp shows it as being worked on" (`sha256:55a8ac2d…`),
-  sessions `sha256:d9ca424b…` and `sha256:7ec5dd91…`. Luis asked on 2026-11-04,
+  sessions `sha256:d9ca424b…` and `sha256:7ec5dd91…`. The maintainer asked on 2026-11-04,
   after rewriting the scope of 13 imported tasks in Agatha, that tasks worked in
   Agatha are not brought in again and that ClickUp moves them to a "working"
-  status. He signed Agatha decisions `sha256:a1d394b6…` (what "worked" is) and
+  status. The maintainer signed Agatha decisions `sha256:a1d394b6…` (what "worked" is) and
   `sha256:325da99f…` (a status chosen per list), both with alternative 0.
   Amends record 0188, whose "Agatha never writes to ClickUp" no longer holds. No
   change to the event format.

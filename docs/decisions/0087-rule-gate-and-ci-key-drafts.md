@@ -5,17 +5,17 @@
 - Source: Agatha session on task "Gates in the node: gate eval, reverify, rule
   define, gate configure"
   (`sha256:f672f0eb64914e79a3f870ece0d27fcb7973f5144783249bda47d56b7f9ad424`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
 `rule.defined` and `gate.configured` are person events that need `admin`, and
 `key.registered` is a person event. The node may only draft them, for a
-passkey to sign (invariants 4 and 5). Before the phase 5 demonstration (T7),
-Luis registers the key of a CI node and configures the `merge` gate with it as
+passkey to sign (invariants 4 and 5). Before the phase 5 demonstration (task 7),
+the maintainer registers the key of a CI node and configures the `merge` gate with it as
 an evaluator. The CI node's private key lives in a repository secret. A node
 key is registered "only by its own person, never by an admin" (SPEC section
-9), so the CI node acts for the person who registers it. T6 (web) shows gates
+9), so the CI node acts for the person who registers it. Task 6 (web) shows gates
 and their results and needs to read them.
 
 ## Decision
@@ -44,7 +44,7 @@ and their results and needs to read them.
   key is already registered, the node drafts nothing.
 - **The CI node's key.** It is made once on a trusted machine with `agatha
   init --node n_ci --home DIR`. The command prints the public key for
-  `--for-node n_ci --public-key`. T7 stores the single base64url line of
+  `--for-node n_ci --public-key`. Task 7 stores the single base64url line of
   `DIR/keys/n_ci.ed25519` as a repository secret. In CI, the node is
   recreated with `agatha init --node n_ci --key-file -`, reading the secret on
   stdin; the key file gets mode 0600. The private key never enters the log,
@@ -79,7 +79,7 @@ and their results and needs to read them.
 
 ## Consequences
 
-- Before T7, Luis signs three drafts made with these commands: the CI key, the
+- Before task 7, the maintainer signs three drafts made with these commands: the CI key, the
   rule, and the strict `merge` gate with `--evaluator k_ci`.
-- The web (T6) can list gates, rules, results, evaluations and disputes
+- The web (task 6) can list gates, rules, results, evaluations and disputes
   without computing state.

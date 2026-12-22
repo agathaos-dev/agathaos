@@ -1,7 +1,7 @@
 # 0021. What "same inputs" means for a scanner result
 
 - Status: Resolved
-- Found in: phase 5 T2, `agatha-scan index` (decisions 0075 and 0076)
+- Found in: phase 5, `agatha-scan index` (decisions 0075 and 0076)
 - Pinned by:
   - `scanner/tests/index.rs::two_runs_in_different_directories_are_byte_identical`;
   - `scanner/tests/index.rs::python_fixture_is_indexed` and
@@ -75,7 +75,7 @@ look, not a verdict.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-24, in PR #42, "Spec answers 2: gate
+Resolved by the maintainer on 2026-10-24, in PR #42, "Spec answers 2: gate
 evaluations and disputes" (decisions 0101 and 0102):
 
 1. **a.** Two evaluations are the same result when `result` and `violations`

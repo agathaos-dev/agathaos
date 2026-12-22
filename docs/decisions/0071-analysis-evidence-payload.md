@@ -5,14 +5,14 @@
 - Source: Agatha session on task "Rules and gates in core: decision rules, rule
   versions, evidence rules, disputes (spec)"
   (`sha256:ff33fdc0f3977543635811ce67d16f77a86c547b881da681d2625bae9e267950`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
 Spec 05: a SARIF file becomes one `evidence.recorded` of kind `analysis` with
 "summary metrics in data (counts by level, new issues)". `threshold` needs those
-metrics in a fixed shape, and SARIF ingestion (task T4) needs to know what to
-write. Luis approved in the phase 5 plan: `source`, counts by SARIF level and
+metrics in a fixed shape, and SARIF ingestion (task 4) needs to know what to
+write. The maintainer approved in the phase 5 plan: `source`, counts by SARIF level and
 `new`.
 
 ## Decision
@@ -26,7 +26,7 @@ write. Luis approved in the phase 5 plan: `source`, counts by SARIF level and
 - Optional, so evidence an agent records by hand (`agatha_record_evidence`
   with kind `analysis`) stays valid; `threshold` then reports `missing`.
 - The projection shows them on analysis evidence documents.
-- The dogfood log of `tm_example` has no analysis evidence, gate or rule
+- The log of `tm_example` has no analysis evidence, gate or rule
   events, so no stored event changes validity.
 
 ## Alternatives considered
@@ -39,6 +39,6 @@ write. Luis approved in the phase 5 plan: `source`, counts by SARIF level and
 
 ## Consequences
 
-- T4's `agatha ingest sarif` writes these fields; `threshold` evaluates them.
+- Task 4's `agatha ingest sarif` writes these fields; `threshold` evaluates them.
 - Coverage (spec 05's old `new_coverage` example) has no field: SonarQube
   metrics outside SARIF would need another evidence shape (spec question 0019).

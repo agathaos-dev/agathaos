@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.22 People and agents by name; ids and technical
+- Source: Agatha task "People and agents by name; ids and technical
   fields behind \"Technical details\"" (`sha256:d747d2ca…`), session
-  `sha256:01dce30b…`. Luis chose the direction on 2026-11-01 (the task's brief).
+  `sha256:01dce30b…`. The maintainer chose the direction on 2026-11-01 (the task's brief).
 
 ## Context
 
@@ -23,14 +23,14 @@ deciding.
 - Names come from the node, not the browser: the pages read the team's
   members view (`GET /api/t/{team}/members`, the same read access as the
   views) and name a person by the name the log gave them (`names.ts`). An
-  agent reads "claude-code for Luis", a system working for a person "git for
-  Luis", a system on a node "agatha-scan on n_ci", a key "the key of n_ci
-  (Luis)". With no name the page says "someone", "an unnamed key", "a task",
+  agent reads "claude-code for Ana", a system working for a person "git for
+  Ana", a system on a node "agatha-scan on n_ci", a key "the key of n_ci
+  (Ana)". With no name the page says "someone", "an unnamed key", "a task",
   never the id. A team's founder has no name in the log (core names them by
   their id), so they read "someone" until the log can name them: raised to
   the deciders as a signal (`sha256:3feccdba…`), with the extra members
   request.
-- Task view: the timeline reads "Task created by Luis."; the summary strip
+- Task view: the timeline reads "Task created by Ana."; the summary strip
   drops its id; gate names drop their short id ("close gate"); evidence,
   gate results and evaluations drop theirs; merge and commit shas, gate ids,
   evaluator keys and the rule code of the decisions it implements move into
@@ -49,17 +49,17 @@ deciding.
   decisions it belongs to and its reason code go into the fold.
 - Anchors keep their commit (`src/pay.py:12 @c0ffee12`): it says where the
   anchor points and links there.
-- Settings keeps `scopeText`, `keyText` and `decision.gate` as they were (P15.21
+- Settings keeps `scopeText`, `keyText` and `decision.gate` as they were (phase 15 task 21
   works there); these views use `scopeName`, `keyName` and `names.gate`.
 
 ## Alternatives considered
 
-- Compute a name from the id in the browser (`p_example` → "Luis"): rejected by
+- Compute a name from the id in the browser (`p_example` → "Ana"): rejected by
   the brief; names come from data the API returns.
 - One fold per page: the ids lose the row they belong to. A fold per entry,
   closed and small, keeps them next to what they identify.
 - Keep the waiting draft's short id ("Draft ffffffff waits for your
-  signature."): kept, it is what the Sign page and the CLI match (P15.23
+  signature."): kept, it is what the Sign page and the CLI match (phase 15 task 23
   replaces it with a fingerprint phrase).
 
 ## Consequences

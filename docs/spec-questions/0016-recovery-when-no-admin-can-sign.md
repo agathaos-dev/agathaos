@@ -1,15 +1,15 @@
 # 0016. Recovery when no admin can sign
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:694d08b2f7f1f1d48c42e062d8c5993cfbebe6d1cdac38e81badf5fb41983738`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 4 (Settings, decision 0066; risk R2 in `docs/dogfood/risks.md`)
+- Found in: phase 4 (Settings, decision 0066)
 - Pinned by: `core/tests/test_members.py` (the warnings), nothing in the spec
 
 ## Ambiguity
 
-Authority comes only from presence keys (CLAUDE.md, invariant 4). Persons,
+Authority comes only from presence keys (docs/ARCHITECTURE.md, invariant 4). Persons,
 keys and roles are changed only by an admin (catalog), and a key's person can
 add their own keys only while they still hold a registered, unrevoked
 passkey. SPEC section 9 counts only the first `team.created`, once
@@ -34,7 +34,7 @@ the two logs.
 ## Options for the spec
 
 1. **Accept it.** Document that a team must keep two admins, or one admin with
-   two passkeys on different devices; the Settings warnings and the dogfood
+   two passkeys on different devices; the Settings warnings and the setup
    runbook say so. No spec change.
 2. **Recovery keys.** A presence key of class `recovery` (or a flag on a
    presence key), registered in advance and kept offline (a security key in a
@@ -48,4 +48,4 @@ the two logs.
    on `team.created` and reader conventions.
 
 Option 1 is what the code and runbook do now; options 2 to 4 change the format
-and need a person's decision first (CLAUDE.md, invariant 6).
+and need a person's decision first (docs/ARCHITECTURE.md, invariant 6).

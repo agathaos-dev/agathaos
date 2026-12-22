@@ -2,18 +2,18 @@
 
 - Status: Accepted
 - Date: 2026-10-30
-- Source: Agatha task "P15.14 Drafts follow the person: sign on any device what
+- Source: Agatha task "Drafts follow the person: sign on any device what
   was drafted on another" (`sha256:4940e9a0…`), session `sha256:3224deb2…`.
   Implements decision `bc23c925…` (alternative 1: a person's drafts are kept
   by their account on the hosted server, encrypted, per-person chain as 0139,
   signable from any device one by one or in a batch). It replaces `44f7f0aa…`,
   signed by mistake with its third alternative (replicate drafts through the
-  log repository), which was not built. Number 0162, not 0161, because P15.12
-  and P15.13 ran in parallel.
+  log repository), which was not built. Number 0162, not 0161, because phase 15 task 12
+  and phase 15 task 13 ran in parallel.
 
 ## Context
 
-A draft lived on the node that built it (0036). An agent on Luis's laptop
+A draft lived on the node that built it (0036). An agent on the maintainer's laptop
 drafts a decision; the hosted page could not sign it, and the laptop's Sign page
 showed "Signed at another address" with a link to a page that did not have the
 draft. Drafts are unsigned and outside the log, so where they are kept changes
@@ -44,7 +44,7 @@ no log invariant.
   (`keys/drafts.key`, 32 random bytes, mode 0600) with info naming the team and
   person; the AAD names the team, person and sequence number. Unsealed files
   written before stay readable. The server reads them for the signed-in person
-  only, as it reads content for its readers (C0.3).
+  only, as it reads content for its readers (the server-identity decision).
 - **The local page** shows a draft kept by an account at another origin under
   "Kept by your account", with a link to sign it there, instead of the dead
   end. A node without an account keeps its drafts as before.

@@ -1,6 +1,6 @@
 # 0014. Supersession chain: concurrent supersessions, rejections only, the replacement's own state
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:725ce2cc670bfdd8fdfe050b3cb0d9e784493f8a1830e4fb9f911f73e5d45076`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).

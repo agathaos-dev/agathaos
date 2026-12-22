@@ -1,8 +1,8 @@
 # 0045. The change-management report: readings left open
 
 - Status: Resolved
-- Found in: phase 6 T9, `agatha report changes` (decisions 0125 and 0126)
-- Proposed to Luis in Agatha (2026-10-27): decision
+- Found in: phase 6, `agatha report changes` (decisions 0125 and 0126)
+- Proposed to the maintainer in Agatha (2026-10-27): decision
   `sha256:4e9e6a6e3e41b9188b4a30e6de9b91e67613b7dfcf498b38879b7139aa8bc10c`,
   alternative 0 recommended (the readings implemented), one alternative per
   other option below.
@@ -71,10 +71,10 @@ None.
 
 ## Resolution
 
-Luis Fuentes answered on 2026-10-27 with Agatha decision
+The maintainer answered on 2026-10-27 with Agatha decision
 `sha256:4e9e6a6e3e41b9188b4a30e6de9b91e67613b7dfcf498b38879b7139aa8bc10c`,
 alternative 1: item 1 (b). The other items keep the readings implemented
-(2 a, 3 a, 4 a, 5 a). Applied in phase 6 T9, PR #52 (decision 0125):
+(2 a, 3 a, 4 a, 5 a). Applied in phase 6, PR #52 (decision 0125):
 
 - **SPEC section 6, "Merge files".** A `pr_merged` MAY carry `changed_files`.
   With it, its `file` anchors at the merge commit name those files, sorted by

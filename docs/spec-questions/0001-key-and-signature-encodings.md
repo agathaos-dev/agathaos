@@ -1,6 +1,6 @@
 # 0001. Encodings of public keys, the initial key and webauthn-es256 signature fields
 
-- Status: Resolved by Luis Fuentes on 2026-10-22: adopted as proposed.
+- Status: Resolved by the maintainer on 2026-10-22: adopted as proposed.
 - Found in: phase 1 (crypto, validate)
 - Pinned by: `core/tests/test_crypto.py`, `core/tests/test_validate.py`, `spec/vectors/webauthn.json`
 
@@ -43,6 +43,6 @@ SPEC section 3 lists the fields of a webauthn-es256 signature (`scheme`, `key`,
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-22: adopt the proposed wording. SPEC
+Resolved by the maintainer on 2026-10-22: adopt the proposed wording. SPEC
 section 3 now states the encodings after the schemes table; the existing
 `spec/vectors/webauthn.json` already pins them. No code change (decision 0040).

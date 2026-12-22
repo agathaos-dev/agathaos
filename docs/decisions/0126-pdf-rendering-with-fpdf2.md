@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:c9e86ec0…` on task "T9 Change-management
+- Source: Agatha session `sha256:c9e86ec0…` on task "Change-management
   report" (`sha256:4eb4991a…`). The brief asks for a library without heavy
   system dependencies, chosen and recorded here.
 

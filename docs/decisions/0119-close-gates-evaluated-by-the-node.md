@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:2cb555b2…` on task "T7 Close gates evaluated
+- Source: Agatha session `sha256:2cb555b2…` on task "Close gates evaluated
   automatically" (`sha256:3157e248…`), which implements Agatha decision
   `sha256:bead1b8f…` (alternative 0: configure agathaOS's close gate once a
   node evaluates close gates by itself). Answers spec question 0026, item 4,
@@ -22,8 +22,8 @@ for someone to run the command.
 - **Who.** `agatha serve` evaluates, after every sync, the close gates whose
   results its key sets: gates not replaced, with no `evaluators` and not
   `strict`, or with this node's key among the `evaluators`. It evaluates as its
-  node's `system` actor (`source: gate`). On Luis's node that is `n_luis_mac`,
-  key `k_luis_mac`. A node that could only dispute a gate's results, or whose
+  node's `system` actor (`source: gate`). On the maintainer's node that is `n_example_mac`,
+  key `k_example_mac`. A node that could only dispute a gate's results, or whose
   evaluations a strict gate refuses, evaluates nothing.
 - **What.** Close gates whose rules in force are all evidence rules
   (`requires_evidence`, `threshold`, or a kind core does not know, which fails
@@ -84,7 +84,7 @@ for someone to run the command.
 
 - Projected read-only with this branch, the agathaOS log of 2026-10-26 (867
   events, before the answers of decision 0120) gave 35 close evaluations due
-  under a close gate on f67b23b0 with evaluator `k_luis_mac`: 30 pass, 5 fail.
+  under a close gate on f67b23b0 with evaluator `k_example_mac`: 30 pass, 5 fail.
   #24, #36 (two tasks) and #46 fail on a red CI run on their merge commit, and
   #42 on a cancelled Agatha gate run. With the answers to spec questions 0031
   and 0032, #42 passes (decision 0120).

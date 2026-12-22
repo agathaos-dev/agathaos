@@ -2,19 +2,19 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha task "R3 agatha baseline: one command for a pilot's baseline,
+- Source: Agatha task "agatha baseline: one command for a pilot's baseline,
   rules proposed as decisions" (`sha256:fcc13c69…`), session `sha256:e84c3aea…`.
 
 ## Context
 
-- **A pilot starts from a repository with history and no Agatha.** R1
-  (decision 0134) imports its PRs and CI from a date, R2 (decision 0136)
+- **A pilot starts from a repository with history and no Agatha.** One command
+  (decision 0134) imports its PRs and CI from a date, another (decision 0136)
   summarizes its dependencies, and `report changes` (decision 0125) reports a
   period. Each was a separate command.
 - **Rules come next.** A pilot's architecture rules (`layers`,
   `must_not_depend`) must be decisions a person signs. The summary shows
   facts, not intents: an agent reads it, keeps what states an intent, and
-  proposes. Agents never decide (CLAUDE.md, invariant 5).
+  proposes. Agents never decide (docs/ARCHITECTURE.md, invariant 5).
 
 ## Decision
 
@@ -68,7 +68,7 @@
 
 - **A pilot's baseline is one command,** then one prompt in an agent session.
   Recorded on agathaOS and on the Python fixture in
-  `docs/dogfood/baseline.md`.
+  an internal document.
 - **Candidates are facts, not advice.** On agathaOS the first one puts `tests`
   above `node`. The prompt asks the agent to drop such accidents.
 - **The baseline does not configure a gate.** A signed rule is enforced once a

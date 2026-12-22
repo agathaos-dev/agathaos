@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: spec question 0018, item 5, answered by Luis Fuentes on 2026-10-24;
+- Source: spec question 0018, item 5, answered by the maintainer on 2026-10-24;
   Agatha session on task "Spec answers 1: rules and gate configuration (SQ
   0018, 0025, 0026.1)"
   (`sha256:0e4b0f3dce293910c5500c1b1424fb7d49f34bb286e7e89ceafb787534d8fc38`)
@@ -11,7 +11,7 @@
 
 Only `decision.proposed.rule` being an object was checked. A rule with a typo
 in a field was valid and failed every gate that enforced it (`invalid_rule`,
-decision 0070). Luis answered: check the fields of each known kind when the
+decision 0070). The maintainer answered: check the fields of each known kind when the
 decision is proposed and on `rule.defined`; a malformed known kind makes the
 event invalid; an unknown kind stays valid and the gates that enforce it
 report it as unknown, for forward compatibility.

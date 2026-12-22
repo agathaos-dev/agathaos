@@ -1,6 +1,6 @@
 # 0012. Task view: cancelling finished tasks, closed PRs, plaintext on read routes, decisions in scope
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:304ed155358da1c4ffd405ad202f19a4f476cfca45d1368e9c602dad9e28ccde`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).

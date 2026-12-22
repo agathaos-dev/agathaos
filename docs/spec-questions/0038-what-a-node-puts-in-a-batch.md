@@ -1,10 +1,10 @@
 # 0038. Batch signatures: the types a node keeps out of a batch, and ids that never reach the log
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:0e3bf52c5dca254c32a584172f1e089d25d92b08b2c64a6beab7382cc4aa526f`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T2, batch signing on the node and the Sign page (decision 0113)
+- Found in: phase 6, batch signing on the node and the Sign page (decision 0113)
 - Pinned by:
   - `node/tests/test_passkeys.py::test_batch_refusals` (only the spec's excluded
     types are refused);

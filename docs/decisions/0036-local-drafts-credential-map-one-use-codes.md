@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-22
-- Source: dogfood Block A worker session, from the plan approved by Luis Fuentes; for review in the PR
+- Source: session, from the plan approved by the maintainer; for review in the PR
 
 ## Context
 

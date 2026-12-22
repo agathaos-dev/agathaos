@@ -4,7 +4,7 @@
 - Date: 2026-10-24
 - Source: Agatha session on task "SARIF: normalize and ingest analysis evidence;
   threshold" (`sha256:c0ffd78d4891152ce21610c70aa4a51758a456ee1c5a9036617cc2e8624a4859`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 

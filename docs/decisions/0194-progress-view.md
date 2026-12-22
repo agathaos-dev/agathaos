@@ -3,7 +3,7 @@
 - Status: Accepted
 - Date: 2026-11-04
 - Source: Agatha task "Progress page: initiatives by completion %, dates,
-  drill-down to tasks, velocity and burn-up" (`sha256:8da26580…`). Luis asked for
+  drill-down to tasks, velocity and burn-up" (`sha256:8da26580…`). The maintainer asked for
   a page to report progress to Acme's people from the hosted web. Agatha decision
   `sha256:72a65a8a…` (proposed, not signed) asks whether the event format gets
   planned start and target dates per initiative; this record builds only dates
@@ -29,7 +29,7 @@ project, observers included. The rules:
   floored to a whole percent (199 done and one in review of 200 is 99, never
   100). A task weighs by how far it got (`WEIGHTS` in `agatha_core.progress`,
   in thousandths of a task): open 0, in progress 12.5 %, in review 25 %, done or
-  deployed 100 %; a blocked task keeps 12.5 % if it had started, else 0. Luis
+  deployed 100 %; a blocked task keeps 12.5 % if it had started, else 0. The maintainer
   set these weights on 2026-11-05, so starting or opening a pull request moves
   the percentage before the merge. Each task shows its own percent in the
   drill-down. An initiative without a counted task has none.

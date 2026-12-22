@@ -1,6 +1,6 @@
 # 0002. Relying party ID for webauthn-es256
 
-- Status: Resolved by Luis Fuentes on 2026-10-22: the RP ID is the exact host of the origin; cross-origin assertions are invalid; the counter is not checked.
+- Status: Resolved by the maintainer on 2026-10-22: the RP ID is the exact host of the origin; cross-origin assertions are invalid; the counter is not checked.
 - Found in: phase 1 (crypto)
 - Pinned by: `core/tests/test_crypto.py::test_rejected_assertions` (`webauthn_rp_id`)
 
@@ -37,7 +37,7 @@ the origin host (rejected), and a cross-origin case (rejected).
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-22: the RP ID is the exact host of the
+Resolved by the maintainer on 2026-10-22: the RP ID is the exact host of the
 origin in `client` (never a registrable suffix); `crossOrigin` true or a
 `topOrigin` makes the assertion invalid; the signature counter is not checked.
 No `webauthn_rp_id` field is added to `team.created`. SPEC section 3 says so, and

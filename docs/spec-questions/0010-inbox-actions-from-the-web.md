@@ -1,6 +1,6 @@
 # 0010. Inbox actions from the web: what "handle", "ask" and the short-id check mean there
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:5d7efb7fd84d34a49966283eb6352c46a7d48689f539678ec6afbc7e94748a8e`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
@@ -36,7 +36,7 @@ points are not settled by the spec or the catalog.
 ## Proposed SPEC wording
 
 - Section 6, `signal.handled`: "`action` describes what was done about the
-  signal, in the words of the person who handled it" (or a closed set, if Luis
+  signal, in the words of the person who handled it" (or a closed set, if the maintainer
   prefers one; the web would then offer a choice).
 - `docs/specs/04-decisions-inbox.md`, "Inbox": the "ask" action waits for a
   comment type (`comment.added`, content only, any actor) or is removed from

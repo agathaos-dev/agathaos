@@ -2,12 +2,12 @@
 
 - Status: Accepted
 - Date: 2026-11-26
-- Source: Luis, after app.acme.example showed 37 of tm_globex's 62 tasks. Asked
+- Source: the maintainer, after app.acme.example showed 37 of tm_globex's 62 tasks. Asked
   in the session, choice "re-check invalid".
 
 ## Context
 
-The hosted server for Acme ran a core from 2026-11-06 while Luis's node ran a
+The hosted server for Acme ran a core from 2026-11-06 while the maintainer's node ran a
 newer one. The server stored 4 events its older catalog rejected
 (`data_field_missing`) as invalid. Every event after them waited on them as a
 parent, so 370 events stayed pending after the server was upgraded: an upgrade

@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Rules and gates in core: decision rules, rule
   versions, evidence rules, disputes (spec)"
   (`sha256:ff33fdc0f3977543635811ce67d16f77a86c547b881da681d2625bae9e267950`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
@@ -14,7 +14,7 @@ it as defined once the decision is signed; spec 05 says every rule's version is
 "the id of the event that defined it", without saying whether that is the
 proposal or the signature, and `gate.configured.rules` was a list with
 unspecified items (spec question 0011, item 4, deferred to phase 5). Core only
-projected `rule.defined`. Luis approved in the phase 5 plan: the version of a
+projected `rule.defined`. The maintainer approved in the phase 5 plan: the version of a
 decision's rule is the id of its proposal; a rule is in force once its decision
 is signed and stops being in force when a new decision supersedes it; a gate
 lists rule versions.
@@ -56,8 +56,8 @@ lists rule versions.
 
 ## Consequences
 
-- T5 (`agatha gate eval`) takes the rules and versions from `rules_in_force`; T6
-  shows `rules` by decision with `in_force`; T7's agathaOS rules are carried by
+- Task 5 (`agatha gate eval`) takes the rules and versions from `rules_in_force`; task 6
+  shows `rules` by decision with `in_force`; task 7's agathaOS rules are carried by
   one signed decision and a gate that lists its id.
 - Changing a rule means a new decision that supersedes the old one, and a
   gate that lists the new version: a gate does not follow a supersession by

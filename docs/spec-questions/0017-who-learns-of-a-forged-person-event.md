@@ -1,6 +1,6 @@
 # 0017. Who learns that a person event signed with a node key was rejected
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:74252d9b234ac12bf5b3f8a64ecc490a24a15efca19ec53527494a40fad83a5a`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
@@ -61,7 +61,7 @@ The rejection works, and no state changes. But nobody is told.
 
 - Now: (c), a list on the Settings page, for admins.
 - Phase 7: decide (a) as part of the threat model, next to spec question 0006
-  and risk R1 (a local process impersonating the signing page). Proposed SPEC
+  and the risk of a local process impersonating the signing page. Proposed SPEC
   wording for section 8, after "stored and listed":
 
   > A node that stores an invalid event whose `actor.kind` is `person` and

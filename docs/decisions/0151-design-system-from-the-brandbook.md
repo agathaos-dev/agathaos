@@ -1,8 +1,8 @@
-# 0151. Design system from the Agatha OS brandbook (P15.1)
+# 0151. Design system from the Agatha OS brandbook (phase 15 task 1)
 
 - Status: Accepted
 - Date: 2026-10-29
-- Source: Agatha task "P15.1 Design system from the Agatha OS brandbook"
+- Source: Agatha task "Design system from the Agatha OS brandbook"
   (`sha256:9bc38be0…`), session `sha256:bddaf8d8…`.
 
 ## Context
@@ -39,8 +39,7 @@ SVGs and the fonts) does not exist yet.
   switch), `Button` (primary, secondary, danger), `Badge` (tones), `Panel`,
   `Field`, `EmptyState`, `Id` (mono, with copy), next to `Message` in
   `feedback.tsx`. Every button of the views is a `Button`, and the empty states
-  are `EmptyState`. The views keep their layout and markup otherwise: tasks
-  P15.2 to P15.5 restructure them on these components.
+  are `EmptyState`. The views keep their layout and markup otherwise: phase 15 tasks 2 to 5 restructure them on these components.
 - Vitest runs with `css: true` so `tokens.test.ts` can read the style sheets as
   text.
 
@@ -61,4 +60,4 @@ SVGs and the fonts) does not exist yet.
 - When the brand kit arrives, its SVGs replace `docs/brand/isotipo.svg`,
   `web/src/logo.tsx` and `web/public/favicon*`, and its `tokens.css` is checked
   against the values here.
-- Tasks P15.2 to P15.7 build their views on `ui.tsx`.
+- phase 15 tasks 2 to 7 build their views on `ui.tsx`.

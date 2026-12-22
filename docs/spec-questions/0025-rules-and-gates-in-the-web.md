@@ -1,7 +1,7 @@
 # 0025. Rules and gates in the web: reconfiguring, which rules and keys a gate may list, what a view shows
 
 - Status: Resolved
-- Found in: phase 5 T6, rules and gates in the web (decisions 0088 and 0089)
+- Found in: phase 5, rules and gates in the web (decisions 0088 and 0089)
 - Pinned by:
   - `node/tests/test_gates_api.py` (the gates view, drafts and refusals);
   - `node/tests/test_gate_views.py` (Decision, Task and inbox views);
@@ -68,7 +68,7 @@ needs. The points below are readings the web makes today.
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-24. Items 1 to 3 are applied in PR #41,
+Answered by the maintainer on 2026-10-24. Items 1 to 3 are applied in PR #41,
 "Spec answers 1: rules and gate configuration" (decision 0098):
 
 1. **Reconfiguring a gate.** Settled by 0018, item 4:
@@ -84,7 +84,7 @@ Answered by Luis Fuentes on 2026-10-24. Items 1 to 3 are applied in PR #41,
    event's causal history (`reference_unknown`). Vector:
    `strict_gate_evaluators`.
 
-Items 4 and 6 answered by Luis Fuentes on 2026-10-24 and applied in PR #42,
+Items 4 and 6 answered by the maintainer on 2026-10-24 and applied in PR #42,
 "Spec answers 2: gate evaluations and disputes":
 
 4. **Recent evaluations** on a decision's page are those whose `rule_versions`

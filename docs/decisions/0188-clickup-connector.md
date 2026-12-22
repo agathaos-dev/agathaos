@@ -4,7 +4,7 @@
 - Date: 2026-11-03
 - Source: Agatha task "ClickUp connector: pick ClickUp tasks in the web and
   import them, then follow their edits" (`sha256:62982b9c…`), session
-  `sha256:d9a9000c…`. Luis chose, on 2026-11-03, selection in the web (an
+  `sha256:d9a9000c…`. The maintainer chose, on 2026-11-03, selection in the web (an
   explicit exception to the UX v1 freeze, record 0172, that must work on the
   hosted server too) and a one-time import of the chosen tasks, then their
   updates. Modeled on the Shortcut connector (record 0123; decision 0107). No
@@ -94,7 +94,7 @@ on the Free, Unlimited and Business plans; above it, 429.
 ## Alternatives considered
 
 - **Map a whole list, as Shortcut maps an epic.** Every new task of the list
-  would enter as a proposal. Luis chose a one-time selection: teams keep many
+  would enter as a proposal. The maintainer chose a one-time selection: teams keep many
   ClickUp tasks Agatha should not see.
 - **Propose only, accept in the Inbox.** Two steps for one choice; the person
   who picks the tasks is a dev who would accept them anyway.

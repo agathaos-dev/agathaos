@@ -4,7 +4,7 @@
 - Date: 2026-10-23
 - Source: Agatha session on task "Web: Inbox view"
   (`sha256:23026cc7f37b61c69b2170a758290b3a8fb05ae62c3086ef0624eca0e27abe77`),
-  from the brief of the orchestrating session; for review in its PR
+  from the brief of the coordinating session; for review in its PR
 
 ## Context
 

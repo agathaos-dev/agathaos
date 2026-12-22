@@ -15,7 +15,7 @@
 
 ## Context
 
-Luis reviewed the map on tm_example (96 decisions, 135 merges) and found the
+The maintainer reviewed the map on tm_example (96 decisions, 135 merges) and found the
 idea sound and the interface weak:
 
 - The SVG was 4510 px wide in an 861 px frame, opened scrolled to its end, with

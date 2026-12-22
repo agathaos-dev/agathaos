@@ -8,7 +8,7 @@
 
 ## Context
 
-On 2026-10-30 every `agatha sync` on n_luis_mac failed: the tm_example log
+On 2026-10-30 every `agatha sync` on n_example_mac failed: the tm_example log
 clone had a `gate.evaluated` file staged and never committed, and
 `git pull --rebase` refuses to run with a dirty index.
 
@@ -19,7 +19,7 @@ syncs on demand, each in its own process. When the other process holds
 `.git/index.lock` at that moment, `git commit` fails ("Unable to create
 index.lock"), the round raises `SyncError` and the file stays staged. A process
 killed between the two commands leaves the same state. Which of the two
-happened on n_luis_mac is not recorded (serve logs only the failed round); both
+happened on n_example_mac is not recorded (serve logs only the failed round); both
 are fixed here. Nothing undid it: later
 rounds commit only the files they write themselves, and the file was already in
 the clone, so no round committed it and every `pull --rebase` failed.

@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-31
-- Source: Agatha task "P15.13b One passkey prompt to invite: batch person.added
+- Source: Agatha task "One passkey prompt to invite: batch person.added
   with role.granted of the same person" (`sha256:0eed1718…`). Implements
   decision `e8b629c5…` (alternative 1: a batch may hold exactly one
   `person.added` and the `role.granted` events of that same person, signed by

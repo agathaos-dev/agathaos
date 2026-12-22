@@ -8,12 +8,12 @@
   `sha256:1b7ac920…` (a person signs a return decision and a task carrying the
   revert plan; an agent opens a revert PR; history is never rewritten) and
   `sha256:fc58f2d8…` (the spec change: `returns_to` on `decision.proposed`),
-  all signed by Luis on 2026-11-14 with alternative 0. Builds on the decision
+  all signed by the maintainer on 2026-11-14 with alternative 0. Builds on the decision
   graph of record 0195; the web dialog is task 4.
 
 ## Context
 
-On 2026-11-14 Luis asked to go back to a decision from the progress view, by
+On 2026-11-14 the maintainer asked to go back to a decision from the progress view, by
 reverting the commits after it, as a destructive action. Record 0195 places a
 decision among the merges (its point) and lists what came after it. The three
 signed decisions settle what a return undoes, who executes it and how the log

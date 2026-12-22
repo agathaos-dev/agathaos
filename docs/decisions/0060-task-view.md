@@ -4,7 +4,7 @@
 - Date: 2026-10-23
 - Source: Agatha session `sha256:3cef0fa8…` on task "Web: Task view"
   (`sha256:016500b511015e5d7d7a8b8a51e1702aef3eae7c0ff12e71ce7648f4bdcff010`),
-  from the brief of the orchestrating session; for review in its PR. It
+  from the brief of the coordinating session; for review in its PR. It
   follows the pattern of decision 0058 and changes no event format, State
   document or projection, so no Agatha decision was proposed.
 
@@ -18,7 +18,7 @@ session summaries only when the node returns them decrypted, and actions as
 person drafts signed on the Sign page (for example cancelling a task when the
 catalog allows it). The board rule applies: no control moves a task's state by
 hand. The browser computes no state, and any derivation belongs in core
-(CLAUDE.md, invariant 1).
+(docs/ARCHITECTURE.md, invariant 1).
 
 `GET /api/t/{team}/tasks/{id}` returned core's task document, its sessions,
 its evidence and the gate results on the task only. Which events are about a

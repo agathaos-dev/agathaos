@@ -3,7 +3,7 @@
 - Status: Accepted
 - Date: 2026-10-25
 - Source: spec questions 0018 (items 1 to 4) and 0025 (items 1 to 3), answered
-  by Luis Fuentes on 2026-10-24; Agatha session on task "Spec answers 1: rules
+  by the maintainer on 2026-10-24; Agatha session on task "Spec answers 1: rules
   and gate configuration (SQ 0018, 0025, 0026.1)"
   (`sha256:0e4b0f3dce293910c5500c1b1424fb7d49f34bb286e7e89ceafb787534d8fc38`)
 
@@ -12,7 +12,7 @@
 Phase 5 left these readings open: a defined rule could not be taken out of
 force; a gate that listed a decision stopped enforcing anything once the
 decision was superseded; a gate could not be replaced, so a stale `close` gate
-blocked tasks for good; and any string was accepted as a gate evaluator. Luis
+blocked tasks for good; and any string was accepted as a gate evaluator. The maintainer
 answered each point. This record says how the answers are built and the
 readings this PR had to choose.
 

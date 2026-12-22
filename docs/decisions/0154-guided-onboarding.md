@@ -1,8 +1,8 @@
-# 0154. Guided onboarding: Get started, invitations sent again, Add a server (P15.5)
+# 0154. Guided onboarding: Get started, invitations sent again, Add a server (phase 15 task 5)
 
 - Status: Accepted
 - Date: 2026-10-29
-- Source: Agatha task "P15.5 Guided onboarding" (`sha256:3c4a8717…`),
+- Source: Agatha task "Guided onboarding" (`sha256:3c4a8717…`),
   session `sha256:0eee9eed…`.
 
 ## Context

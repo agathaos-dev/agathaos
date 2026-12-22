@@ -1,6 +1,6 @@
 # 0011. Supersession chain, conflicted decisions and decision rules: what the Decision view reads
 
-- Status: Resolved by Luis Fuentes on 2026-10-23: a chain of decisions (`decision.superseded.data.by`); `superseded` means replaced; a supersession resolves a signature concurrent with a rejection; the rule version (item 4) was resolved on 2026-10-24 in the phase 5 plan: the id of the `decision.proposed`.
+- Status: Resolved by the maintainer on 2026-10-23: a chain of decisions (`decision.superseded.data.by`); `superseded` means replaced; a supersession resolves a signature concurrent with a rejection; the rule version (item 4) was resolved on 2026-10-24 in the phase 5 plan: the id of the `decision.proposed`.
 - Found in: phase 4 (web Decision view, decision 0058)
 - Pinned by: `core/tests/test_projection.py` (supersessions and actions),
   `node/tests/test_decision_view.py`, `web/src/DecisionPage.test.tsx`,
@@ -81,7 +81,7 @@ More conflict readings: `docs/spec-questions/0013-conflicts-in-the-inbox.md`.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-23:
+Resolved by the maintainer on 2026-10-23:
 
 1. **A chain of decisions.** A supersession is a new decision that takes the
    place of the old one: `decision.superseded.data.by` is the id of a
@@ -107,7 +107,7 @@ changed in the same PR; implemented in core, the node, the CLI and the web
 
 ## Item 4 resolved (phase 5, decision 0069)
 
-Resolved by Luis Fuentes on 2026-10-24, in the phase 5 plan:
+Resolved by the maintainer on 2026-10-24, in the phase 5 plan:
 
 - A decision's rule has the id of its `decision.proposed` as version; a
   `rule.defined` rule its own id. It is in force once the decision is signed and

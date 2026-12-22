@@ -2,10 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-24
-- Source: Agatha session on task "GitHub Action and dogfood rules on agathaOS;
+- Source: Agatha session on task "GitHub Action and rules on agathaOS;
   phase 5 report"
   (`sha256:72c0d987038025f930d70dcb4640feac5dadf2504defae602d6eb7d153a57877`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
@@ -24,7 +24,7 @@ Measured on agathaOS at main dccc11d plus one commit that adds
 | `python3` on PATH while indexing head | Result |
 | --- | --- |
 | the system's (pyenv 3.12.3) | passed, no violation |
-| the development checkout's `.venv` (`uv run agatha ...`, as T5 documented) | passed, no violation |
+| the development checkout's `.venv` (`uv run agatha ...`, as task 5 documented) | passed, no violation |
 | the indexed checkout's own `.venv`, after `uv sync --locked` in it | failed: `must_not_depend` and `layers`, `core/src/agatha_core/rules.py` line 233 -> `node/src/agatha_node/gitcmd.py` |
 
 So, without this change, the gate on agathaOS passes a pull request that makes
@@ -72,7 +72,7 @@ commit again in a temporary directory, so the Action had nothing to cache.
 
 - To reproduce the agatha-gate Action's evaluation of agathaOS, a node passes
   the same `--setup "uv sync --locked --no-dev --all-packages"` and
-  `--bin-dir .venv/bin` (`docs/dogfood/gates.md`).
+  `--bin-dir .venv/bin`.
 - `node/tests/test_gate_scanner.py::test_workspace_packages_resolve_with_the_checkouts_own_environment`
   pins the finding with the real scanner: a workspace whose members are
   installed by a setup into the checkout's venv. Without `--bin-dir` the gate

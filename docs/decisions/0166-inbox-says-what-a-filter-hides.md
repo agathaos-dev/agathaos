@@ -3,17 +3,17 @@
 - Status: Accepted
 - Date: 2026-11-01
 - Source: Agatha task "Fix: the Inbox shows no button to confirm a task
-  proposal (regression after P15.17)" (`sha256:326b6115…`), session
-  `sha256:15f18d49…`. Number 0166: 0164 went to P15.18.
+  proposal (regression after phase 15 task 17)" (`sha256:326b6115…`), session
+  `sha256:15f18d49…`. Number 0166: 0164 went to phase 15 task 18.
 
 ## Context
 
-On 2026-11-01 Luis opened the inbox on his local node to confirm task proposal
+On 2026-11-01 the maintainer opened the inbox on a local node to confirm task proposal
 c2c6dc27, did not find it, and created the task with
 `agatha task create --from-proposal`. The button was not broken: a filter that
 the browser kept from an earlier visit (record 0165) hid the card. The page
 only said so when the filter hid every item; with other items shown, nothing
-told him one was missing.
+said one was missing.
 
 ## Decision
 

@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:b59f4445…` on task "T4 Briefs in the node, MCP
+- Source: Agatha session `sha256:b59f4445…` on task "Briefs in the node, MCP
   and hook" (`sha256:3f887f1fec141645c3394a7890301c3952deaf7fb35e18617738bcdec2987c9b`),
-  phase 6 plan (Luis Fuentes: the future of the work lives in Agatha; acceptance
+  phase 6 plan (the maintainer: the future of the work lives in Agatha; acceptance
   criterion 5, a session with no prior context continues a task using only
   Agatha and the code). Builds on decision 0107 (briefs, `task.updated`,
   `implements`). It changes no event format, State document or projection, so
@@ -26,7 +26,7 @@ above 10,000 tokens); a hook's `additionalContext` longer than 10,000
 characters is saved to a file, and the model sees its path and a 2,000-character
 preview, with no request to read it.
 
-Dogfooding found a second gap: desktop sessions that added a directory of the
+Internal use found a second gap: desktop sessions that added a directory of the
 main checkout (`--add-dir …/agathaOS/node`) next to their worktree failed every
 session tool with "more than one linked repository among the client's roots",
 so no session summary was recorded by these sessions.
@@ -104,7 +104,7 @@ so no session summary was recorded by these sessions.
   and the summaries, and a digest within the hook's limit.
 - Agents in desktop worktree sessions with extra directories can start and end
   sessions, record evidence and leave summaries again.
-- T5b (web) can show briefs and rationale from the same fields; T8 (Shortcut)
+- Task 5b (web) can show briefs and rationale from the same fields; task 8 (Shortcut)
   proposes tasks whose briefs this tool and the hook show, flagged as a
   system's text.
 - Readings left open: spec question 0039.

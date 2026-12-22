@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-30
-- Source: Agatha task "P15.12 One signing domain: a single RP ID for every
+- Source: Agatha task "One signing domain: a single RP ID for every
   Agatha origin (spec change)" (`sha256:6eb02ac4…`), which implements decision
   `sha256:fe6874c9…` (signed, alternative 1; it replaces `sha256:176f1b87…`,
   signed by mistake with alternative 2). Proposal `sha256:15c10eca…` was about
@@ -55,7 +55,7 @@ both hosts):
 - **Verification** (SPEC section 3): `rpIdHash` is the SHA-256 of the
   origin's host, as before, or of one of the team's RP IDs. The origin must
   still be one of `webauthn_origins`. The well-known file is the browser's
-  check: core reads only the log, with no network access (CLAUDE.md
+  check: core reads only the log, with no network access (docs/ARCHITECTURE.md,
   invariant 3).
 - **Old keys.** Nothing changes for a passkey of an origin's host. It verifies
   its past events and keeps signing where it was created; nothing in the log
@@ -67,7 +67,7 @@ both hosts):
     records which.
   - A hosted node whose host is a team's RP ID serves `/.well-known/webauthn`.
   - `agatha team rp-id --add` drafts the event.
-  - Login on a hosted node (`login.py`, account sessions of P15.11) uses the
+  - Login on a hosted node (`login.py`, account sessions of phase 15 task 11) uses the
     team's RP ID the same way; the one-button sign-in uses an RP ID every team
     on the node has, and the host otherwise.
   - The server's organization batch uses an RP ID every log shares.

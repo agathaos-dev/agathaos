@@ -108,4 +108,4 @@ Phase 4 has five acceptance criteria (`docs/PHASES.md`). Before this task:
 - `agatha verify` output gains lines after its checks when invalid events are
   stored. Its exit code is unchanged.
 - The forging helper signs a person event with a node key. It lives only in
-  the test module (CLAUDE.md, invariant 4: nothing outside `tests/`).
+  the test module (docs/ARCHITECTURE.md, invariant 4: nothing outside `tests/`).

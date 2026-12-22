@@ -1,6 +1,6 @@
 # 0003. Which keys and origins the structural check sees, and checks beyond the reference
 
-- Status: Resolved by Luis Fuentes on 2026-10-22: adopted, including the stricter step 3 checks and the three vectors.
+- Status: Resolved by the maintainer on 2026-10-22: adopted, including the stricter step 3 checks and the three vectors.
 - Found in: phase 1 (validate, store)
 - Pinned by: `core/tests/test_validate.py`, `core/tests/test_store.py`
 
@@ -55,7 +55,7 @@ parent and an unknown key → pending; unsorted parents → invalid.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-22: adopt, including the stricter step 3
+Resolved by the maintainer on 2026-10-22: adopt, including the stricter step 3
 checks. SPEC section 8 lists them in step 3, takes keys and origins from the
 event's causal history and makes an event with missing parents pending before
 the key check. SPEC section 3 adds unique object keys and no lone surrogates.

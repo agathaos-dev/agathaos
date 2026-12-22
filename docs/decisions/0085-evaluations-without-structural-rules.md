@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Gates in the node: gate eval, reverify, rule
   define, gate configure"
   (`sha256:f672f0eb64914e79a3f870ece0d27fcb7973f5144783249bda47d56b7f9ad424`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR.
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR.
   The reading is spec question 0024, item 2.
 
 ## Context
@@ -14,7 +14,7 @@ SPEC section 8 requires every `gate.evaluated` to include `commit`,
 `scanner_version`, `index_hash` and `rule_versions`. The catalog types the two
 scanner fields as non-empty strings. A gate whose rules in force are all
 evidence rules (`requires_evidence`, `threshold`) is evaluated by core on the
-State alone. One example is the `close` gate of the agathaOS dogfood, with
+State alone. One example is the `close` gate of agathaOS's own team, with
 "CI green to close a task". Indexing a commit for such a gate costs a checkout,
 the indexers and seconds of work. The index would also put the node's
 environment into the dispute inputs (spec question 0021) for rules that never

@@ -2,14 +2,14 @@
 
 - Status: Accepted
 - Date: 2026-10-22
-- Source: dogfood Block A worker session, from the plan approved by Luis Fuentes; for review in the PR
+- Source: session, from the plan approved by the maintainer; for review in the PR
 
 ## Context
 
 Tasks move to `in_review`, `done` and `deployed` only through
 `delivery.observed` events (spec question 0004, item 9). Until now they came
 from manual `agatha ingest git` and `agatha ingest ci` runs (decision 0033).
-During dogfooding nobody should have to remember those commands. `serve`
+In daily use nobody should have to remember those commands. `serve`
 already ran a sync thread every 60 seconds. Ingestion is idempotent
 (cursors, ETags and the (type, kind, repo, ref) check), so repeated runs are
 safe. GitHub's REST API allows 5,000 requests per hour with a token; the

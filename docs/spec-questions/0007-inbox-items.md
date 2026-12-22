@@ -1,6 +1,6 @@
 # 0007. Inbox items: when they are open, who sees them, their order
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:d6d1cea932907e69c402886344e5dfdd8c3752dde9d98ba93ca7dede282588ff`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).

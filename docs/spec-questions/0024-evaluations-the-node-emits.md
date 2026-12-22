@@ -1,9 +1,9 @@
 # 0024. Evaluations the node emits: evidence in the dispute inputs, no index, the base, the signal
 
 - Status: Resolved
-- Found in: phase 5 T5, `agatha gate eval` and `agatha gate reverify`
+- Found in: phase 5, `agatha gate eval` and `agatha gate reverify`
   (decisions 0084 to 0086)
-- Proposed to Luis in Agatha: decision
+- Proposed to the maintainer in Agatha: decision
   `sha256:51739b28c142df7262d0b5520b9ae59bfd8cc69fb0e7b552bdcba6fd23d3e7e5`
   (items 1 and 2)
 - Pinned by: `node/tests/test_gates.py`
@@ -86,7 +86,7 @@ evaluated "against the state".
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-24, in PR #42, "Spec answers 2: gate
+Resolved by the maintainer on 2026-10-24, in PR #42, "Spec answers 2: gate
 evaluations and disputes":
 
 1. **Evidence in the dispute inputs** (Agatha decision 51739b28, alternative 0;

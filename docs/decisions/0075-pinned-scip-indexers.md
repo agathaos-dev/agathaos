@@ -99,7 +99,7 @@ Facts checked on 2026-10-24:
   no lock, or another one, and `scanner_version` would not identify it.
 - **Installing on demand inside `index`**: a hidden network call in the
   command that gates PRs, and in tests. The explicit step is cacheable by the
-  GitHub Action (T7) with the same key.
+  GitHub Action (task 7) with the same key.
 - **Letting scip-python run pip**: depends on which `pip3` is on PATH, which
   may not be the `python3` that resolves imports, and fails in uv virtualenvs.
 - **Isolated mode (`python3 -I`) from a temporary directory**: safe, but it
@@ -107,7 +107,7 @@ Facts checked on 2026-10-24:
   resolves imports from them, and a shim may choose another interpreter
   outside the checkout. Found in review.
 - **An empty `--environment`**: deterministic, but third-party imports lose
-  their package, which `external:<pkg>` rules need (T3).
+  their package, which `external:<pkg>` rules need (task 3).
 
 ## Consequences
 

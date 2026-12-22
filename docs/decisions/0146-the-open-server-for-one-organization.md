@@ -7,7 +7,7 @@
   decisions `sha256:3eba5b35…` (open server, one organization), `sha256:41c05d08…`
   (the git log stays the source of truth), `sha256:63cad4c5…` (roles `observer`
   and `client` in the open spec) and `sha256:840c1d0e…` (batches of replicas,
-  signed by Luis with alternative 1).
+  signed by the maintainer with alternative 1).
 
 ## Context
 

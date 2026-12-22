@@ -1,12 +1,12 @@
 # 0006. A local process impersonating the signing page
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:43e9fa3614b347c3cd5f779d01aa65111512a0580f4d774eed773684e6d4f2e5`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
-  Accepted as a risk for dogfooding by Luis Fuentes on 2026-10-22, to be
-  resolved in the phase 7 threat model (`docs/dogfood/risks.md`, R1).
-- Found in: dogfood Block A (passkey bootstrap, docs/decisions/0036)
+  Accepted as a risk for internal use by the maintainer on 2026-10-22, to be
+  resolved in the phase 7 threat model.
+- Found in: internal use (passkey bootstrap, docs/decisions/0036)
 - Pinned by: `node/tests/test_cli_drafts.py`, `node/tests/test_e2e_passkey.py` (the CLI and the page show the same short id)
 
 ## Risk

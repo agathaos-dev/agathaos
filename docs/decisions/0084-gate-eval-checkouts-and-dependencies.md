@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Gates in the node: gate eval, reverify, rule
   define, gate configure"
   (`sha256:f672f0eb64914e79a3f870ece0d27fcb7973f5144783249bda47d56b7f9ad424`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
@@ -75,7 +75,7 @@ commit, or has untracked files.
   without the node guessing. Spec question 0021, item 3, is still open.
 - **A persistent index cache keyed by commit.** The environment also changes
   the index, so a cached index could hide a difference that a re-run would
-  show. The Action (T7) caches by commit and lock hash with `actions/cache`.
+  show. The Action (task 7) caches by commit and lock hash with `actions/cache`.
 
 ## Consequences
 

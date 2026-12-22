@@ -2,12 +2,12 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:c9e86ec0…` on task "T9 Change-management
+- Source: Agatha session `sha256:c9e86ec0…` on task "Change-management
   report" (`sha256:4eb4991a…`), phase 6 acceptance criterion 3. The task's brief
   approved event format changes for the missing data within its scope. Spec
   change: SPEC section 6, "Review evidence", "Merge time" and "Merge files",
   with eight structural vectors. Readings: spec question 0045, answered by
-  Luis with Agatha decision `sha256:4e9e6a6e…`, alternative 1: a merge's files
+  the maintainer with Agatha decision `sha256:4e9e6a6e…`, alternative 1: a merge's files
   are recorded in the log at ingestion.
 
 ## Context

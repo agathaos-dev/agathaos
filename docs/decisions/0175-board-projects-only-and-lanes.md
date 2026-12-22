@@ -5,7 +5,7 @@
 - Source: Agatha task "Fix: Board lists the organization as a project, the
   project selector is misplaced and shows ids, grouping breaks the card layout"
   (`sha256:4a64edd4…`). Bug fixes allowed under the UX v1 freeze (record 0172),
-  after P15.25 (record 0174).
+  after phase 15 task 25 (record 0174).
 
 ## Context
 

@@ -4,7 +4,7 @@
 - Superseded in part: its email sign-in links, by 0179 (sign-in by passkey only,
   decision `a1be013a…`).
 - Date: 2026-10-30
-- Source: Agatha task "P15.13 Invite by email, passkey on first signature, one
+- Source: Agatha task "Invite by email, passkey on first signature, one
   admin approval; email sign-in link" (`sha256:5ba4f115…`), session
   `sha256:14db3bfd…`. Implements decisions `9fbbca7d…` (alternative 1: the admin
   invites by email, the person creates their passkey when they first sign, one
@@ -65,8 +65,8 @@ from a device that already held a passkey for that exact host.
   any address. `POST /api/login/email/redeem {code}` opens an account session in
   every team of that address. No authority to decide.
 - **Mail behind an interface.** `invites.Mailer` with one method, `send(Message)`.
-  No provider is configured: per the C4 rule, the provider, its account, domain
-  records and secret are created only once Luis confirms them. Until then
+  No provider is configured: per the deployment rule, the provider, its account, domain
+  records and secret are created only once the maintainer confirms them. Until then
   `OutboxMailer` writes each message to `outbox/` beside config.toml (mode
   0600). The messages are pinned by a recorded fixture
   (`node/tests/fixtures/email/messages.json`).

@@ -64,7 +64,7 @@ acceptance criterion 2). Observed on 2026-10-24 with the pinned indexers
 projects are the directories with a tracked `tsconfig.json` (outside
 `node_modules`), passed to scip-typescript as `./dir`. TypeScript files with no
 `tsconfig.json` are reported in a note and not indexed (the tree-sitter
-fallback is T3). scip-python runs with an absolute `--cwd`,
+fallback is task 3). scip-python runs with an absolute `--cwd`,
 `--project-name . --project-version .` (SCIP's empty package placeholders, the
 same in every commit) and `--environment` (decision 0075).
 
@@ -79,7 +79,7 @@ same in every commit) and `--environment` (decision 0075).
   languages become `Python`.
 - Ranges are read from the typed fields or the deprecated `range`, and written
   typed only (the deprecated fields are cleared). `normalize::range` is the
-  reader for T3.
+  reader for task 3.
 - Occurrences sorted by range, then symbol, then their encoded bytes;
   document symbols and external symbols by symbol then bytes; relationships
   and diagnostics likewise. Exact duplicates are removed.
@@ -98,7 +98,7 @@ same in every commit) and `--environment` (decision 0075).
   would give different bytes for the same code once an indexer moves to typed
   ranges.
 - **Keep one index per language**: two files and two hashes per commit, and
-  T3 would merge them anyway.
+  task 3 would merge them anyway.
 - **Golden files with `scip print --json`**: needs the Go CLI in CI. The tests
   print their own summary (positions, roles, symbols) from the crate.
 
@@ -110,7 +110,7 @@ same in every commit) and `--environment` (decision 0075).
   fixtures pin the content; the Python golden was the same with Python 3.12
   and 3.14, but the fixtures import no standard library module (see spec
   question 0021).
-- The caller checks out each commit (T5, T7): base and head need two
+- The caller checks out each commit (task 5, task 7): base and head need two
   checkouts, each clean. `--out` inside a checkout must be ignored, or the
   next run there is refused.
 - Not detected: files marked skip-worktree or assume-unchanged (sparse

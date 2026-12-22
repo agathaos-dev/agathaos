@@ -1,7 +1,7 @@
 # 0043. Briefs in the web: updates of finished tasks, which decisions a task may implement, provenance without a token
 
 - Status: Resolved (see "Resolution")
-- Found in: phase 6 T5b, briefs, rationale and implementation in the web (decision 0121)
+- Found in: phase 6, briefs, rationale and implementation in the web (decision 0121)
 - Pinned by:
   - `core/tests/test_task_view.py::test_devs_and_deciders_of_its_scope_may_update_a_task_and_cancel_it_not_finished`;
   - `node/tests/test_web_briefs.py::test_the_task_view_shows_the_brief_decisions_questions_and_dependencies`;
@@ -55,9 +55,9 @@
 
 ## Resolution
 
-Luis Fuentes answered on 2026-10-26 with Agatha decision
+The maintainer answered on 2026-10-26 with Agatha decision
 `sha256:27239d4f80269bbf41424720ec9c7080e28e2c155f96b057272e9a2a0cba38a3`,
 alternative 0, "Keep the readings implemented" (items 1 a, 2 a and 3 a). The
-readings were built in phase 6 T5b, PR #50 (decision 0121), so nothing changes
+readings were built in phase 6, PR #50 (decision 0121), so nothing changes
 in the code. Spec 02 ("Plaintext") already says what a read without a token
 gets.

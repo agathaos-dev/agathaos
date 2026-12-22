@@ -11,9 +11,9 @@
 
 ## Context
 
-The phase 5 plan leaves the scanner's CLI crate to a decision. Until T2 the
+The phase 5 plan leaves the scanner's CLI crate to a decision. Until task 2 the
 binary only answered `--version`, parsed by hand in `main.rs`. Phase 5 adds
-`index` and `indexers install` now, then `graph`, `eval` (T3) and `sarif` (T4):
+`index` and `indexers install` now, then `graph`, `eval` (task 3) and `sarif` (task 4):
 nested subcommands with two to five `--flag value` options each.
 
 The binary is MIT, built on every PR, and its output must be byte-identical
@@ -34,7 +34,7 @@ It adds 7 crates to the lock: clap, clap_builder, clap_derive, clap_lex,
 anstyle, heck and syn 3 (the scip crate already pulls syn 2 through
 thiserror).
 
-This is implemented provisionally in the T2 pull request, which stays open
+This is implemented provisionally in the task 2 pull request, which stays open
 until the decision is signed. Another alternative changes only `main.rs` and
 `Cargo.toml`: the commands live in the library (`index::run`,
 `install::install`).
@@ -42,7 +42,7 @@ until the decision is signed. Another alternative changes only `main.rs` and
 ## Alternatives considered
 
 - lexopt 0.3.2: no dependencies, but help text, subcommand dispatch and usage
-  errors are written by hand, and grow with T3 and T4.
+  errors are written by hand, and grow with task 3 and task 4.
 - Parsing `std::env::args` by hand: the same work as lexopt without its
   handling of `--flag=value` and of non-UTF-8 arguments.
 

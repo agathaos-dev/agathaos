@@ -4,8 +4,8 @@
 - Date: 2026-10-25
 - Source: Agatha decision
   `sha256:51739b28c142df7262d0b5520b9ae59bfd8cc69fb0e7b552bdcba6fd23d3e7e5`,
-  alternative 0, signed by Luis Fuentes (spec question 0024, items 1, 2 and 5);
-  his answers of 2026-10-24 to spec questions 0019 (items 4 and 5), 0022
+  alternative 0, signed by the maintainer (spec question 0024, items 1, 2 and 5);
+  the answers of 2026-10-24 to spec questions 0019 (items 4 and 5), 0022
   (items 1 and 3), 0024 (item 3) and 0026 (item 2); Agatha session on task
   "Spec answers 2: gate evaluations and disputes"
   (`sha256:af7f8f7c6f2072d16478731e2fcfa1d4d47c624b450776b28701037a6cf2f6ef`)

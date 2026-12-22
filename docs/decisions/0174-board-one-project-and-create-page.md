@@ -2,8 +2,8 @@
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.25 Board shows one project at a time with a project
-  selector; Create moves to the sidebar" (`sha256:ab2fd5e9…`). Luis made it the
+- Source: Agatha task "Board shows one project at a time with a project
+  selector; Create moves to the sidebar" (`sha256:ab2fd5e9…`). The maintainer made it the
   one explicit exception to the UX v1 freeze (record 0172).
 
 ## Context
@@ -37,7 +37,7 @@ creation forms there.
   the kind, as radio buttons each with one line: an initiative is the why (a
   goal with a brief that groups tasks and scopes roles and decisions), a task
   the what (the unit a person or an agent takes, with sessions, PRs, evidence
-  and a place in a queue). Then the W1 form (`create.tsx`, record 0133),
+  and a place in a queue). Then the web form (`create.tsx`, record 0133),
   unfolded (`bare`): for a task, the initiative it goes into. A kind the person
   may not create is disabled; with neither, the page says so. A task's draft
   goes back to the Board, an initiative's to Initiatives. The forms and their

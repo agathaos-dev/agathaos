@@ -4,7 +4,7 @@
 - Date: 2026-11-02
 - Source: Agatha task "Eight themes with personality: Cool design by ourselves
   (default), Corporate bored, Hacker3000, Melancholic poetic sunset and four
-  more" (`sha256:c1a6ae49…`), session `sha256:296354e2…`. Luis asked for it on
+  more" (`sha256:c1a6ae49…`), session `sha256:296354e2…`. The maintainer asked for it on
   2026-11-02 as an explicit exception to the UX v1 freeze (record 0172) and
   approved the table of eight themes in its brief. Replaces the theme list of
   record 0168; the rest of 0168 (one block per theme, previews scoped by
@@ -12,7 +12,7 @@
 
 ## Context
 
-The eight themes of P15.20 (record 0168) changed only colors. The brief gives
+The eight themes of phase 15 task 20 (record 0168) changed only colors. The brief gives
 each theme a name, a palette to start from, a font and a shape, and asks for
 fonts bundled with the app, contrast checks on every theme, AAA text for the
 contrast theme, and preview cards in Settings → Appearance.
@@ -21,7 +21,7 @@ contrast theme, and preview cards in Settings → Appearance.
 
 - **Ids and migration.** `ours`, `corporate`, `hacker3000`, `sunset`, `abyss`,
   `grass`, `synthwave`, `contrast` (`web/src/theme.ts`). A choice stored under
-  a P15.20 id becomes its new look the first time it is read, and is stored
+  a phase 15 task 20 id becomes its new look the first time it is read, and is stored
   again: `light` → `ours-light`, `dark` → `ours-dark`, `mustard` → `synthwave`,
   `terminal` → `hacker3000`, `ocean` → `abyss`, `forest` → `grass`; `sunset` and
   `contrast` keep their ids (with their new looks).
@@ -64,7 +64,7 @@ contrast theme, and preview cards in Settings → Appearance.
   55°, checked), but each theme's own, not the brand's `#E3B23C`, with its own
   dark label. The preview card's dot is its theme's accent. Ours keeps the
   brandbook's white isotipo, white "Agatha" and mostaza "OS". Requested by the
-  orchestrator after reviewing the screenshots.
+  coordinator after reviewing the screenshots.
 - **Contrast.** `tokens.test.ts` runs every text pair at 4.5:1 and every
   boundary at 3:1 on all nine looks, the primary label against
   `--primary-fill`; No-excuses contrast's text pairs at 7:1 (AAA). No pair
@@ -117,7 +117,7 @@ contrast theme, and preview cards in Settings → Appearance.
     starting palettes, and that no theme other than ours resolves a brand color
     in its primary button, Create, its logo or any other token.
   - `SettingsPage.test.tsx`: the ten cards render with preview, name and tagline
-    in en, es and pt-BR, and a stored P15.20 id shows its migrated card checked.
+    in en, es and pt-BR, and a stored phase 15 task 20 id shows its migrated card checked.
   - `a11y/`: axe-core and the keyboard walk run on every look; Appearance draws
     each card in its own fonts and shapes; after every look is drawn, every font
     file the page fetched came from its own origin and the five theme families

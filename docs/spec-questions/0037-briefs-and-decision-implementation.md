@@ -1,10 +1,10 @@
 # 0037. Briefs and a decision's implementation
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:1cc5e7f68ddc7e156ebd3e75f53d87405df57671186cb1f6080e1a24daee4fff`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T3, task briefs and decision links (decision 0107)
+- Found in: phase 6, task briefs and decision links (decision 0107)
 - Pinned by: `core/tests/test_task_links.py::test_implementation_follows_the_tasks_that_are_not_cancelled`,
   `core/tests/test_task_links.py::test_a_blocked_task_without_sessions_has_not_started`,
   `core/tests/test_task_links.py::test_brief_is_the_latest_content_of_the_task`,

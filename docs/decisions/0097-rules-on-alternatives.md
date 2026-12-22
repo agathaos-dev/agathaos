@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: spec question 0026, item 1, answered by Luis Fuentes on 2026-10-24
+- Source: spec question 0026, item 1, answered by the maintainer on 2026-10-24
   (option B); Agatha session on task "Spec answers 1: rules and gate
   configuration (SQ 0018, 0025, 0026.1)"
   (`sha256:0e4b0f3dce293910c5500c1b1424fb7d49f34bb286e7e89ceafb787534d8fc38`)
@@ -11,7 +11,7 @@
 
 A `decision.proposed` could carry one rule, `data.rule`, in force whatever
 alternative was signed: a decision "enforce it / do not enforce it" signed
-with "do not enforce it" enforced the rule. Luis chose option B: each
+with "do not enforce it" enforced the rule. The maintainer chose option B: each
 alternative may carry a rule, and the signed alternative's rule is the one in
 force. The existing form stays valid and means "the same rule whatever the
 choice": agathaOS's three signed rule decisions keep their signatures and their

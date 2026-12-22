@@ -1,16 +1,16 @@
-# 0157. Brand palette for both themes, wider Board columns, collapsible cards (P15.10)
+# 0157. Brand palette for both themes, wider Board columns, collapsible cards (phase 15 task 10)
 
 - Status: Accepted
 - Date: 2026-10-30
-- Source: Agatha task "P15.10 Brand palette for light and dark (replaces
+- Source: Agatha task "Brand palette for light and dark (replaces
   Solarized), wider board columns, collapsible cards" (`sha256:12b11f78…`),
   session `sha256:2121fea1…`. Supersedes the themes part of 0156.
 
 ## Context
 
-Luis approved on 2026-10-30 a palette taken only from the brandbook: light
+The maintainer approved on 2026-10-30 a palette taken only from the brandbook: light
 "papel" and dark "berenjena de noche", replacing the Solarized-like themes of
-P15.9. He also asked for wider Board columns and cards that collapse.
+phase 15 task 9. The same review asked for wider Board columns and cards that collapse.
 
 ## Decision
 

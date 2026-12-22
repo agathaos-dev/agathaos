@@ -2,10 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha task "C2 Multi-person node mode and passkey login"
-  (`sha256:90f0d2ad…`), session `sha256:af2d2798…`. Builds on the signed C0
-  decisions: C0.1 (the server is one more node), C0.3 (a service person) and
-  C0.4 (origins added with `team.origin_added`, decision 0137).
+- Source: Agatha task "Multi-person node mode and passkey login"
+  (`sha256:90f0d2ad…`), session `sha256:af2d2798…`. Builds on the signed hosting
+  decisions: the source-of-truth decision (the server is one more node), the server-identity decision (a service person) and
+  the WebAuthn-origins decision (origins added with `team.origin_added`, decision 0137).
 
 ## Context
 
@@ -13,7 +13,7 @@
   all used the config's `teams.<team>.person`. A web session came from a
   one-use code the CLI prints, which a person on a server has no terminal for.
 - **The brief asks for** a config flag for hosted mode, per-person drafts,
-  inbox and signing, per-person credential maps reusing B1's learning from
+  inbox and signing, per-person credential maps reusing the learning from
   the log (#55), a passkey login with a secure cookie, and unchanged local
   nodes.
 
@@ -72,4 +72,4 @@
   `agatha serve` signs everybody out.
 - Persons who hold a reader role only in an initiative scope see no
   plaintext on a hosted node yet. Per-scope checks need a viewer in `Content`.
-- Binding beyond loopback, the Docker image and Caddy are C3's.
+- Binding beyond loopback, the Docker image and Caddy belong to the server package.

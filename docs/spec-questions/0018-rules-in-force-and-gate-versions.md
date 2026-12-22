@@ -30,7 +30,7 @@ left open.
    (`superseded_by`, recursively), unless the replacement carries no rule.
 4. **Reconfiguring or retiring a gate.** Each `gate.configured` creates a new
    gate; nothing replaces or retires one, and every `close` gate must pass for
-   a task to be done. `agatha gate configure` (T5) needs a way to change a
+   a task to be done. `agatha gate configure` (task 5) needs a way to change a
    gate's rules. Proposal: optional `gate.configured.replaces` (a gate id in
    the causal history, `admin`), the replaced gate no longer counting.
 5. **A rule's content.** Only `decision.proposed.rule` being an object is
@@ -53,7 +53,7 @@ left open.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-24, in PR #41, "Spec answers 1: rules and
+Resolved by the maintainer on 2026-10-24, in PR #41, "Spec answers 1: rules and
 gate configuration":
 
 1. **A conflicted decision's rule.** In force while the decision is

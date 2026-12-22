@@ -4,7 +4,7 @@
 - Date: 2026-11-04
 - Source: Agatha task "Shortcut connector in the web: pick stories in Settings >
   Integrations, import them once, follow their edits (as ClickUp)"
-  (`sha256:10c7145c…`), session `sha256:d310e5c1…`. Luis asked on 2026-11-04 that
+  (`sha256:10c7145c…`), session `sha256:d310e5c1…`. The maintainer asked on 2026-11-04 that
   Shortcut work as ClickUp does (record 0188). Agatha decision `sha256:d92ed024…`
   (proposed, not signed at merge time) asks whether the epic mapping stays; this
   record builds its recommended alternative, keep both, which removes nothing. No

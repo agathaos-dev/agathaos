@@ -4,8 +4,8 @@
 - Date: 2026-11-14
 - Source: Agatha task "Decision graph (1/4): decisions as nodes, their links and
   points in the merge timeline, computed in core and served by the node"
-  (`sha256:b638ef94…`). On 2026-11-14 Luis asked for a view of a project's
-  progress where decisions are nodes, from which he can return to a decision by
+  (`sha256:b638ef94…`). On 2026-11-14 the maintainer asked for a view of a project's
+  progress where decisions are nodes, from which a person can return to a decision by
   reverting the commits after it. Task 2 draws the map in the web; tasks 3 and 4
   add the return itself (Agatha decisions `sha256:2b48a131…`, `sha256:1b7ac920…`
   and `sha256:fc58f2d8…`). This record is the read model only: it changes nothing

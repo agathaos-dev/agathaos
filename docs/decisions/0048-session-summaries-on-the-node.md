@@ -4,8 +4,8 @@
 - Date: 2026-10-22
 - Source: implementation of decision 0047 ("Session summaries" session, Agatha
   task `sha256:559af4f9c5e69046b5b3edacd2b2ee0b8e3826dca4dcc6307ba73784a1805b45`).
-  Design reviewed by Luis in `docs/spec-questions/0008-separable-content-keys.md`
-  before he signed 0047. Questions 1 and 2 of that file are still open.
+  Design reviewed by the maintainer in `docs/spec-questions/0008-separable-content-keys.md`
+  before 0047 was signed. Questions 1 and 2 of that file are still open.
 
 ## Context
 

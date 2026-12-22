@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha task "R2 A repository's dependency summary (agatha baseline
+- Source: Agatha task "A repository's dependency summary (agatha baseline
   graph, agatha_repo_summary)" (`sha256:6fa9f25e…`), session `sha256:46a40216…`.
 
 ## Context
@@ -51,7 +51,7 @@
 - **Run the scanner from the MCP tool.** Too slow for a tool call, and it
   writes worktrees in the agent's repository.
 - **Put the summary in the log as an event.** That would be a format change
-  (spec, catalog, vectors). R3 turns the summary into proposed rules, which
+  (spec, catalog, vectors). `agatha baseline` turns the summary into proposed rules, which
   are decisions already.
 
 ## Consequences
@@ -60,7 +60,7 @@
   `node` → `integrations`. It does not show `web` → `node`: the web reaches
   the node over HTTP, not through code references, so `web` is independent.
   The signed layers rule `[web/**, node/**, core/**]` has no back edge.
-  Recorded in `docs/dogfood/baseline-graph.md`.
+  Recorded in an internal document.
 - **Two file cycles in agathaOS** show up: one in core, one of eight node modules.
 - **Rust is not indexed** (decision 0076), so `scanner/` shows only its
   fixture repositories.

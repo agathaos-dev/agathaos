@@ -57,7 +57,7 @@ signs what the dialog showed.
 - Drafting when the dialog opens, to show the drafts' short ids: every change
   of initiative would redraft, and an abandoned tab leaves drafts behind.
 - A `may_return` field on the plan, computed by the node: one more field on a
-  route the orchestration asked not to change; the members view and the Board
+  route the task asked not to change; the members view and the Board
   already carry what core says.
 - Showing the button to everyone and letting the node answer 403: the brief
   asks for the action to show only to those who may sign it.

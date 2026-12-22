@@ -5,7 +5,7 @@
 - Source: Agatha session `sha256:bf587a40…` on task "Web: rules in force, gate
   configuration, violations and disputes"
   (`sha256:416e08d421be25d71ca35a2a090cf85938b56d497e86ac0548d36b0643eb96cf`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR.
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR.
   It extends decisions 0058, 0060 and 0062 (core reads, node views, the web
   computes nothing) and changes no event format, State document or projection,
   so no Agatha decision was proposed.
@@ -13,10 +13,10 @@
 ## Context
 
 Spec 06 says the Decision view shows "rule and its gate results" and the Task
-view "gate results". Phase 5 T1 made a decision's rule a rule version (the
+view "gate results". Phase 5 made a decision's rule a rule version (the
 proposal's id) in force while the decision is signed, and a gate dispute a
 `gate_disputed` conflict that a later evaluation by one of the gate's
-`evaluators` resolves (decisions 0069 and 0072). T3 gave structural violations
+`evaluators` resolves (decisions 0069 and 0072). Task 3 gave structural violations
 their form: `{rule, kind, reason: "reference", from, to, references, anchors}`,
 with a `file` anchor carrying `line` (decision 0080).
 

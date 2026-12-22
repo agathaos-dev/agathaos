@@ -1,6 +1,6 @@
 # 0013. Conflicts in the inbox: what resolves them, who sees them, how many items
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:24a343ab5336b2d53a49bd4d694614ce7a40cd4847d132cff5c2395c5fde7055`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).
@@ -90,7 +90,7 @@ resolves it left these points open.
 
 ## Items 4 and 8 resolved for gate disputes (phase 5, decision 0072)
 
-Resolved by Luis Fuentes on 2026-10-24, in the phase 5 plan:
+Resolved by the maintainer on 2026-10-24, in the phase 5 plan:
 
 - **Item 4, gate disputes.** A dispute is resolved by a later evaluation of the
   same gate and target by a trusted evaluator (one of the gate's
@@ -103,7 +103,7 @@ Resolved by Luis Fuentes on 2026-10-24, in the phase 5 plan:
 - **Item 8.** The node or CI that finds an open dispute that no signal names
   raises `signal.raised` with `evaluations` (the disputed evaluations) to the
   team's deciders; `agatha_core.rules.unsignaled_disputes` lists the disputes
-  that need one. The node does it in phase 5 task T5.
+  that need one. The node does it in phase 5 task 5.
 
 SPEC sections 8 and 9, appendix A ("Conflicts") and the vector
 `dispute_resolved_by_trusted_evaluation` changed in the same PR. Edge readings:

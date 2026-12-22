@@ -5,7 +5,7 @@
 - Source: Agatha session `sha256:8801bd57…` on task "A second passkey and
   other people from the web"
   (`sha256:b9de8b22d4583dd89f7cc05a0a33bdba230aeb1395c7fd83d9eb16d21944db41`),
-  from the brief of the orchestrating session; for review in its PR. It
+  from the brief of the coordinating session; for review in its PR. It
   extends decisions 0036 (drafts, credential map, one-use codes) and 0058/0060
   (core reads, node views, drafts signed on the Sign page), and changes no
   event format, State document or projection, so no Agatha decision was
@@ -13,7 +13,7 @@
 
 ## Context
 
-The team has one person with one passkey (`docs/dogfood/risks.md`, R2): if it
+The team has one person with one passkey (an accepted risk): if it
 is lost, nobody signs person events again, so no roles, keys or decisions. The
 node could register a second passkey (`/api/t/{team}/webauthn/register/*`),
 but no page offered it. Phase 4 also needs other people from the web: adding a
@@ -26,7 +26,7 @@ roles); `key.registered` of a presence key is signed by its person (catalog
 role `owner`) or a team admin; `key.revoked` likewise. A person's first passkey
 cannot sign its own registration (the signing key must already be registered),
 so an admin signs it. Every person event is signed with a passkey through a
-draft and the Sign page (CLAUDE.md, invariant 4); agents reach no `role.*` or
+draft and the Sign page (docs/ARCHITECTURE.md, invariant 4); agents reach no `role.*` or
 `key.*` (invariant 5).
 
 WebAuthn: W3C Web Authentication Level 3 (Recommendation, 2026-08-25) says a
@@ -113,15 +113,15 @@ authenticators through Playwright 1.64.0 (pinned), one per browser context.
   the State, so they belong in core (invariant 1), next to the readers'
   other reads.
 - **A node serving several persons** (drafts and sessions per person): a
-  larger change of the node model (`TeamConfig.person`), not needed for R2;
+  larger change of the node model (`TeamConfig.person`), not needed for this risk;
   left as a limit.
 - **A recovery mechanism when every admin passkey is lost**: a spec change
   (`docs/spec-questions/0016-recovery-when-no-admin-can-sign.md`).
 
 ## Consequences
 
-- Risk R2 has its mitigation from the web; the backup passkey itself is
-  Luis's step (`docs/dogfood/setup.md`, "Backup passkey"). What a team does if
+- This risk has its mitigation from the web; the backup passkey itself is
+  the maintainer's step. What a team does if
   every admin passkey is lost is spec question 0016.
 - The drafts route now serves the inbox, the Decision and Task views and
   Settings; its refusals for other person types are unchanged.
@@ -129,8 +129,7 @@ authenticators through Playwright 1.64.0 (pinned), one per browser context.
   registration and leave a `key.registered` draft of a key it controls;
   attestation `none` proves nothing about the authenticator. Only the person
   signing stops it, so the Sign page now says to sign a passkey registration
-  only right after the passkey was created for that person (spec question 0006,
-  risk R1).
+  only right after the passkey was created for that person (spec question 0006).
 - Limits today (both addressed since: a first passkey on the person's own
   node by decision 0129, passkeys learned from the log by decision 0130):
 
@@ -141,7 +140,7 @@ authenticators through Playwright 1.64.0 (pinned), one per browser context.
     map. A passkey created at `localhost` is scoped to RP ID `localhost`, so a
     security key or a synced passkey would work at another computer's
     `localhost` too, but that node does not know the credential id yet: the
-    second-computer work (phase 4, risk R2's related limit) must let a node learn
+    second-computer work (phase 4) must let a node learn
     it (for example a discoverable-credential assertion matched against the
     registered keys of the draft's person).
   - **Phones over hybrid** (QR code) for RP ID `localhost` were not tested; a

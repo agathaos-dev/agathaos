@@ -1,7 +1,7 @@
 # 0022. Structural rule evaluation: the base as an input, overlapping patterns, violations already there
 
 - Status: Resolved
-- Found in: phase 5 T3, `agatha-scan graph` and `agatha-scan eval`
+- Found in: phase 5, `agatha-scan graph` and `agatha-scan eval`
   (decisions 0077 to 0080)
 - Pinned by:
   - `scanner/src/eval.rs` tests
@@ -43,7 +43,7 @@ gives the rule semantics on references.
    Implemented: `--base` is optional, and without it every violation at head
    counts. Proposal: PR gates (`merge`) compare with the PR's base; `close`
    and `deploy` evaluate without a base, so the code they ship holds every
-   rule. To be settled with T5.
+   rule. To be settled with task 5.
 4. **The scanner's violation form.** Item 5 of question 0019 proposes that
    every violation names `rule`. The scanner's also carry `kind`, `reason:
    "reference"` (or `invalid_rule`), `from`, `to`, `references`,
@@ -83,7 +83,7 @@ gives the rule semantics on references.
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-24. Applied in PR #42, "Spec answers 2:
+Answered by the maintainer on 2026-10-24. Applied in PR #42, "Spec answers 2:
 gate evaluations and disputes" (decisions 0100 and 0102):
 
 1. **The base.** Optional `base` in `gate.evaluated`, part of the dispute
@@ -100,7 +100,7 @@ gate evaluations and disputes" (decisions 0100 and 0102):
    indexing (as 0021, item 3).
 7. **`symbol:` on fallback files.** As decision 0078; documented in spec 05.
 
-Items 4 (`line`) and 5 answered by Luis Fuentes on 2026-10-24 and applied in PR
+Items 4 (`line`) and 5 answered by the maintainer on 2026-10-24 and applied in PR
 #43, "Spec answers 3: evidence rules and SARIF" (decision 0104):
 
 4. **`line`.** `file` and `symbol` anchors may carry `line`, an integer ≥ 1

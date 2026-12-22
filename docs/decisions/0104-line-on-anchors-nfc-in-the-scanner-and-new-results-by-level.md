@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: Luis Fuentes's answers of 2026-10-24 to spec questions 0019 (item 6),
+- Source: the maintainer's answers of 2026-10-24 to spec questions 0019 (item 6),
   0022 (items 4 and 5) and 0023 (item 4); Agatha session on task "Spec answers
   3: evidence rules and SARIF"
   (`sha256:f72fdfc12c964f421fa40176b1b678f9b33c0a1cf90dd82a9ea681924811d746`)

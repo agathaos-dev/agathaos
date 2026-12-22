@@ -4,18 +4,18 @@
 - Date: 2026-11-02
 - Source: Agatha task "Sign-in in the current design; invitations and new-device
   links copied by the admin, no email form at sign-in" (`sha256:6d17567b…`), a
-  change Luis asked for under the UX v1 freeze (record 0172). Implements decision
+  change the maintainer asked for under the UX v1 freeze (record 0172). Implements decision
   `a1be013a…`, signed with alternative 0. Supersedes the email sign-in part of
   record 0161 (decision `a54730ab…`, alternative 1); the rest of 0161 stands.
 
 ## Context
 
 The sign-in page offered "Email me a sign-in link", but no email provider is
-configured on any server (0161, C4 rule): the mail went to `outbox/`, where only
+configured on any server (0161, deployment rule): the mail went to `outbox/`, where only
 the operator could read it, and on Render that disk is not persistent. An admin
 read the invitation link from the outbox and sent it by hand. The sign-in page
 also kept the old full-width top bar and theme switch (`Shell`), while every page
-inside the app uses the sidebar (P15.17, P15.25) and the theme lives in
+inside the app uses the sidebar (phase 15 task 17, phase 15 task 25) and the theme lives in
 Settings, Appearance.
 
 ## Decision
@@ -47,7 +47,7 @@ Settings, Appearance.
   `GET /api/t/{team}/email-invitations` answers `email: false`, so Settings asks
   for no address. With a provider, Invite a person takes an optional address and
   mails the link, and New link mails the fresh one to the invitation's address.
-- **Settings, Invitations has three parts** (asked by Luis while this PR was
+- **Settings, Invitations has three parts** (asked by the maintainer while this PR was
   in review): Invite a person with Copy link, the invitations with New link,
   and Sign-in link for a new device. Its member list holds every member with a
   role, so it also serves an existing member with no passkey yet: they sign in
@@ -76,7 +76,7 @@ Settings, Appearance.
   promised mail that never arrived.
 - **Keep the invitation code in clear to copy it again later**: a stored code is
   a credential; a digest and New link keep the server's database free of them.
-- **Keeping "Add a person" in the web for local nodes**: Luis asked for one
+- **Keeping "Add a person" in the web for local nodes**: the maintainer asked for one
   Invitations page; the terminal path is the documented one for a developer
   with a node of their own, and the page shows its commands.
 - **A new token kind or table for the new-device link**: the brief asks to reuse

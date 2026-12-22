@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha task "W1 New task and New initiative forms in the web"
+- Source: Agatha task "New task and New initiative forms in the web"
   (`sha256:407d0143…`), session `sha256:9cc2da55…`.
 
 ## Context
@@ -81,7 +81,7 @@
   initiatives only. A task drafted on an initiative draft would be discarded
   with it.
 - **Compute "who may create" in the node or the web.** That is a reading of
-  roles, which belongs in core (CLAUDE.md, invariant 1), like `task_actions`
+  roles, which belongs in core (docs/ARCHITECTURE.md, invariant 1), like `task_actions`
   and `initiative_actions`.
 
 ## Consequences

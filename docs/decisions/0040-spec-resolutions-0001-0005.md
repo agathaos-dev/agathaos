@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-22
-- Source: Luis Fuentes resolved spec questions 0001 to 0005 on 2026-10-22 and
+- Source: the maintainer resolved spec questions 0001 to 0005 on 2026-10-22 and
   approved the spec change; written by the Agatha session on task "Spec: adopt
   the resolutions of questions 0001-0005", for review in its PR
 
@@ -12,9 +12,9 @@ Spec questions 0001 to 0005 recorded readings that core and node implemented
 while `spec/SPEC.md` was silent or ambiguous: byte encodings, the WebAuthn RP ID,
 which history the structural check sees, the projection's authority rules, and
 ingestion gaps (closed PRs, squash commits with several trailers, CI evidence
-without a task). Luis resolved them: adopt 0001, 0003 and 0005 as proposed;
+without a task). The maintainer resolved them: adopt 0001, 0003 and 0005 as proposed;
 0002 with the exact host as RP ID and no `webauthn_rp_id` field; 0004 with
-`system` removed from `task.created` and the rest adopted. CLAUDE.md invariant 6
+`system` removed from `task.created` and the rest adopted. docs/ARCHITECTURE.md, invariant 6
 requires SPEC.md, the catalog and the vectors to change together.
 
 ## Decision

@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:631072ad…` on task "T5b Web: brief, rationale
+- Source: Agatha session `sha256:631072ad…` on task "Web: brief, rationale
   and implementation in the Task and Decision views"
   (`sha256:6da08b6d8c5d05afab5bdf340d6258e0bcdfa5f726070baac4404714d4fb393b`);
   for review in its PR. It adds no dependency to `web/`.

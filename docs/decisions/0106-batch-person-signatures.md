@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: Luis Fuentes's choice of batch signatures in the phase 6 plan, which
-  approved this change of the event format (CLAUDE.md, invariant 6); Agatha
-  session on task "T1 Batch signatures: spec and core"
+- Source: the maintainer's choice of batch signatures in the phase 6 plan, which
+  approved this change of the event format (docs/ARCHITECTURE.md, invariant 6); Agatha
+  session on task "Batch signatures: spec and core"
   (`sha256:b03e99704ab60c26752eb2904be41772ba4d0517c59c5c565954baa3aad30b9d`)
 
 ## Context
@@ -77,6 +77,6 @@ scheme".
   this core before the team's first batch signature (SPEC section 3,
   "Adoption"; spec question 0034).
 - This change only verifies batches. The node API, the Sign page and the
-  end-to-end test come in T2; nothing signs a batch until then.
+  end-to-end test come in task 2; nothing signs a batch until then.
 - One gesture can now approve up to 32 events, so the page that asks for it
-  must show every event it covers; that is T2's Sign page.
+  must show every event it covers; that is task 2's Sign page.

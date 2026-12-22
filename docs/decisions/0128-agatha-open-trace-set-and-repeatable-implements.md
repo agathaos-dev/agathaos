@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:fcfa9a34…` on task "T10 The future of
-  agathaOS moves into Agatha" (`sha256:b0943a47…`), part 1: CLI gaps the T5b,
-  T7 and T9 rehearsals of phase 6 acceptance criterion 5 found.
+- Source: Agatha session `sha256:fcfa9a34…` on task "The future of
+  agathaOS moves into Agatha" (`sha256:b0943a47…`), part 1: CLI gaps the task 5b,
+  task 7 and task 9 rehearsals of phase 6 acceptance criterion 5 found.
 
 ## Context
 

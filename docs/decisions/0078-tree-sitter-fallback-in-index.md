@@ -5,17 +5,17 @@
 - Source: Agatha session on task "agatha-scan graph and eval: dependency graph
   and structural rules"
   (`sha256:718bb2808265c830e7054a2b695dc056517e63887433215d80c041f1c1d2a6d3`).
-  Decision 0012 settles the fallback; this records how. For review in the T3
+  Decision 0012 settles the fallback; this records how. For review in the task 3
   pull request.
 
 ## Context
 
 Decision 0012 and spec 05: the scanner "falls back to tree-sitter for files
-without" a SCIP indexer. After T2, such files had no document: TypeScript
+without" a SCIP indexer. After task 2, such files had no document: TypeScript
 without a `tsconfig.json` (a note said so), files outside a project's
 `include` (`web/scripts/seed.ts` next to `"include": ["src"]`), and Python in
 hidden directories, which scip-python skips (`.github/scripts/*.py`). On
-agathaOS at the T3 branch, 4 of 162 tracked Python and TypeScript files.
+agathaOS at the task 3 branch, 4 of 162 tracked Python and TypeScript files.
 
 Checked 2026-10-24 on crates.io and by loading each grammar:
 
@@ -93,7 +93,7 @@ extension that no indexer document covers (`scanner/src/fallback.rs`).
   package of the same name.
 - The SCIP indexers are not guarded the same way: whether scip-python or
   scip-typescript follow a tracked symlink to a device was not checked. On
-  untrusted pull requests (T7), `index` could refuse tracked symlinks that
+  untrusted pull requests (task 7), `index` could refuse tracked symlinks that
   leave the checkout.
 - Adding the crates grows the build (C grammars compiled by cc), on every
   machine that builds the scanner.

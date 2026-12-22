@@ -1,10 +1,10 @@
 # 0040. The queue algorithm: readings left open
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:b3fc4081b5aa8dd491b95eefad914d07b2a300b1b8f76447a12c8891f77defce`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T6, queue proposals (decision 0116)
+- Found in: phase 6, queue proposals (decision 0116)
 - Pinned by:
   - `spec/vectors/projection/queue_basis.json`, `queue_confirmations.json`;
   - `core/tests/test_queues.py`;

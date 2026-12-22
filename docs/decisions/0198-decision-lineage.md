@@ -11,7 +11,7 @@
 
 ## Context
 
-Luis reviewed the Decisions map of record 0195 on tm_example (2026-11-15).
+The maintainer reviewed the Decisions map of record 0195 on tm_example (2026-11-15).
 Its lanes are initiatives, reached through implementing tasks, and 78 of 96
 decisions have no task, so they share one "Team (no task)" lane. Its only
 decision-to-decision edges are 7 `supersedes` and 21 `shares_task`, and nothing
@@ -68,7 +68,7 @@ The brief counted every non-common file toward the area. Measured on
 tm_example, that put 59 of 96 decisions in `docs`: most decisions anchor the
 spec in `docs/specs/` beside the code it describes, and the acceptance asked
 that no area hold more than half. Counting Markdown only when nothing else
-places the decision gives the areas below. The orchestrating session made this
+places the decision gives the areas below. The coordinating session made this
 refinement when it measured the rule; it changes only `area`, not lineage.
 
 ## On tm_example (2026-11-15, 3631 events, 97 decisions)

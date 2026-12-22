@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:cc4f935f…` on task "T6 Queues and dependencies"
+- Source: Agatha session `sha256:cc4f935f…` on task "Queues and dependencies"
   (`sha256:3ddeb8a8…`), phase 6 plan; for review in its PR. No event format
   change (`dependency.proposed` with `origin: code` was in the catalog).
   Readings left open: spec question 0041.

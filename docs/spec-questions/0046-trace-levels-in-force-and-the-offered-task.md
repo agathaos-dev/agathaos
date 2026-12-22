@@ -1,9 +1,9 @@
 # 0046. Trace levels in force and the task SessionStart offers: readings left open
 
 - Status: Resolved (see "Resolution")
-- Found in: phase 6 T10, part 1 (decisions 0127 and 0128), from the rehearsals
+- Found in: phase 6, part 1 (decisions 0127 and 0128), from the rehearsals
   of acceptance criterion 5
-- Proposed to Luis in Agatha (2026-10-27): decision
+- Proposed to the maintainer in Agatha (2026-10-27): decision
   `sha256:efbf95a9a84149eb282e0c059d9cd002be69307b65b12ff8e1d48a73680aa835`,
   alternative 0 recommended (the readings implemented), one
   alternative per other option below.
@@ -24,7 +24,7 @@ way.
 
 1. **An explicit level below the one in force.**
    - Implemented: an explicit `trace_level` (MCP), `--trace-level` (CLI) or
-     argument always wins, lower or higher. The T10 brief asked for it.
+     argument always wins, lower or higher. The task 10 brief asked for it.
    - Options:
      - (a) as implemented;
      - (b) the node refuses an agent's level below the one in force (the MCP
@@ -54,7 +54,7 @@ way.
      started on it. The digest shows its state and the last session summary.
    - Options:
      - (a) as implemented;
-     - (b) skip tasks with a started session of the person (the orchestrating
+     - (b) skip tasks with a started session of the person (the coordinating
        session is then offered the next free task);
      - (c) offer the first three tasks of the queue, each with its title and
        state, and the digest of the first only.
@@ -77,10 +77,10 @@ None for the readings implemented. Option 1 (c) needs authority vectors.
 
 ## Resolution
 
-Luis Fuentes answered on 2026-10-27 with Agatha decision
+The maintainer answered on 2026-10-27 with Agatha decision
 `sha256:efbf95a9a84149eb282e0c059d9cd002be69307b65b12ff8e1d48a73680aa835`,
 alternative 0, "Keep the readings implemented" (items 1 a, 2 a, 3 a and 4 a).
-The readings were built in phase 6 T10 part 1, PR #53 (decisions 0127 and
+The readings were built in phase 6 part 1, PR #53 (decisions 0127 and
 0128), so nothing changes in the code. Spec 03 states the level in force. The
 informative sentence proposed above for SPEC section 6 is not in SPEC yet: the
 next change to that section can add it.

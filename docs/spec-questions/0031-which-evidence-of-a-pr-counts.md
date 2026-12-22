@@ -3,7 +3,7 @@
 - Status: Resolved
 - Found in: spec answers 3 (decision 0103), projecting the agathaOS log with
   agathaOS's signed rule `sha256:f67b23b0…` (`requires_evidence ci success`)
-- Proposed to Luis in Agatha (phase 6 T7, 2026-10-26): decision
+- Proposed to the maintainer in Agatha (phase 6, 2026-10-26): decision
   `sha256:e3b1c92574f6541f2c04df0d951cf2834e685e8e36fb1c1d27cee5978078be9b`
 - Pinned by: `spec/vectors/projection/evidence_per_pr_and_workflow.json`,
   `core/tests/test_rules.py::test_on_a_task_the_rule_holds_on_each_of_its_prs_that_count`,
@@ -62,11 +62,11 @@ gate with f67b23b0; these points decide which tasks it lets close.
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-26: Agatha decision
+Answered by the maintainer on 2026-10-26: Agatha decision
 `sha256:e3b1c92574f6541f2c04df0d951cf2834e685e8e36fb1c1d27cee5978078be9b`,
-alternative 0, "Keep the readings implemented" (items 1 a, 2 a and 3 a). He
-signed it with one passkey assertion for a batch, together with 0032 and 0042.
-Applied in phase 6 T7 (decision 0120):
+alternative 0, "Keep the readings implemented" (items 1 a, 2 a and 3 a). It was
+signed with one passkey assertion for a batch, together with 0032 and 0042.
+Applied in phase 6 (decision 0120):
 
 1. The merge commit counts: what landed is checked.
 2. Every commit of the PR counts.

@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Gates in the node: gate eval, reverify, rule
   define, gate configure"
   (`sha256:f672f0eb64914e79a3f870ece0d27fcb7973f5144783249bda47d56b7f9ad424`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 

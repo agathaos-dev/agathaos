@@ -2,22 +2,22 @@
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.20 Eight themes to make the app more fun, chosen in
+- Source: Agatha task "Eight themes to make the app more fun, chosen in
   Settings → Appearance" (`sha256:f4541c33…`), session `sha256:d7ad012e…`.
-  Number 0168: 0167 went to P15.19.
+  Number 0168: 0167 went to phase 15 task 19.
 
 ## Context
 
-The web app had two themes from the brandbook (P15.10), "papel" and "berenjena
-de noche", plus the system's. Luis asked for eight themes that make the app more
+The web app had two themes from the brandbook (phase 15 task 10), "papel" and "berenjena
+de noche", plus the system's. The maintainer asked for eight themes that make the app more
 fun, each passing the contrast checks of `tokens.test.ts`, with mostaza still
 meaning "needs attention" and red still meaning "error".
 
 ## Decision
 
-- Theme ids are English (CLAUDE.md, invariant 7): `light` (Papel), `dark`
+- Theme ids are English (docs/ARCHITECTURE.md, invariant 7): `light` (Papel), `dark`
   (Berenjena de noche), `mustard`, `terminal`, `ocean`, `forest`, `sunset`,
-  `contrast`. The first two keep their ids so a choice stored before P15.20
+  `contrast`. The first two keep their ids so a choice stored before phase 15 task 20
   still applies. The names shown are in i18n (`look.*`).
 - Each theme is one `[data-theme="<id>"]` block in `tokens.css` that sets every
   semantic token; color values of the six new themes are written in their

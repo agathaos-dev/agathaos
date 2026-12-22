@@ -2,8 +2,8 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:cc4f935f…` on task "T6 Queues and dependencies"
-  (`sha256:3ddeb8a8…`), phase 6 plan (Luis Fuentes approved the dismissal event,
+- Source: Agatha session `sha256:cc4f935f…` on task "Queues and dependencies"
+  (`sha256:3ddeb8a8…`), phase 6 plan (the maintainer approved the dismissal event,
   spec question 0007 item 6); for review in its PR.
 
 ## Context
@@ -49,7 +49,7 @@ Spec 06 asks the Board to reorder a queue proposal by drag.
   the web's drafts are. `agatha_my_queue` adds the proposal waiting for the
   person.
 - **Withdrawing** a confirmed dependency is in the CLI and the node's draft API;
-  the Task view's button is left for after T5b (spec question 0041, item 6).
+  the Task view's button is left for after task 5b (spec question 0041, item 6).
 
 ## Alternatives considered
 

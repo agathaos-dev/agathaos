@@ -2,8 +2,8 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:de2df681…` on task "T8 Shortcut connector"
-  (`sha256:764a9d33…`), phase 6 acceptance criterion 2. Luis's phase 6 plan
+- Source: Agatha session `sha256:de2df681…` on task "Shortcut connector"
+  (`sha256:764a9d33…`), phase 6 acceptance criterion 2. The maintainer's phase 6 plan
   decided the mapping: a story enters as a system `task.proposed` with its
   description as the brief, a person accepts it, a changed story gives a system
   `task.updated`, epics map to initiatives in the node's configuration, and
@@ -23,7 +23,7 @@ task with a `tracker` anchor, and update the task it proposed.
   REST client and the label rules: no Agatha code, so other tools can reuse it.
   `agatha_node.shortcut` (AGPL) does the rest, because it reads core's projection,
   seals briefs and signs with the node key. The node depends on the client
-  package; nothing in it computes state (CLAUDE.md, invariant 1).
+  package; nothing in it computes state (docs/ARCHITECTURE.md, invariant 1).
 - **Configuration.** A person maps an epic to an initiative with
   `agatha shortcut map --epic E --initiative I`, kept in the node's
   `config.toml` (`teams.<team>.shortcut_epics`), which never syncs.
@@ -84,7 +84,7 @@ task with a `tracker` anchor, and update the task it proposed.
 - **Comparing with the task's current brief** for updates: a person's brief
   would be overwritten at the next poll after any story edit, including the
   connector's own label write.
-- **Writing the link to the task view** (`external_links`): Luis's plan says
+- **Writing the link to the task view** (`external_links`): the maintainer's plan says
   Agatha writes only a label, and the task view is a loopback URL of each
   person's node. Proposed as Agatha decision `sha256:276437cf…`; only the label is
   written until it is signed.
@@ -95,7 +95,7 @@ task with a `tracker` anchor, and update the task it proposed.
 
 - The fixtures are synthetic, shaped from the documentation
   (`integrations/shortcut/tests/fixtures/README.md`), because no Shortcut test
-  workspace exists yet (Luis, 2026-10-27). `agatha shortcut record` writes a real
+  workspace exists yet (the maintainer, 2026-10-27). `agatha shortcut record` writes a real
   recording in the same format, with the token refused in it, and
   `--probe-labels` settles the `labels` semantics; an Agatha signal tracks it.
 - Every node of a team whose person maps epics and stores a token polls them.

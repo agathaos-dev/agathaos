@@ -2,15 +2,15 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:37fc4210…` on task "T10 The future of
+- Source: Agatha session `sha256:37fc4210…` on task "The future of
   agathaOS moves into Agatha" (`sha256:b0943a47…`): the gaps that the formal
-  run of phase 6 acceptance criterion 5 (task B2, PR #56) exposed. The task's
+  run of phase 6 acceptance criterion 5 (PR #56) exposed. The task's
   instructions asked for the warning, and for the lookup only if it is small
   and clearly correct.
 
 ## Context
 
-The B2 session called `agatha_start_session` from the main checkout (its chat
+The session of that run called `agatha_start_session` from the main checkout (its chat
 opened there, on `main`), then created a worktree and worked in it. Its agent
 file (`.agatha/agents/<Claude Code session id>.json`, decision 0052) stayed in
 the main checkout. In the worktree, the `PostToolUse` hook and the git

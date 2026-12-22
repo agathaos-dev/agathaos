@@ -2,17 +2,17 @@
 
 - Status: Accepted
 - Date: 2026-10-31
-- Source: Agatha task "P15.15 Inbox with less cognitive load: what needs you
+- Source: Agatha task "Inbox with less cognitive load: what needs you
   first, plain language, clear signing" (`sha256:609d5511…`), session
-  `sha256:fb2be455…`. Number 0165, not 0163, because P15.13b and P15.16 ran in
+  `sha256:fb2be455…`. Number 0165, not 0163, because phase 15 task 13b and phase 15 task 16 ran in
   parallel and may take 0163 and 0164.
 
 ## Context
 
-Luis reported four problems with the inbox of P15.4 (groups by kind and an
+The maintainer reported four problems with the inbox of phase 15 task 4 (groups by kind and an
 overview of every item): too many kinds mixed together, cards that show everything, technical
 language, and no way to know what signing does before the passkey prompt. Three
-readers use the same page: a pilot's admin who never saw Agatha, Luis signing
+readers use the same page: a pilot's admin who never saw Agatha, the maintainer signing
 many decisions a day, and a developer who mostly proposes. Display only: which
 items are open, their order and what the person may sign stay core's (spec 06,
 decisions d6d1cea9 and 0116); no API or spec change.

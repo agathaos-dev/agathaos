@@ -10,7 +10,7 @@
 
 The global `label` rule (`web/src/styles.css`) makes every label a column that
 grows to `14rem` (`flex: 1 1 14rem`), which the filter forms rely on. Two labels
-of P15.25 inherited it:
+of phase 15 task 25 inherited it:
 
 - `label.project-picker`, the selector of the Work views' header row, when the
   node holds more than one project: it grew to fill the row, centered its
@@ -19,7 +19,7 @@ of P15.25 inherited it:
   column flex: each label grew to 224 px.
 
 The checks of the time ran the header with one project only (a `<p>`, not a
-label), so neither showed. `/create` answered 404 on a reload on Luis's node:
+label), so neither showed. `/create` answered 404 on a reload on the maintainer's node:
 `create` was in `WEB_PAGES` since #108, but the running `agatha serve` had
 started before the runtime checkout moved to that commit.
 

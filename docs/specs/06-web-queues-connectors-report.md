@@ -256,8 +256,8 @@ questions, dependencies), Pull requests, Timeline, References (evidence, gate
 results, anchors). Each decision is listed once, and empty groups are left out.
 
 As built (record 0171): the Task, Decision, Inbox (details) and
-History views name people and agents ("Task created by Luis.", "claude-code
-for Luis", "the key of n_ci (Luis)") from the team's members view, and say
+History views name people and agents ("Task created by Ana.", "claude-code
+for Ana", "the key of n_ci (Ana)") from the team's members view, and say
 "someone" when the log has no name. Ids, shas, keys, rule codes and reason
 codes are under one fold, "Technical details", closed by default and the same
 for every role; the summary strip no longer shows the id.

@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Rules and gates in core: decision rules, rule
   versions, evidence rules, disputes (spec)"
   (`sha256:ff33fdc0f3977543635811ce67d16f77a86c547b881da681d2625bae9e267950`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
@@ -37,4 +37,4 @@ how a `disputed` result shows.
 - Initiative deciders see violations of their decisions' rules; the waiver
   (superseding the decision) is signed by someone who sees the item.
 - Violations must name their rule version in `rule` for this to work; the
-  scanner (T3) and `agatha_core.rules` both do.
+  scanner (task 3) and `agatha_core.rules` both do.

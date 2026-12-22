@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-21
-- Source: phase 1 worker session (MVP run authorized by Luis Fuentes); listed in the phase 1 report for review
+- Source: phase 1 session (MVP run authorized by the maintainer); listed in the phase 1 report for review
 
 ## Context
 

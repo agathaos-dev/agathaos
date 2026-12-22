@@ -2,12 +2,12 @@
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.18 Board laid out like Shortcut's, and \"Your queue\"
+- Source: Agatha task "Board laid out like Shortcut's, and \"Your queue\"
   shown once" (`sha256:efdfdf58…`), session `sha256:f0f2cb9f…`.
 
 ## Context
 
-After P15.17 Luis found two problems on Work → Board: "Your queue" showed on the
+After phase 15 task 17 the maintainer found two problems on Work → Board: "Your queue" showed on the
 Board and again in Next and queue, and the Board was a page that scrolled as a
 whole, with folding cards, instead of a board like Shortcut's. The brief asks for
 Shortcut's layout and interaction patterns (not its branding): columns side by
@@ -30,7 +30,7 @@ columns only if an existing API lets a person change a task's state.
 - **Compact cards, no folds.** A card is its title, whose link covers the card
   and opens the Task view, then its initiative (when several show), "Blocked by
   N" (the blockers' names on hover), its latest PR number, open decisions,
-  evidence, and the owner's initials. The folds of P15.10 and `cardFolds.ts` are
+  evidence, and the owner's initials. The folds of phase 15 task 10 and `cardFolds.ts` are
   gone: a compact card has nothing left to hide.
 - **The markers come from the node.** `GET /api/t/{team}/board` adds to each
   card `assignee` (the person whose confirmed queue holds the task, else the
@@ -65,7 +65,7 @@ columns only if an existing API lets a person change a task's state.
 
 - The Board API grows three fields per card; older web builds ignore them and
   newer ones treat them as optional.
-- A person who folded cards in P15.10 loses that choice; the key
+- A person who folded cards in phase 15 task 10 loses that choice; the key
   `agatha.board.cards` in the browser's storage is no longer read.
 - The a11y suite checks a board of 36 tasks (columns fill the window, each
   scrolls on its own, swimlane headers stay on top, one column on a phone), and

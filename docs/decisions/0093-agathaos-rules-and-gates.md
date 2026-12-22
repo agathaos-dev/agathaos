@@ -1,7 +1,7 @@
 # 0093. agathaOS's first rules and gates: three decisions, a strict merge gate, the close gate later
 
 - Status: Accepted
-- Signed by Luis Fuentes on 2026-10-24 with his passkey:
+- Signed by the maintainer on 2026-10-24 with a passkey:
   - the rule decisions `sha256:76dc3432…` (`must_not_depend`),
     `sha256:af497851…` (`layers`) and `sha256:f67b23b0…`
     (`requires_evidence`);
@@ -9,10 +9,10 @@
 - Still waiting: the close gate, on Agatha decision
   `sha256:bead1b8f5f5cc31217bcc02ab0ec2c903a4a23957e02e63a7dabad5cf1286fdf`
 - Date: 2026-10-24
-- Source: Agatha session on task "GitHub Action and dogfood rules on agathaOS;
+- Source: Agatha session on task "GitHub Action and rules on agathaOS;
   phase 5 report"
   (`sha256:72c0d987038025f930d70dcb4640feac5dadf2504defae602d6eb7d153a57877`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24
+  phase 5 plan approved by the maintainer on 2026-10-24
 
 ## Context
 
@@ -41,14 +41,14 @@ change that:
 ## Decision
 
 - **Three decisions**, one rule each, proposed by an agent with
-  `agatha_propose_decision(..., rule=...)` (decision 0090). Luis signs them in
-  the inbox. Each has a single alternative: to decline a rule, Luis rejects
+  `agatha_propose_decision(..., rule=...)` (decision 0090). The maintainer signs them in
+  the inbox. Each has a single alternative: to decline a rule, the maintainer rejects
   the decision. Signing another alternative would still put the rule in force
   (spec question 0026, item 1). Each rule's version is its proposal's id. It
   can be superseded on its own, and the Decision view shows its violations.
 - **The merge gate**: strict, with `k_ci` as its only evaluator. It holds the
   `must_not_depend` and `layers` versions. A developer node's evaluation of
-  it is invalid by authority (`untrusted_evaluator`). Luis's node can still
+  it is invalid by authority (`untrusted_evaluator`). The maintainer's node can still
   re-verify an evaluation, and on a strict gate it emits nothing (decision
   0084).
 - **The close gate**: the decision carrying `requires_evidence` is signed now,
@@ -67,21 +67,20 @@ change that:
   `rule.defined` has no Decision view, alternatives or rationale. The plan
   chose rules carried by decisions (decision 0013).
 - **A list of rules per decision.** It changes SPEC section 8 and the catalog,
-  and needs Luis's approval (invariant 6). Three decisions cost three Touch
+  and needs the maintainer's approval (invariant 6). Three decisions cost three Touch
   IDs instead of one.
 - **A non-strict merge gate.** Any node's evaluation would count, and a
   forged one would be disputed only after a trusted re-run (criterion 3). The
   CI is the only evaluator that runs on every pull request, so strict costs
   nothing here.
-- **The close gate now, with a backfill.** Luis's node would evaluate it for
+- **The close gate now, with a backfill.** The maintainer's node would evaluate it for
   every existing task, and again after each merge, by hand. That is the
   second alternative of `bead1b8f…`.
 
 ## Consequences
 
-- Before the demonstration of criterion 5, Luis signs five things (Touch ID
-  each): the CI key, the three decisions and the merge gate. The orchestrating
-  session creates the deploy key and the two secrets after Luis confirms
-  (`docs/dogfood/gates.md`).
+- Before the demonstration of criterion 5, the maintainer signs five things (Touch ID
+  each): the CI key, the three decisions and the merge gate. The coordinating
+  session creates the deploy key and the two secrets after the maintainer confirms.
 - `layers` also forbids `core -> node`, so a `core` import of `node` breaks
   both rules: two violations, one per decision.

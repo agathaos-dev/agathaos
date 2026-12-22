@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.23 Readable fingerprint phrase shown identically by
+- Source: Agatha task "Readable fingerprint phrase shown identically by
   the CLI and the web for drafts, invites and registrations"
-  (`sha256:1dab3596…`), session `sha256:756714cb…`. Luis chose the task on
+  (`sha256:1dab3596…`), session `sha256:756714cb…`. The maintainer chose the task on
   2026-11-01 (UX v1 closing round, part C).
 
 ## Context

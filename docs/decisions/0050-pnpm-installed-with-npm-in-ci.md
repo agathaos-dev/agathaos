@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-22
-- Source: Luis Fuentes, resolution 11 of 2026-10-22; for review in the PR
+- Source: the maintainer, resolution 11 of 2026-10-22; for review in the PR
 
 ## Context
 
@@ -45,7 +45,7 @@ stands: pnpm 12.14.0 in `packageManager`, and actions pinned by commit SHA.
   installs just as well.
 - Install pnpm with npm before `setup-node` and keep `cache: pnpm`: smallest
   diff, but pnpm would be installed under the runner image's preinstalled Node
-  instead of the Node from `web/.nvmrc`, and the order differs from what Luis
+  instead of the Node from `web/.nvmrc`, and the order differs from what the maintainer
   resolved.
 - Do not cache the store: simplest, but every run downloads every package again.
 - corepack: cannot run pnpm 12 (decision 0023).

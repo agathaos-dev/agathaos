@@ -3,7 +3,7 @@
 - Status: Resolved
 - Found in: spec answers 3 (decision 0103), projecting the agathaOS log with
   agathaOS's signed rule `sha256:f67b23b0…` (`requires_evidence ci success`)
-- Proposed to Luis in Agatha (phase 6 T7, 2026-10-26): decision
+- Proposed to the maintainer in Agatha (phase 6, 2026-10-26): decision
   `sha256:e7e7714b529a467d9304f92fd08d95c18a6925fd7350c56a77e1c354488db1a9`
 - Pinned by: `node/tests/test_ingest.py::test_ci_runs_are_emitted_oldest_first`,
   `core/tests/test_rules.py::test_requires_evidence_reads_the_latest_of_each_workflow`
@@ -50,10 +50,10 @@ run's conclusion as its result; the agathaOS log has `success`, `failure` and
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-26: Agatha decision
+Answered by the maintainer on 2026-10-26: Agatha decision
 `sha256:e7e7714b529a467d9304f92fd08d95c18a6925fd7350c56a77e1c354488db1a9`,
-alternative 1 (items 1 a and 2 b). He signed it in one batch with 0031 and
-0042. Applied in phase 6 T7 (decision 0120):
+alternative 1 (items 1 a and 2 b). It was signed in one batch with 0031 and
+0042. Applied in phase 6 (decision 0120):
 
 1. Canonical order decides the latest evidence. New batches are ingested oldest
    first, and evidence already in the log keeps its order.

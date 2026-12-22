@@ -2,10 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:64da3763…` on task "T2 Batch signatures: node
+- Source: Agatha session `sha256:64da3763…` on task "Batch signatures: node
   API, Sign page and e2e"
   (`sha256:f2c491402ba39c8cee920cb022226905324009a24dc28ed554cbba46656560e0`),
-  phase 6 plan (Luis Fuentes's choice of batch signatures, decision 0106); for
+  phase 6 plan (the maintainer's choice of batch signatures, decision 0106); for
   review in its PR. It changes no event format, State document or projection,
   so no Agatha decision was proposed.
 
@@ -91,5 +91,5 @@ covers. Spec question 0034 (item 2) leaves "one team per batch" to the node.
 - SPEC section 3 ("Adoption"): a team signs its first batch only once every
   node that reads its log, and the base checkout of the `agatha-gate` action,
   runs a core that verifies batches (main since decision 0106).
-- The Sign page shows content only when the node attaches it to a draft; T4
+- The Sign page shows content only when the node attaches it to a draft; task 4
   adds content to drafts.

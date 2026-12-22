@@ -1,16 +1,16 @@
-# 0156. Visual polish: navigation bar, Solarized-like themes, one grid (P15.9)
+# 0156. Visual polish: navigation bar, Solarized-like themes, one grid (phase 15 task 9)
 
 - Status: Accepted
 - Date: 2026-10-29
-- Source: Agatha task "P15.9 Visual polish from Luis's review"
+- Source: Agatha task "Visual polish from the maintainer's review"
   (`sha256:428135f8…`), session `sha256:74223d17…`.
 
 ## Context
 
-After trying the phase 15 web app, Luis asked for the brandbook's logo without
+After trying the phase 15 web app, the maintainer asked for the brandbook's logo without
 its tile, a berenjena navigation bar, themes close to Solarized, an icon theme
 switch, one page grid with nothing overlapping, and a wider Board that scrolls
-sideways. The old dark theme (tinta and berenjena) read as red to him.
+sideways. The old dark theme (tinta and berenjena) read as red.
 
 ## Decision
 
@@ -54,7 +54,7 @@ sideways. The old dark theme (tinta and berenjena) read as red to him.
 
 - The gradient as the bar's background: rejected for mostaza's contrast.
 - Pure Solarized greys for text: below AA on base02 panels.
-- A select or a single cycling button for the theme: Luis asked for icons, and
+- A select or a single cycling button for the theme: the maintainer asked for icons, and
   a group of pressed buttons shows the current choice without opening anything.
 - A Playwright test in Python for the overlap check: the a11y Vitest browser
   suite already renders every view with fixtures in CI.
@@ -65,7 +65,7 @@ sideways. The old dark theme (tinta and berenjena) read as red to him.
   `web/a11y/views.ts`, at four widths.
 - A new spacing value must be one of the scale, and a new color pair must be
   added to `tokens.test.ts`.
-- Luis's message names the themes the other way round ("darkmode más parecido a
+- The maintainer's message names the themes the other way round ("darkmode más parecido a
 un solarizado claro y light solarizado oscuro"). This builds dark like Solarized
 Dark and light like Solarized Light, as the task's brief reads it; the PR's
-screenshots let him confirm or flip it.
+screenshots let anyone confirm or flip it.

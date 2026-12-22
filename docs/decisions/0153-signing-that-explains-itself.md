@@ -1,8 +1,8 @@
-# 0153. Signing that explains itself (P15.3)
+# 0153. Signing that explains itself (phase 15 task 3)
 
 - Status: Accepted
 - Date: 2026-10-29
-- Source: Agatha task "P15.3 Signing that explains itself" (`sha256:3bf09c54…`),
+- Source: Agatha task "Signing that explains itself" (`sha256:3bf09c54…`),
   session `sha256:a45f5f26…`.
 
 ## Context

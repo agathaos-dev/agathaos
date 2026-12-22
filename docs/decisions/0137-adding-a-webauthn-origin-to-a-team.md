@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha task "C1 Add a WebAuthn origin to a team (spec and core)"
+- Source: Agatha task "Add a WebAuthn origin to a team (spec and core)"
   (`sha256:48244011…`), session `sha256:f7e4a421…`. Implements the signed
-  decision C0.4 (`sha256:0640d001…`, alternative 1).
+  WebAuthn-origins decision (`sha256:0640d001…`, alternative 1).
 
 ## Context
 
@@ -12,7 +12,7 @@
   `webauthn_origins`, and SPEC section 3 accepts an assertion only at one of
   them. agathaOS's team lists only `http://localhost:7340`, so nobody could
   sign at `https://app.<domain>`.
-- **C0.4 chose a new admin event**, add-only, never batch-signed, counted
+- **The WebAuthn-origins decision chose a new admin event**, add-only, never batch-signed, counted
   from its point in the causal history like keys.
 
 ## Decision
@@ -40,7 +40,7 @@
 ## Alternatives considered
 
 - **RP ID the host or a registrable suffix of it** (the task brief's
-  wording). Rejected for now: it reverses spec question 0002, the signed C0.4
+  wording). Rejected for now: it reverses spec question 0002, the signed WebAuthn-origins decision
   rationale keeps the host, and checking "registrable" needs the Public
   Suffix List inside `core/`, which is outside data the projection may
   depend on. Proposed as an Agatha decision.
@@ -55,6 +55,6 @@
 - An admin can open signing at `https://app.<domain>` without a new team;
   every node verifies the same events, whatever order they arrive in.
 - Stored projections of version 12 are rebuilt.
-- Each person needs one passkey per host. C2's login flow registers it.
+- Each person needs one passkey per host. The login flow registers it.
 - Removing an origin, and RP IDs that are a suffix of the host, need decisions
   of their own.

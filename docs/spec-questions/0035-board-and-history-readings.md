@@ -1,10 +1,10 @@
 # 0035. The Board and the History: what a file's history lists, and how the Board orders and shows
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:2bfadcc4f84147db1312944cfc7c0c4db7b1e7609c5c01b6268d85c66e033fa6`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T5a, Board and History views (decision 0109)
+- Found in: phase 6, Board and History views (decision 0109)
 - Pinned by:
   - `node/tests/test_board_history_api.py` (the board and history answers);
   - `web/src/BoardPage.test.tsx`, `web/src/HistoryPage.test.tsx` and
@@ -30,7 +30,7 @@ readings the node and the web make today.
    - Implemented: the History of a file asks for `{kind, repo, path}` and lists
      every commit and line; a renamed file has two histories.
    - Options: (a) as implemented; (b) follow renames from the scanner's index
-     (phase 5 T2), once it records them.
+     (phase 5), once it records them.
 3. **What an event belongs to.** Implemented: a task when core's `task_events`
    lists the event in its timeline; a decision when the event is its proposal
    or in its `history`. A `decision.superseded` belongs to the original only,

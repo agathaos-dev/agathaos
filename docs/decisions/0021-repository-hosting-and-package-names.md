@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-21
-- Source: phase 0 plan, approved by Luis Fuentes
+- Source: phase 0 plan, approved by the maintainer
 
 ## Context
 

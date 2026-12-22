@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: Luis Fuentes's answers of 2026-10-24 to spec questions 0020 (items 1
+- Source: the maintainer's answers of 2026-10-24 to spec questions 0020 (items 1
   to 6), 0021 (item 1a) and 0024 (item 4); Agatha session on task "Spec
   answers 2: gate evaluations and disputes"
   (`sha256:af7f8f7c6f2072d16478731e2fcfa1d4d47c624b450776b28701037a6cf2f6ef`)

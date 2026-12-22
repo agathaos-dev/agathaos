@@ -7,7 +7,7 @@
 
 ## Context
 
-Registering the server on Render (`docs/dogfood/hosted.md`, sections 4 and 5)
+Registering the server on Render
 hit four problems: a LastPass passkey whose `getPublicKey()` answered null;
 `#c=` links printed by a hosted node, which `/api/web/session` refuses with 403
 while the page said "used already or expired"; `key request --presence` on the

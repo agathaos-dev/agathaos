@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-22
-- Source: Luis Fuentes, resolution 10 of 2026-10-22 (hooks in
+- Source: the maintainer, resolution 10 of 2026-10-22 (hooks in
   `.claude/settings.local.json`, MCP in Claude Code's local scope); the details
   below come from the "Per-developer hooks" session, for review in the PR
 
@@ -10,8 +10,8 @@
 
 Decision 0034 made `agatha hooks install --tool claude-code` write the hooks to
 `.claude/settings.json` and the MCP server to `.mcp.json`, meant to be
-committed. In this repository both files hold the absolute path of Luis's
-checkout, so they work on his machine only (phase 3 report, open question 3).
+committed. In this repository both files hold the absolute path of the maintainer's
+checkout, so they work on that machine only (phase 3 report, open question 3).
 
 Claude Code documentation, read on 2026-10-22 (local CLI 2.1.292):
 
@@ -83,7 +83,7 @@ This repository stops committing `.claude/settings.json` and `.mcp.json`
 
 - Each developer runs `agatha hooks install --tool claude-code` once per clone,
   and again after moving it. A clone that pulls the commit removing the shared
-  files has no Agatha hooks or MCP server until then; the dogfood runbook says
+  files has no Agatha hooks or MCP server until then; the setup runbook says
   so.
 - A developer who still has the old shared files gets no duplicates: identical
   hook handlers run once, and the local MCP entry wins over `.mcp.json`.
@@ -92,5 +92,5 @@ This repository stops committing `.claude/settings.json` and `.mcp.json`
   excludes file) to temporary directories.
 - Not addressed here: the MCP server runs with the main checkout as its working
   directory, so `agatha_start_session` called from a worktree session writes
-  `.agatha/current-session` into the main checkout (dogfooding finding of
+  `.agatha/current-session` into the main checkout (found in use on
   2026-10-22).

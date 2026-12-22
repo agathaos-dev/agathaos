@@ -1,7 +1,7 @@
 # 0026. A decision's rule and its alternatives, what a merge gate evaluates, which CI evidence counts
 
 - Status: Resolved
-- Found in: phase 5 T7, the agatha-gate Action and agathaOS's first rules
+- Found in: phase 5, the agatha-gate Action and agathaOS's first rules
   (decisions 0090, 0092 and 0093)
 - Pinned by: `node/tests/test_mcp.py::test_a_proposed_decision_can_carry_a_rule`,
   `tests/test_github_action.py::test_plan_evaluates_against_the_merge_base`,
@@ -16,8 +16,7 @@
    "enforce" and "do not enforce", signed with "do not enforce", enforces the
    rule.
    - Implemented: agathaOS's rule decisions have one alternative each, and
-     the runbook says to reject a rule's decision to decline it
-     (`docs/dogfood/gates.md`, step 3).
+     the runbook says to reject a rule's decision to decline it.
    - Proposal A: a decision's rule is in force only when the signed choice is
      the recommended alternative. Simple, but it gives `recommended` a meaning
      it did not have.
@@ -58,7 +57,7 @@
    has a `passed` result for it (appendix A). Nothing evaluates close gates
    when a task's pull requests merge, so configuring one reopens every done
    task.
-   - Implemented: nothing; Agatha decision `sha256:bead1b8f…` asks Luis.
+   - Implemented: nothing; Agatha decision `sha256:bead1b8f…` asks the maintainer.
    - Proposal: `serve` evaluates each close gate for a task once all its
      pull requests are merged and their CI evidence is ingested, as its
      node's system actor. A gate configured later is evaluated for done tasks
@@ -66,7 +65,7 @@
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-24. Item 1 is applied in PR #41, "Spec
+Answered by the maintainer on 2026-10-24. Item 1 is applied in PR #41, "Spec
 answers 1: rules and gate configuration" (decision 0097):
 
 1. **Option B.** Each alternative given as an object may carry a `rule`, and
@@ -77,12 +76,12 @@ answers 1: rules and gate configuration" (decision 0097):
    the Decision view and the inbox show and take rules on alternatives. Vectors:
    `rules_on_alternatives`, `structural.json`.
 
-Item 2 answered by Luis Fuentes on 2026-10-24 and applied in PR #42, "Spec
+Item 2 answered by the maintainer on 2026-10-24 and applied in PR #42, "Spec
 answers 2: gate evaluations and disputes" (decision 0100): a merge gate
 evaluates the PR's head, and `base` records the merge base it was compared
 with.
 
-Item 3 answered by Luis Fuentes on 2026-10-24 and applied in PR #43, "Spec
+Item 3 answered by the maintainer on 2026-10-24 and applied in PR #43, "Spec
 answers 3: evidence rules and SARIF" (decision 0103), with 0019 item 3: CI
 evidence records its `workflow`; by default the latest evidence of each
 `(repo, workflow)` must have the result, and `requires_evidence` may name one
@@ -90,10 +89,10 @@ evidence records its `workflow`; by default the latest evidence of each
 CI, CLA and Agatha gate; `{"kind": "requires_evidence", "evidence_kind": "ci",
 "result": "success", "workflow": "CI"}` reads CI only.
 
-Item 4 answered by Luis Fuentes on 2026-10-25, Agatha decision
+Item 4 answered by the maintainer on 2026-10-25, Agatha decision
 `sha256:bead1b8f5f5cc31217bcc02ab0ec2c903a4a23957e02e63a7dabad5cf1286fdf`
 (alternative 0: configure agathaOS's close gate once a node evaluates close
-gates by itself), and applied in phase 6 T7 (decision 0119) as the proposal
+gates by itself), and applied in phase 6 (decision 0119) as the proposal
 read:
 
 4. `agatha serve` evaluates, after each sync, each close gate whose results its

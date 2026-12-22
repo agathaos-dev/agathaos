@@ -4,7 +4,7 @@
 - Date: 2026-10-22
 - Source: Agatha decision `sha256:b4c1e4645812505ae01d7f8f0a0d1659b9a68ec94cf2d43531ab66d36820b0cd`
   (proposed by p_example's claude-code agent in the phase 4 initiative), signed by
-  Luis Fuentes with choice 0 in `sha256:bfbae97c8d17a6336a645da565273034be360b08a1564308f2f36ce98a009502`
+  the maintainer with choice 0 in `sha256:bfbae97c8d17a6336a645da565273034be360b08a1564308f2f36ce98a009502`
 
 ## Context
 
@@ -13,7 +13,7 @@
 dependency and task proposals, rule violations), each shown only to the roles
 of its scope, ordered by severity, then age, with anchors and evidence.
 Deciding which items are open, who sees them and in which order is state
-computation, and CLAUDE.md invariant 1 keeps state computation in `core/`. The
+computation, and docs/ARCHITECTURE.md, invariant 1 keeps state computation in `core/`. The
 web inbox, the MCP server and the hosted server must all show the same items to
 the same people. Some facts the inbox needs (whether a queue proposal was seen
 by a confirmation, the scope of a role conflict, canonical positions) exist

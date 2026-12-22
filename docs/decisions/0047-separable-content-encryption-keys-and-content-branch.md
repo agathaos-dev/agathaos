@@ -89,7 +89,7 @@ repository", checked 2026-10-22).
   - clones of nodes that have not synced;
   - backups.
 - A full purge also needs every reader to rotate its encryption key. That is
-  documented, not automated (question for Luis in the spec question).
+  documented, not automated (question for the maintainer in the spec question).
 - Hosted mode can serve the same formats with real deletes.
 - `git gc --prune=now` runs once per suppression. If another process writes
   objects into the same log clone at that moment, those objects can be lost.

@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-25
-- Source: Luis Fuentes's answers of 2026-10-24 to spec questions 0019 (items 1,
+- Source: the maintainer's answers of 2026-10-24 to spec questions 0019 (items 1,
   2, 3 and 7) and 0026 (item 3); Agatha session on task "Spec answers 3:
   evidence rules and SARIF"
   (`sha256:f72fdfc12c964f421fa40176b1b678f9b33c0a1cf90dd82a9ea681924811d746`)
@@ -82,7 +82,7 @@ cla, python, …").
 - **Read the task's own evidence when it has no PR.** A task without a PR that
   counts is never `done`, so its close gate result matters little; reading
   only PR evidence everywhere is one rule instead of two.
-- **Group by workflow only.** Luis's answer names `(repo, workflow)`; a task
+- **Group by workflow only.** The maintainer's answer names `(repo, workflow)`; a task
   spanning repositories keeps one group per repository.
 
 ## Consequences

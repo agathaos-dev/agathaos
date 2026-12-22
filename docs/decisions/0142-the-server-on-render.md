@@ -2,11 +2,11 @@
 
 - Status: Accepted
 - Date: 2026-10-28
-- Source: Agatha task "C4 Deploy and dogfood the hosted MVP"
+- Source: Agatha task "Deploy and use the hosted MVP"
   (`sha256:a9ae99f4…`), session `sha256:d5e1254a…`. Implements decision
-  `sha256:d8d2e594…`, alternative 0 chosen by Luis: a Render Docker web
+  `sha256:d8d2e594…`, alternative 0 chosen by the maintainer: a Render Docker web
   service, Render Postgres and a persistent disk at `/data`. It supersedes
-  C0.5 (`sha256:3c8a10c9…`) and keeps 95c3a5bc (Postgres). The database URL
+  the hosting decision (`sha256:3c8a10c9…`) and keeps 95c3a5bc (Postgres). The database URL
   follows proposed decision `sha256:121eb700…`. Supersedes decision record
   0141's VM scripts.
 
@@ -36,7 +36,7 @@
   - a 1 GB disk at `/data`;
   - a database `agatha-db` (PostgreSQL 17, `0.1c-256mb`) closed to external
     connections;
-  - settings as values, and secrets as secret files Luis adds in the
+  - settings as values, and secrets as secret files the maintainer adds in the
     dashboard;
   - `PORT=7340`.
 - **A `render` stage, last in the Dockerfile** (Render builds the last
@@ -79,8 +79,8 @@
 ## Alternatives considered
 
 - **A Render cron job for the backup.** It cannot read the disk.
-- **Running backups from Luis's machine over `render ssh`.** It depends on
-  Luis's machine being on, and Render's docs do not describe piping a
+- **Running backups from the maintainer's machine over `render ssh`.** It depends on
+  the maintainer's machine being on, and Render's docs do not describe piping a
   command's output through `render ssh`.
 - **Image built as root without dropping privileges.** The server would run
   as root, and files it writes would differ from compose's.
@@ -89,7 +89,7 @@
   does not own costs one walk of the disk.
 - **A separate Dockerfile for Render.** Two files would drift; one more stage
   keeps one build.
-- **Database password as a secret file.** Luis chose the env var: Render
+- **Database password as a secret file.** The maintainer chose the env var: Render
   rotates database credentials, and a copied file would not follow.
 
 ## Consequences

@@ -1,18 +1,18 @@
-# 0035. Bring the minimal passkey flow forward from phase 4 to dogfood Agatha
+# 0035. Bring the minimal passkey flow forward from phase 4 to use Agatha on itself
 
 - Status: Accepted
 - Date: 2026-10-22
-- Source: Luis Fuentes, approved dogfooding plan (Block A); built on branch `dogfood/passkey-bootstrap`
+- Source: the maintainer, approved plan
 
 ## Context
 
 Phases 0–3 (milestone H1) are on `main`, but no real person can create a team:
-every person event needs a passkey (CLAUDE.md, invariant 4), the
+every person event needs a passkey (docs/ARCHITECTURE.md, invariant 4), the
 `/webauthn/*` routes answered 501, `agatha team create` exited 3 and the node
 served no web page. Only tests signed person events, with a software
 authenticator.
 
-Luis wants to use Agatha on the `agathaOS` repository itself, with Claude Code,
+The maintainer wants to use Agatha on the `agathaOS` repository itself, with Claude Code,
 for two weeks while the rest of phase 4 is built, so that phase 4 is built
 inside Agatha: sessions recorded, commits with `Agatha-Session`, tasks closed
 by ingestion, decisions signed with Touch ID. `CLAUDE.md` says to work only on
@@ -44,7 +44,7 @@ web app in the wheel (phase 7).
 
 ## Alternatives considered
 
-- Wait for phase 4: no dogfooding before phase 4 ends; phase 4 is then built
+- Wait for phase 4: no internal use before phase 4 ends; phase 4 is then built
   without the tool it is for.
 - A temporary CLI flag that signs person events with a key on disk: breaks
   invariant 4, the one property Agatha cannot give up; ruled out.

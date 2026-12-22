@@ -1,16 +1,16 @@
-# 0057. Dogfood metrics: computed in core from the State and event clocks, printed by `agatha metrics`
+# 0057. Usage metrics: computed in core from the State and event clocks, printed by `agatha metrics`
 
 - Status: Accepted
 - Date: 2026-10-23
-- Source: Agatha task "Dogfood metrics script and week 1 review (2026-10-29)"
-  (`sha256:ca425a38…`), session `sha256:f4c2d968…`; phase 3 dogfood checkpoint
+- Source: Agatha task "Usage metrics script and week 1 review (2026-10-29)"
+  (`sha256:ca425a38…`), session `sha256:f4c2d968…`; phase 3 usage checkpoint
   in `docs/PHASES.md`. A technical choice within invariant 1, not an
   architecture change: no event format, State or projection change, so no
   Agatha decision was proposed.
 
 ## Context
 
-The phase 3 dogfood checkpoint asks for sessions recorded per day, the share of
+The phase 3 usage checkpoint asks for sessions recorded per day, the share of
 commits carrying the `Agatha-Session` trailer and the cases where context was
 missing; phase 4 adds decisions per week and the time from proposal to
 signature. Since 2026-10-22 this repository is tracked by its own team
@@ -69,15 +69,15 @@ started from the CLI because the MCP tool failed), and hook failures, which
   aggregating PR deliveries outside core is the kind of second computation
   invariant 1 forbids, even if it is "only" reporting.
 - **A script outside the CLI.** Rejected: it would import core's internals
-  anyway, would not be tested with the rest, and Luis runs `agatha` daily.
+  anyway, would not be tested with the rest, and the maintainer runs `agatha` daily.
 - **Count every commit pushed** (walk git for commits without the trailer).
   Rejected: commits without the trailer are not in the log by design (they link
   nothing); PR commit anchors already give the denominator that matters.
 
 ## Consequences
 
-- One command gives the dogfood numbers per day and in total; `--format json`
-  is stable input for `docs/dogfood/week-N.md` and the final report.
+- One command gives the usage numbers per day and in total; `--format json`
+  is stable input for the weekly notes and the final report.
 - Manual steps and missing context depend on people and agents writing them in
   the notes file; the log cannot show them.
 - "Done" days use ingestion time (the clock of `pr_merged`), not GitHub's

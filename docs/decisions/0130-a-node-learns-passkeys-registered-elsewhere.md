@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:83a6aaea…` on task "B1 Sign from your own
+- Source: Agatha session `sha256:83a6aaea…` on task "Sign from your own
   node" (`sha256:97e8539e…`), item 2. This also covers the earlier task
   proposal `c97b63c9`.
 
@@ -14,8 +14,8 @@
   made on that node fill the map.
 - **The log holds no credential ids, on purpose.** It holds the key id
   `k_<person>_<8 hex of SHA-256(credential id)>` and the public key (decision
-  0036). So Luis's second computer could not sign, even with a security key
-  registered at his Mac, or with an iCloud Keychain passkey that works at any
+  0036). So the maintainer's second computer could not sign, even with a security key
+  registered at the first computer, or with an iCloud Keychain passkey that works at any
   `localhost`. Neither could a newcomer's node with a passkey registered
   elsewhere (decision 0066, "Limits").
 
@@ -40,7 +40,7 @@
      `team.created`).
   5. The event is signed with that key id and stored. Core verifies the
      signature against the key's registered public key, as for any event
-     (CLAUDE.md, invariant 1).
+     (docs/ARCHITECTURE.md, invariant 1).
   6. The map keeps the credential `{key, person, public_key}` only once core
      stores an event it signed as valid, and not as a duplicate (core does not
      check a duplicate's signature). For a batch, one such event is enough.
@@ -71,7 +71,7 @@
 
 ## Consequences
 
-- Luis's second computer, or any node of a person, signs with any of their
+- The maintainer's second computer, or any node of a person, signs with any of their
   passkeys registered in the log, at its first signature.
 - **Collisions.** The key id keeps only 32 bits of the credential id's hash.
   An unknown credential id whose hash prefix matches a registered key maps to
@@ -87,5 +87,5 @@
 - Covered by `node/tests/test_key_requests.py`: an empty map signs and
   learns, alone and in a batch; revoked, unregistered and malformed
   credentials are refused before anything is stored; a wrong signature is not
-  learned. Also by `node/tests/test_e2e_own_node.py`, where Luis's second
+  learned. Also by `node/tests/test_e2e_own_node.py`, where the maintainer's second
   computer signs with the Mac's passkey.

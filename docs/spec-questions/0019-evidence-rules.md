@@ -34,7 +34,7 @@ implements (`agatha_core.rules`). These points are left open.
    existing vectors).
 5. **Violations.** `gate.evaluated.violations` is a list of anything; the
    evidence rules' violations (`{rule, kind, reason, anchors, evidence?,
-   found?}`) are a convention of appendix A, and the scanner's (T3) are only
+   found?}`) are a convention of appendix A, and the scanner's (task 3) are only
    "anchors (file, symbol, line) at head". Proposal: SPEC states that every
    violation names its rule version in `rule` (the inbox reads it, decision
    0073).
@@ -45,7 +45,7 @@ implements (`agatha_core.rules`). These points are left open.
    ingested.
 7. **A PR the log does not know.** A PR target with no delivery yet has no
    evidence, so its evidence rules fail with `missing`. Implemented as said;
-   the Action (T7) should ingest the PR and its CI before evaluating.
+   the Action (task 7) should ingest the PR and its CI before evaluating.
 
 ## Proposed SPEC wording
 
@@ -57,7 +57,7 @@ implements (`agatha_core.rules`). These points are left open.
 
 ## Resolution
 
-Items 4 and 5 answered by Luis Fuentes on 2026-10-24 and applied in PR #42,
+Items 4 and 5 answered by the maintainer on 2026-10-24 and applied in PR #42,
 "Spec answers 2: gate evaluations and disputes" (decision 0100):
 
 4. **`rule_versions`** is the sorted list, without repeats, of the versions
@@ -66,7 +66,7 @@ Items 4 and 5 answered by Luis Fuentes on 2026-10-24 and applied in PR #42,
 5. **Violations.** Every violation is an object that names its rule version in
    `rule`; appendix A lists the scanner's other fields.
 
-Items 1, 2, 3, 6 and 7 answered by Luis Fuentes on 2026-10-24 and applied in PR
+Items 1, 2, 3, 6 and 7 answered by the maintainer on 2026-10-24 and applied in PR
 #43, "Spec answers 3: evidence rules and SARIF" (decisions 0103 and 0104):
 
 1. **Latest.** The latest evidence of its kind (canonical order) must have the
@@ -87,7 +87,7 @@ Items 1, 2, 3, 6 and 7 answered by Luis Fuentes on 2026-10-24 and applied in PR
    ingestion.
 7. **A PR without evidence** fails with `missing`, anchored to the PR. Evidence
    rules belong in close gates, not in the merge gates the Action evaluates
-   while CI runs (spec 05, `docs/dogfood/gates.md`).
+   while CI runs (spec 05, an internal document).
 
 Vectors: `evidence_per_pr_and_workflow`, `threshold_new_counts`; structural
 `decision_with_workflow_rule`, `decision_with_malformed_workflow`,

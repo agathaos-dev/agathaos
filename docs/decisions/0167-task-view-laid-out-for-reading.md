@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.19 Task page opened from the Board: tidy spacing and
+- Source: Agatha task "Task page opened from the Board: tidy spacing and
   order, simple changes only" (`sha256:a36b7b02…`), session `sha256:3c7651f8…`.
 
 ## Context

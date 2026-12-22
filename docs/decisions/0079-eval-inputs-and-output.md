@@ -5,13 +5,13 @@
 - Source: Agatha session on task "agatha-scan graph and eval: dependency graph
   and structural rules"
   (`sha256:718bb2808265c830e7054a2b695dc056517e63887433215d80c041f1c1d2a6d3`).
-  For review in the T3 pull request; the open points are spec question 0022.
+  For review in the task 3 pull request; the open points are spec question 0022.
 
 ## Context
 
 Spec 05: `agatha-scan eval --index DIR --rules rules.json --base SHA --head
 SHA` "evaluates rules on the head graph, reports violations introduced
-relative to base". The node (T5) then calls `agatha_core.rules.evaluate(doc,
+relative to base". The node (task 5) then calls `agatha_core.rules.evaluate(doc,
 gate, target, scanned)`, which evaluates `requires_evidence` and `threshold`
 and adds the scanner's violations, and emits `gate.evaluated` with `commit`,
 `scanner_version`, `index_hash`, `rule_versions`, `result` and `violations`
@@ -25,7 +25,7 @@ section 7), which the index does not know either.
 
 - `--index DIR` is a directory with one index directory per commit, named by
   the full commit id: what `agatha-scan index --commit C --out DIR/C` writes,
-  and the layout the Action caches (T7). `eval` reads `DIR/<head>` and
+  and the layout the Action caches (task 7). `eval` reads `DIR/<head>` and
   `DIR/<base>`, and checks each `index.hash` against its `index.scip`.
 - `--head` and `--base` are full commit ids (40 or 64 hexadecimal digits),
   since there is no checkout to resolve a short one and anchors need the full
@@ -64,10 +64,10 @@ error.
 - **`--base-index DIR --head-index DIR`**: explicit, but not the command line
   of spec 05, and `--base`/`--head` would still be needed for the output and
   the anchors.
-- **A list of rules without versions** (the T2 fixture format): violations
+- **A list of rules without versions** (the task 2 fixture format): violations
   must name their rule version, so the versions have to come in.
 - **Exit 1 when the gate fails**: mixes a failed rule with a broken run; the
-  Action decides from `result` after signing `gate.evaluated` (T7).
+  Action decides from `result` after signing `gate.evaluated` (task 7).
 - **The head index's hash as `index_hash` in every case**: the base changes
   the result, and two honest evaluations with different bases would dispute.
 

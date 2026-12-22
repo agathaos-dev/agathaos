@@ -5,7 +5,7 @@ Ambiguities found while implementing `spec/SPEC.md`, from phase 1 to phase 6
 proposed vectors. Until a person decides, code implements the most
 conservative reading behind a test that pins it.
 
-**Frozen since 2026-10-27 (phase 6 T10).** No new file is added here. A new
+**Frozen since 2026-10-27 (phase 6).** No new file is added here. A new
 question goes to Agatha only: `agatha_propose_decision` with alternatives, a
 recommendation, the question as `rationale`, and anchors to `spec/SPEC.md` and
 the files it concerns. A person answers it by signing one alternative in the

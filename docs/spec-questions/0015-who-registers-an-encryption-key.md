@@ -1,6 +1,6 @@
 # 0015. Who registers an encryption key: its person only, or also an admin
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:1d864eecccd061c42b07751f986a174b550415af84b9e160022de5c440fb9aba`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).

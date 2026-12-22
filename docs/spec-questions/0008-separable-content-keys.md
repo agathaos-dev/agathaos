@@ -1,10 +1,10 @@
 # 0008. Separable content: initiative keys, wrapping and suppression
 
-- Status: Closed. Luis signed alternative 0 of Agatha decision
+- Status: Closed. The maintainer signed alternative 0 of Agatha decision
   `sha256:b776be88…` in `sha256:f7dbd9f6…` (2026-10-22); recorded as decisions
   0047 and 0048 and implemented in the same PR, with SPEC, catalog and vectors.
-  Questions 1 to 3 below are open in Agatha: proposed to Luis on 2026-10-27
-  (phase 6 T10) as decision
+  Questions 1 to 3 below are open in Agatha: proposed to the maintainer on 2026-10-27
+  (phase 6) as decision
   `sha256:59a64e13d5a6311c962f6dd110b70fb5a51d070cd65d922a4ef5a3448a88a7d9`,
   alternative 0 recommended (what decision 0048 implemented). This file is
   frozen (see the README). Written as 0007 and renumbered to 0008 when
@@ -337,7 +337,7 @@ proposed; index 0 is recommended.
      reader node can still recover the key. Suppression becomes a flag rather
      than a destruction.
 
-## Questions for Luis (besides the decision)
+## Questions for the maintainer (besides the decision)
 
 1. **`client` readers.** Should a person with only the `client` role read
    session summaries? Proposed: no.

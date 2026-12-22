@@ -1,10 +1,10 @@
 # 0034. Batch signatures: adopting them in a team, and what one batch may hold
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:ff3808c4086d43969fe393a9dc6082b4942050619571c167e01f04577f830e68`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T1, batch signatures (decision 0106)
+- Found in: phase 6, batch signatures (decision 0106)
 - Pinned by: `core/tests/test_validate.py::test_batch_event_verifies_without_the_rest_of_its_batch`,
   `core/tests/test_projection.py::test_batch_is_not_atomic`,
   `spec/vectors/projection/batch_signature.json`
@@ -33,7 +33,7 @@
    log holds only its own, verified against its own origins).
    - Implemented: nothing checks it. One person per batch follows from one
      assertion and the key's owner (SPEC section 9, `key_not_owned`); one team
-     per batch is left to the node that builds the batch (T2).
+     per batch is left to the node that builds the batch (task 2).
    - Options: (a) as implemented; (b) SPEC section 3: "A node MUST NOT put
      events of several teams in one batch", a rule for producers that no
      verifier can check.

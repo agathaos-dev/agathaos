@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-26
-- Source: Agatha session `sha256:cc4f935f…` on task "T6 Queues and dependencies"
+- Source: Agatha session `sha256:cc4f935f…` on task "Queues and dependencies"
   (`sha256:3ddeb8a8edb9f2f764493fcc6288c20322cc09c4f4a4ccb3dc0634883f8ce3fe`),
-  phase 6 plan (Luis Fuentes approved the spec changes for queues, invariant 6);
+  phase 6 plan (the maintainer approved the spec changes for queues, invariant 6);
   for review in its PR. Readings left open: spec question 0040.
 
 ## Context

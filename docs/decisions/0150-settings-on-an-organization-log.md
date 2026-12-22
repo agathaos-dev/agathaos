@@ -7,7 +7,7 @@
 
 ## Context
 
-Luis's node holds `org_example` (an organization log) next to `tm_example`.
+The maintainer's node holds `org_example` (an organization log) next to `tm_example`.
 The Settings page failed: `GET /api/t/org_example/members` and `/gates`
 answered 500 (they read `doc["team"]`, which an organization's state does not
 have), and the page loaded every log with `Promise.all`, so one failing log hid

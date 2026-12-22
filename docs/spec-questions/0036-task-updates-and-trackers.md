@@ -1,13 +1,13 @@
 # 0036. Task updates and trackers: what a connector may update
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:294fefd8b61c0b1d8ac4f9b2f8c1747eb81240daec70220fecc94840cd2020cb`,
   alternative 0 recommended. The answer is recorded there; this file is
   frozen (see the README).
   Correction to the decision's rationale: no Shortcut connector is on
-  `main` yet (T8), so proposing a story only once is a requirement on it,
+  `main` yet (task 8), so proposing a story only once is a requirement on it,
   not something it already does.
-- Found in: phase 6 T3, task briefs and decision links (decision 0107)
+- Found in: phase 6, task briefs and decision links (decision 0107)
 - Pinned by: `core/tests/test_task_links.py::test_system_updates_only_the_tasks_of_its_tracked_proposals`,
   `core/tests/test_task_links.py::test_concurrent_updates_are_not_conflicts`,
   `spec/vectors/projection/tracker_task_updates.json`
@@ -32,7 +32,7 @@
      edit tasks it did not propose; (c) the same `source`.
 3. **One tracker item proposed twice.** Two `task.proposed` naming the same story
    are both valid, two tasks may accept them, and the connector updates both.
-   - Implemented: nothing checks it; the connector (T4) should not propose an
+   - Implemented: nothing checks it; the connector (task 4) should not propose an
      item it already proposed.
    - Options: (a) as implemented; (b) a system `task.proposed` naming an item
      that an earlier proposal in its causal history names, not rejected, is

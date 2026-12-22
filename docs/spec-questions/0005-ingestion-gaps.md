@@ -1,6 +1,6 @@
 # 0005. Ingestion gaps: closed PRs, several sessions per commit, CI evidence
 
-- Status: Resolved by Luis Fuentes on 2026-10-22: all four parts adopted.
+- Status: Resolved by the maintainer on 2026-10-22: all four parts adopted.
 - Found in: phase 2 (ingestion)
 - Pinned by: `node/tests/test_ingest.py`, `docs/decisions/0033-ingestion-conventions.md`
 
@@ -18,7 +18,7 @@
 3. **CI evidence and tasks.** `evidence.recorded(kind=ci)` links to a task only
    through `data.task` or `data.session`. Implemented: CI evidence carries the
    commit anchor and no task, so it does not appear under a task's evidence.
-   The node does not compute PR-to-task links itself (CLAUDE.md, invariant 1).
+   The node does not compute PR-to-task links itself (docs/ARCHITECTURE.md, invariant 1).
 4. **Dedupe fields on evidence.** The catalog gives `evidence.recorded` no
    `repo`/`ref`. Implemented: extra `repo` and `ref` (`<run id>/<attempt>`) fields
    so the (kind, repo, ref) check of `docs/specs/02-node.md` applies.
@@ -38,7 +38,7 @@ merge, and is `done`; one where a squash commit carries trailers of two tasks.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-22: adopt all four parts.
+Resolved by the maintainer on 2026-10-22: adopt all four parts.
 
 1. `pr_closed` is in `enums["delivery.kind"]`; a PR closed without merge does not
    count among its task's PRs (SPEC appendix A). Ingestion emits it for a PR seen

@@ -3,10 +3,10 @@
 - Status: Accepted
 - Date: 2026-10-23
 - Source: Agatha decision `sha256:40b80c998ae05eb1c4e2e4f72f706751f191b9fa3b3fa1df1f6af334699d18b7`,
-  signed by Luis with choice 0 (`decision.signed`
+  signed by the maintainer with choice 0 (`decision.signed`
   `sha256:d5b967791b04bd732be014468fe015d251429e259ecba0f9fad6e0c645ac2ca3`);
   task "Per-agent Agatha session state" (`sha256:38552a27…`); signal
-  `sha256:2acf6060…`; design note `docs/dogfood/mcp-repo-in-worktrees.md`
+  `sha256:2acf6060…`
 
 ## Context
 
@@ -95,5 +95,4 @@ The other alternatives of the signed decision:
   the session named) until a session is started or ended by id. Any
   `SessionEnd` other than `clear`, quitting the desktop app included, still
   ends the agent's session.
-- The daily runtime gets this after `main` moves and the runtime is updated
-  (`docs/dogfood/runtime.md`); until then the bug is live there.
+- The daily runtime gets this after `main` moves and the runtime is updated; until then the bug is live there.

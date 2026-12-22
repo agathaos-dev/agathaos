@@ -1,8 +1,8 @@
-# 0155. Accessibility checks on every view in CI (P15.7)
+# 0155. Accessibility checks on every view in CI (phase 15 task 7)
 
 - Status: Accepted
 - Date: 2026-10-29
-- Source: Agatha task "P15.7 Accessibility: WCAG 2.2 AA checks on every view in
+- Source: Agatha task "Accessibility: WCAG 2.2 AA checks on every view in
   CI" (`sha256:2a476d34…`), session `sha256:21db99b7…`.
 
 ## Context
@@ -24,7 +24,7 @@ style sheets. `src/tokens.test.ts` already checks the text color pairs of
   Board, a History, the drafts to sign, Settings (members and gates), the
   organizations, the founder's registration, an invitation, the sign-in page of
   a hosted node, an expired link and a tab without a link; and the views of
-  P15.5 (decision 0154): Get started at each step of the first run, finished and
+  phase 15 task 5 (decision 0154): Get started at each step of the first run, finished and
   on a hosted node, Settings with invitations sent, used and expired, and Add a
   server half done. Each entry is a path,
   the node routes it reads (`a11y/fixtures.ts`, typed by `src/api.ts`) and a
@@ -69,4 +69,4 @@ style sheets. `src/tokens.test.ts` already checks the text color pairs of
   reads that the fixture lacks fails too.
 - CI's web job installs Chromium for `pnpm test:a11y` (about a minute).
 - Automated checks find a part of WCAG failures. Screen reader wording and reading
-  order are checked by people in P15.8's usability session.
+  order are checked by people in phase 15 task 8's usability session.

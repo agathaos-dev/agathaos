@@ -74,5 +74,5 @@ The other alternatives of the proposal:
 - The violations are deterministic functions of the two indexes and the
   rules, so a re-evaluation with the same inputs gives the same bytes; the
   dispute question is whether those inputs are the same (spec question 0021).
-- The inbox (decision 0073) reads `rule`; the web (T6) can show `from`, `to`
+- The inbox (decision 0073) reads `rule`; the web (task 6) can show `from`, `to`
   and the anchors' lines.

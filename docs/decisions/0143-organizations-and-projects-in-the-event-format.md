@@ -6,7 +6,7 @@
   (`sha256:12de0112…`), session `sha256:b21e784c…`. Implements decisions
   `sha256:4596f872…` (organization → projects in the open spec) and
   `sha256:6d7ffa98…` (a log per project plus an organization log, people
-  replicated), both signed by Luis with alternative 0.
+  replicated), both signed by the maintainer with alternative 0.
 
 ## Context
 

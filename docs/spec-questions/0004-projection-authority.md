@@ -1,6 +1,6 @@
 # 0004. Authority and computed-state readings in the projection
 
-- Status: Resolved by Luis Fuentes on 2026-10-22: item 2: `system` removed from `task.created`; items 1 and 3 to 11 adopted.
+- Status: Resolved by the maintainer on 2026-10-22: item 2: `system` removed from `task.created`; items 1 and 3 to 11 adopted.
 - Found in: phase 1 (projection)
 - Pinned by: `core/tests/test_projection.py`, `spec/vectors/projection/*.json`
 
@@ -72,14 +72,14 @@ add vectors for 1 (second `team.created`), 3, 4 and 7.
 
 ## Resolution
 
-Resolved by Luis Fuentes on 2026-10-22:
+Resolved by the maintainer on 2026-10-22:
 
 - Item 2: `system` is removed from the actors of `task.created`; connectors emit
   `task.proposed` and a person confirms it. A system `task.created` is now
   invalid structurally (`actor_kind_not_allowed`), pinned by the
   `system_cannot_create_task` structural vector. Note: `task.proposed` still
   allows only `agent` actors, so a connector that signs as `system` cannot emit
-  it yet; that needs its own catalog change (open question for Luis).
+  it yet; that needs its own catalog change (open question for the maintainer).
 - Items 1, 3 to 7 and 10: SPEC section 9 "Authority".
 - Items 8, 9 and 11: SPEC appendix A "Projection conventions".
 - New projection vectors: `team_authority` (item 1), `key_ownership` (item 3),

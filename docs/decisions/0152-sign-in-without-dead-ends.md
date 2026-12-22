@@ -2,10 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-29
-- Source: Agatha task "P15.2 Sign-in and sessions without dead ends"
+- Source: Agatha task "Sign-in and sessions without dead ends"
   (`sha256:172b40b0…`), session `sha256:e997265a…`.
 
-Decisions, signed by Luis on 2026-10-29: 12de6389 alternative 1 (a sliding
+Decisions, signed by the maintainer on 2026-10-29: 12de6389 alternative 1 (a sliding
 local web session), 438e6989 alternative 1 (one sign-in button on a hosted
 node), 814b489f alternative 2 (passkey name and domain node-local now, spec
 fields later).

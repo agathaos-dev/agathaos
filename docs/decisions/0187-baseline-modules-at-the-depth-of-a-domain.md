@@ -143,6 +143,6 @@ no package root (its parent is a package, and it has files besides
   `integrations`, `spec`, `tests`) and the seven candidate rules are the same.
   Only `.github` and `scanner`, whose files sit in chains of single
   directories, now end lower: `.github/cla` and the scanner's fixture
-  repositories. Before and after are in `docs/dogfood/baseline.md`.
+  repositories. Before and after are in an internal document.
 - A summary written before this change still reads (format 1); its candidate
   rules are limited to 10.

@@ -2,9 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha session `sha256:37fc4210…` on task "T10 The future of
+- Source: Agatha session `sha256:37fc4210…` on task "The future of
   agathaOS moves into Agatha" (`sha256:b0943a47…`): the gaps that the formal
-  run of phase 6 acceptance criterion 5 (task B2, PR #56) exposed.
+  run of phase 6 acceptance criterion 5 (PR #56) exposed.
 
 ## Context
 

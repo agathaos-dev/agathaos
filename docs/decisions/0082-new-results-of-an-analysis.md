@@ -56,7 +56,7 @@ Results marked new come first among the anchors (decision 0081).
   be stored (decision 0083), and is unreadable to nodes that are not readers.
   The result would depend on what a node can decrypt, so two nodes could
   compute different `new` values for the same evidence. The caller knows the
-  base commit and can run the analyzer on it; T7's Action can.
+  base commit and can run the analyzer on it; task 7's Action can.
 - **Semgrep `--baseline-commit`, with every result counted as new.** The SARIF
   file does not show the mode, so a flag would have to assert it. `counts`
   would then hold only the new results, and rules such as `error <= 0` would
@@ -70,5 +70,5 @@ Results marked new come first among the anchors (decision 0081).
 - Some edits mark a result as new although it was already there. This happens
   when the code on its line changes (the snippet changes) or when the file is
   renamed. A matched result that moved is not new.
-- T7: run the analyzer on base and head, and ingest head with
+- Task 7: run the analyzer on base and head, and ingest head with
   `--baseline base.sarif`.

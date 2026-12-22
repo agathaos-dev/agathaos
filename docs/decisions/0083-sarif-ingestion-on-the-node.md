@@ -4,7 +4,7 @@
 - Date: 2026-10-24
 - Source: Agatha session on task "SARIF: normalize and ingest analysis evidence;
   threshold" (`sha256:c0ffd78d4891152ce21610c70aa4a51758a456ee1c5a9036617cc2e8624a4859`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
@@ -38,7 +38,7 @@ Constraints found:
 
   It runs `agatha-scan sarif` (decisions 0081 and 0082) and emits its payload.
   The binary is `--scanner`, else `$AGATHA_SCAN`, else `agatha-scan` on PATH
-  (`agatha_node.scanner`, for T5 to reuse). A scanner error fails the command
+  (`agatha_node.scanner`, for task 5 to reuse). A scanner error fails the command
   with the scanner's message (exit 1), and a missing scanner is a usage error
   (exit 2).
 - **Event.**
@@ -77,12 +77,12 @@ Constraints found:
 - **`serve` polling GitHub Actions artifacts: not in this change.**
   - It needs the GitHub artifacts API, checked against its current
     documentation with recorded fixtures, which this task did not record.
-  - It needs the artifact name and layout, which T7 decides when it produces
+  - It needs the artifact name and layout, which task 7 decides when it produces
     the artifacts.
   - The intended shape: during `ingest ci`, for each completed run of a linked
-    repository, read the run's artifacts named by the convention T7 sets. Pass
+    repository, read the run's artifacts named by the convention task 7 sets. Pass
     each `.sarif` to `Ingestor.analysis` with `run` set.
-  - The dedupe `ref` already makes a re-read harmless. Left to T5 or T7, with
+  - The dedupe `ref` already makes a re-read harmless. Left to task 5 or task 7, with
     its own decision.
 
 ## Alternatives considered
@@ -109,6 +109,6 @@ Constraints found:
   The recorded Semgrep log becomes analysis evidence, and `agatha_core.rules`
   evaluates `threshold` gates on it, on the task and on a PR, failing and
   passing.
-- The CI node (T7) needs a registered encryption key and a reader role to keep
+- The CI node (task 7) needs a registered encryption key and a reader role to keep
   raw SARIF. Without them it still records the metrics.
-- `agatha_node.scanner` is where T5 finds `agatha-scan` for `index` and `eval`.
+- `agatha_node.scanner` is where task 5 finds `agatha-scan` for `index` and `eval`.

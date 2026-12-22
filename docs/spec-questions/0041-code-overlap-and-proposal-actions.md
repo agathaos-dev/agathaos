@@ -1,10 +1,10 @@
 # 0041. Code-overlap dependencies and proposal actions: readings left open
 
-- Status: Open in Agatha. Proposed to Luis on 2026-10-27 (phase 6 T10) as
+- Status: Open in Agatha. Proposed to the maintainer on 2026-10-27 (phase 6) as
   decision `sha256:dc3c1afc9cefe742b91aad84d0a2d26afb4397513d6768fa38fd19e5e972b977`,
   alternative 1 recommended. The answer is recorded there; this file is
   frozen (see the README).
-- Found in: phase 6 T6, code overlap (decision 0117) and dismissals (decision 0118)
+- Found in: phase 6, code overlap (decision 0117) and dismissals (decision 0118)
 - Pinned by:
   - `node/tests/test_planning.py`;
   - `node/tests/test_inbox_api.py::test_queue_and_dependency_proposals_carry_their_actions_and_are_acted_on`;
@@ -29,7 +29,7 @@
    even if new files overlap after a withdrawal.
 6. **Withdrawing from the web.** A confirmed dependency is withdrawn from the
    CLI (`agatha dependency withdraw`) or the node's draft API; the Task view
-   has no button yet (the view is being changed by T5b). Proposed: a
+   has no button yet (the view is being changed by task 5b). Proposed: a
    "Withdraw" next to the task a blocked task waits for, from core's
    `proposal_actions`.
 7. **A dismissal is not final.** A dependency or queue proposal dismissed can

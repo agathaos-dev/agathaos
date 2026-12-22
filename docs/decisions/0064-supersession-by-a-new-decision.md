@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Supersession chain of three decisions in UI
   and API"
   (`sha256:c6dd011500df5e771f189b59259f31303e0142c63916f00556e221bedceec486`),
-  from Luis Fuentes's resolution of spec question 0011 (2026-10-23); for review
+  from the maintainer's resolution of spec question 0011 (2026-10-23); for review
   in its PR
 
 ## Context
@@ -19,7 +19,7 @@ the original") read as a chain of decisions instead. A conflict of a signature
 and a rejection could never be resolved, because a supersession was invalid
 with a rejection in its history (item 3).
 
-Luis resolved the question on 2026-10-23:
+The maintainer resolved the question on 2026-10-23:
 
 1. A supersession is a new decision that takes the place of the old one.
    `decision.superseded` gains `data.by`, the id of a `decision.proposed`
@@ -34,8 +34,8 @@ Luis resolved the question on 2026-10-23:
 4. The rule version is deferred to phase 5; the view keeps displaying the
    rule only.
 
-He left one choice to this task: whether `choice` stays, for a supersession
-without a new proposal, or `by` replaces it. The dogfood log of `tm_example`
+One choice was left to this task: whether `choice` stays, for a supersession
+without a new proposal, or `by` replaces it. The log of `tm_example`
 holds no `decision.superseded` event, so no stored event depends on `choice`.
 
 ## Decision
@@ -103,7 +103,7 @@ holds no `decision.superseded` event, so no stored event depends on `choice`.
   would mean two things, and a decision `superseded` while still in force
   contradicts item 2. Rejected; recorded as a discarded attempt on the task.
 - **The supersession signs the new decision** (`by` plus its `choice` in the
-  same event). One passkey prompt fewer, but Luis's resolution makes the
+  same event). One passkey prompt fewer, but the maintainer's resolution makes the
   original stop being in force when `by` is signed, and `decision.signed`
   would no longer be the only event that puts a decision in force.
 - **The original is superseded as soon as the supersession is signed.**
@@ -118,7 +118,7 @@ holds no `decision.superseded` event, so no stored event depends on `choice`.
   Two decisions would claim to replace A while B stays in force; superseding
   B keeps the chain a line. Concurrent supersessions remain possible and are a
   conflict, resolved by a later supersession.
-- **Require `by` in the original's scope.** Not in Luis's resolution; the web
+- **Require `by` in the original's scope.** Not in the maintainer's resolution; the web
   offers only same-scope candidates, the event format allows any.
 - **One route that makes both drafts** (`/decisions/{id}/supersede`).
   Decision 0054 keeps one draft route keyed by the event type; the web makes

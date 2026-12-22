@@ -1,17 +1,17 @@
-# 0170. Settings regrouped into sections of one kind of action (P15.21)
+# 0170. Settings regrouped into sections of one kind of action (phase 15 task 21)
 
 - Status: Accepted
 - Date: 2026-11-01
-- Source: Agatha task "P15.21 Settings regrouped: Members, Invitations, Gates,
+- Source: Agatha task "Settings regrouped: Members, Invitations, Gates,
   Organizations and Setup; CLI text moved to help" (`sha256:473082cc…`),
-  session `sha256:22feae53…`. Luis chose the task on 2026-11-01 (UX v1 closing
+  session `sha256:22feae53…`. The maintainer chose the task on 2026-11-01 (UX v1 closing
   round, part A).
 
 ## Context
 
 After a cognitive-load review (2026-11-01), Settings → Team was the heaviest
 screen of the app: about eight kinds of action, roles shown twice, your own keys
-repeated from My account, waiting drafts repeated from Drafts. P15.21 splits it
+repeated from My account, waiting drafts repeated from Drafts. Phase 15 task 21 splits it
 into Members, Invitations and Gates, makes Organizations a section, merges
 Connections and Repos into a read-only Setup, and folds the long CLI text.
 
@@ -53,7 +53,7 @@ Connections and Repos into a read-only Setup, and folds the long CLI text.
 - Keeping the person id input in the Organizations form, prefilled: still asks
   the person to check a field they cannot meaningfully change.
 - Renaming the Sign page's origin kinds to the new sections: touches
-  `SignPage.tsx`, owned by P15.23 in the same round; the texts were made
+  `SignPage.tsx`, owned by phase 15 task 23 in the same round; the texts were made
   generic ("made in Settings", "Back to Settings") instead.
 
 ## Consequences

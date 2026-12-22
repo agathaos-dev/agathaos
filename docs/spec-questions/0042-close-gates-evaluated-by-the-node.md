@@ -1,8 +1,8 @@
 # 0042. Close gates evaluated by the node: readings left open
 
 - Status: Resolved
-- Found in: phase 6 T7, close gates evaluated by `agatha serve` (decision 0119)
-- Proposed to Luis in Agatha (2026-10-26): decision
+- Found in: phase 6, close gates evaluated by `agatha serve` (decision 0119)
+- Proposed to the maintainer in Agatha (2026-10-26): decision
   `sha256:33de62110a86b3cd360043eff342f05d61e12c7f617311293ffc24fd277a2a53`
 - Pinned by:
   - `core/tests/test_rules.py` (`test_a_close_evaluation_is_due_once_every_pr_of_a_task_is_merged`,
@@ -70,12 +70,12 @@ or when.
 
 ## Resolution
 
-Answered by Luis Fuentes on 2026-10-26: Agatha decision
+Answered by the maintainer on 2026-10-26: Agatha decision
 `sha256:33de62110a86b3cd360043eff342f05d61e12c7f617311293ffc24fd277a2a53`,
 alternative 3. That keeps the readings implemented, and each `serve` cycle also
 lists the CI runs of the commits of tasks whose close gate failed, by
-`head_sha`, so re-runs are ingested without `--since` (item 5 b). He signed it
-in one batch with 0031 and 0032. Applied in phase 6 T7 (decision 0120):
+`head_sha`, so re-runs are ingested without `--since` (item 5 b). It was signed
+in one batch with 0031 and 0032. Applied in phase 6 (decision 0120):
 
 - **Which commits.** Core's `rules.close_rerun_commits` gives, for each close
   gate the node evaluates and each task not cancelled whose latest result for

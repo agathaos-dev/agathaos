@@ -40,7 +40,7 @@ fetched everything again and painted from blank. Only History used
 
 - **React Router or another router.** A new dependency and a rewrite of
   `routes.ts`, its redirects and the `back`/`from` checks, for what fifty lines
-  do; P15.25 builds on `navigate` and `useHere` instead.
+  do; phase 15 task 25 builds on `navigate` and `useHere` instead.
 - **Keep the previous page shown while the next one loads (transitions,
   Suspense).** The pages load their data in effects, not through Suspense; the
   sidebar staying and each page's own loading state remove the blank flash

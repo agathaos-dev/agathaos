@@ -4,7 +4,7 @@
 - Date: 2026-11-02
 - Source: Agatha task "Published server image, generic Render template and
   self-hosting guide; organization deployments leave agathaOS"
-  (`sha256:a28fb4ad…`). Implements decision `sha256:03ba7746…`, signed by Luis
+  (`sha256:a28fb4ad…`). Implements decision `sha256:03ba7746…`, signed by the maintainer
   with alternative 0. Supersedes record 0177.
 
 ## Context
@@ -72,17 +72,17 @@ What the documentation says (read 2026-11-02):
   keys and token, the deployment repository, Render, DNS, registering the
   server, the first passkey and inviting people with copied links (record
   0179). Docker Compose points at `server/README.md`.
-- **Removed:** `render/acme.yaml` and `docs/dogfood/hosted-second-organization.md`.
+- **Removed:** `render/acme.yaml` and an internal document.
   The quickstart's example organization is now Acme. Only decision records
   name Acme (a test checks it).
-- **Kept:** the root `render.yaml` and `docs/dogfood/hosted.md`. org_example's
+- **Kept:** the root `render.yaml` and an internal document. org_example's
   server still builds from agathaOS; it moves to a deployment repository in its
   own task. A test pins `render.yaml`'s hash.
 
-### One step only Luis can do: the package's visibility
+### One step only the maintainer can do: the package's visibility
 
 The first push publishes the package **private**, because new packages are
-private and agathaOS is a private repository today. Luis makes
+private and agathaOS is a private repository today. The maintainer makes
 `example/agatha-server` public in the package's settings, once. The change
 cannot be undone, which suits a product released as open source.
 

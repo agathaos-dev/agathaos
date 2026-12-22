@@ -70,8 +70,8 @@ built those logs with the reference log builder, and the migration of
 
 ## Consequences
 
-- The migration is `docs/dogfood/migrate-to-org-example.md`: 5 Touch IDs, run
-  by Luis after the merge. A dry run against a copy of the live log
+- The migration has its own runbook: 5 Touch IDs, run
+  by the maintainer after the merge. A dry run against a copy of the live log
   (`AGATHA_MIGRATION_LOG`, `node/tests/test_organizations_cli.py`) projects the
   same state plus `organization`.
 - Left for later: organization admin pages for people and replicas in the web

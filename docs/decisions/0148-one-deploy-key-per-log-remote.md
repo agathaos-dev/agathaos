@@ -14,7 +14,7 @@ The server joins `AGATHA_LOG_REMOTE` and every log of `AGATHA_LOG_REMOTES`
 `GIT_SSH_COMMAND`. GitHub's "Managing deploy keys" (read 2026-10-28) says a
 deploy key cannot be reused on a second repository, so a server holding
 `example-org/agatha-log` and `example-org/agatha-org-log` could sync only one of
-them over SSH. Luis chose to fix it before the first Render deploy, rather than
+them over SSH. The maintainer chose to fix it before the first Render deploy, rather than
 deploy with the project log only or use a GitHub machine user.
 
 ## Decision
@@ -42,7 +42,7 @@ deploy with the project log only or use a GitHub machine user.
   syncing and verifying a log need only git access; the server signs nothing
   in the organization log. Admins signing in there at the hosted origin need
   that origin in the organization log (`team.origin_added`, allowed in
-  organization logs by the catalog), which `docs/dogfood/hosted.md` lists.
+  organization logs by the catalog), which an internal document lists.
 
 ## Alternatives considered
 
@@ -57,14 +57,14 @@ deploy with the project log only or use a GitHub machine user.
   `=` is legal in paths and URLs, and it changes the format of
   `AGATHA_LOG_REMOTES`, which compose and tests already use.
 - **A GitHub machine user** with one SSH key for every repository. Rejected by
-  Luis: one more account, and its key reaches every repository it is added
+  the maintainer: one more account, and its key reaches every repository it is added
   to.
 
 ## Consequences
 
 - Each new log of the organization on the server is one more deploy key on
   GitHub and one more secret file on Render, listed in the same position in
-  both variables. Rotation is per key (`docs/dogfood/hosted.md`, section 10).
+  both variables. Rotation is per key.
 - Every ssh call of git starts a short Python process; the server syncs once
   a minute, so the cost is negligible.
 - Tests: `server/tests/test_deploy_keys.py` puts two local log remotes behind

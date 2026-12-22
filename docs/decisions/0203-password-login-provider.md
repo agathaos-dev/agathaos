@@ -6,7 +6,7 @@
 
 ## Context
 
-Hosted sign-in was passkey only. Luis asked for username and password sign-in
+Hosted sign-in was passkey only. The maintainer asked for username and password sign-in
 on devices without a passkey, keeping invariant 4.
 
 ## Decision

@@ -3,11 +3,11 @@
 - Status: Accepted
 - Date: 2026-11-16
 - Source: Agatha decision `sha256:e0e7a851…` ("Confirming or dismissing many
-  dependency proposals at once"), signed by Luis Fuentes with alternative 0
+  dependency proposals at once"), signed by the maintainer with alternative 0
   (list events, the inbox folded per initiative and proposer, a CLI that takes
   several ids, `--initiative` or `--all`); Agatha task proposal
   `sha256:cace1d8e…`. A change of the event format: `spec/SPEC.md`, the catalog
-  and the vectors change with it (CLAUDE.md, invariant 6).
+  and the vectors change with it (docs/ARCHITECTURE.md, invariant 6).
 
 ## Context
 
@@ -16,7 +16,7 @@ An agent proposed 1,210 dependencies on `tm_lab_data` (org `org_lab`): F1a
 `declared`. Each confirmation was one person event naming one `proposal`, and a
 batch signature covers at most 32 events (`ids.BATCH_MAX`, record 0106):
 ⌈1,210 / 32⌉ = 38 passkey prompts. Each open proposal was its own inbox item:
-Luis's inbox showed 1,249 items. Raising `BATCH_MAX` is quadratic, since every
+the maintainer's inbox showed 1,249 items. Raising `BATCH_MAX` is quadratic, since every
 event of a batch carries the whole id list (1,210 events of 1,210 ids is about
 108 MB of signatures).
 

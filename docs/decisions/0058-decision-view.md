@@ -5,7 +5,7 @@
 - Source: Agatha session on task "Web: Decision view with alternatives and
   supersession chain"
   (`sha256:8d02c0a18755438954f3cc0c2e23e88ec5ee420de0b412b4178766657ef12319`),
-  from the brief of the orchestrating session; for review in its PR
+  from the brief of the coordinating session; for review in its PR
 
 ## Context
 
@@ -15,7 +15,7 @@ brief adds state, history, anchors, links between the steps of the chain
 (predecessors and successors), and actions for deciders: sign or reject a
 proposed decision, supersede a signed one, each through a person draft signed
 on the Sign page (decision 0054). The browser computes no state, and any
-derivation belongs in core (CLAUDE.md, invariant 1).
+derivation belongs in core (docs/ARCHITECTURE.md, invariant 1).
 
 `GET /api/t/{team}/decisions/{id}` returned only core's decision document:
 state, `choice`, `history` (ids of the valid transitions) and `superseded_by`.

@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-27
-- Source: Agatha task "R1 Import an existing repository's PR and CI history
+- Source: Agatha task "Import an existing repository's PR and CI history
   (--since)" (`sha256:0a375762…`), session `sha256:0958be0d…`.
 
 ## Context

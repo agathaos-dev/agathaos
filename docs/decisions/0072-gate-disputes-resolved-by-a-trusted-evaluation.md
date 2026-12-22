@@ -5,14 +5,14 @@
 - Source: Agatha session on task "Rules and gates in core: decision rules, rule
   versions, evidence rules, disputes (spec)"
   (`sha256:ff33fdc0f3977543635811ce67d16f77a86c547b881da681d2625bae9e267950`),
-  phase 5 plan approved by Luis Fuentes on 2026-10-24; for review in its PR
+  phase 5 plan approved by the maintainer on 2026-10-24; for review in its PR
 
 ## Context
 
 SPEC section 8 said a non-reproducible evaluation "is disputed and a signal is
 raised", but no event resolved a `gate_disputed` conflict (spec question 0013,
 item 4) and nothing raised the signal (item 8): the projection cannot emit
-events. Luis approved in the phase 5 plan: strict gates keep rejecting
+events. The maintainer approved in the phase 5 plan: strict gates keep rejecting
 untrusted evaluators; on gates without `strict`, a trusted re-evaluation with
 another result opens the dispute and raises a signal to the deciders, and a
 later trusted evaluation closes it.
@@ -54,7 +54,7 @@ later trusted evaluation closes it.
 
 - Acceptance criterion 3 of phase 5 becomes checkable: a forged evaluation is
   `disputed` after the CI's re-evaluation and stays so until the next trusted
-  evaluation; T5's `gate reverify` raises the signal.
+  evaluation; task 5's `gate reverify` raises the signal.
 - A non-strict gate needs `evaluators` for its disputes to ever close.
 - A dispute whose evaluations differ in their inputs (a forged `index_hash`) is
   not found by the projection; only a re-run shows it (spec question 0020).

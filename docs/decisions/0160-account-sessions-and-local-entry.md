@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-30
-- Source: Agatha task "P15.11 Account sessions apart from signing: persisted
+- Source: Agatha task "Account sessions apart from signing: persisted
   30-day sessions, local entry without links" (`sha256:9b5e278c…`), sessions
   `sha256:6817cbd9…` and `sha256:3e9ba7e3…`. Implements decisions `5f7c3535…`
   (an account session of 30 days, sliding, persisted, revocable, cut when the
@@ -11,7 +11,7 @@
   `8ecead04…` and `9cfa5ffa…`, which were signed by mistake with their third
   alternative (7 days; trust every loopback request); a first version of this
   pull request built those and was reworked. Number 0160, not 0159, because
-  P15.12 ran in parallel.
+  phase 15 task 12 ran in parallel.
 
 ## Context
 
