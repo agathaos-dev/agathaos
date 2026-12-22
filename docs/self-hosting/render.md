@@ -1,5 +1,10 @@
 # Self-hosting: an organization's Agatha server on Render
 
+> **Not available yet.** The published image is still private, so Render cannot
+> pull it and this guide stops at the first deploy. Until it is public, run the
+> server with Docker Compose, which builds the image from source: see
+> [`server/README.md`](../../server/README.md#run-it).
+
 This guide takes an organization admin from nothing to people signing at
 `https://app.<domain>`. The server is one more node of each project of the
 organization. The log repositories stay the source of truth. The open server

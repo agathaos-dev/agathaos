@@ -168,6 +168,8 @@ each project: the log repositories stay the source of truth.
   image published at `ghcr.io/agathaos-dev/agatha-server`, with a persistent disk
   and Render Postgres. The guide is
   [docs/self-hosting/render.md](docs/self-hosting/render.md).
+  The image is still private, so this is not available yet: use Docker
+  Compose until it is public.
 
 ## Status
 
